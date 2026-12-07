@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قاعة الثريا | حي المهدية، الرياض</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#060a1c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&family=Marcellus&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* palette: deep midnight + silver, muted star-blue accent */
+  --night:#060a1c; --night-1:#0a1029; --night-2:#0f1838;
+  --silver:#c9d1e3; --silver-l:#eef2fa; --silver-d:#8a93ab; --mute:#aeb7cc; --mute-2:#8790a8;
+  --glow:#aab4cc; --line:rgba(201,209,227,.22); --line-s:rgba(201,209,227,.11);
+  /* spacing: 8px base */
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px; --s8:128px;
+  --section:var(--s8);
+  /* type scale */
+  --t-xs:.8125rem; --t-sm:.9375rem; --t-base:1.0625rem; --t-md:1.1875rem;
+  --t-lg:clamp(1.5rem,2.2vw,1.875rem); --t-xl:clamp(2.25rem,4.8vw,3.5rem); --t-hero:clamp(4rem,12vw,8rem);
+  /* radii + container */
+  --r1:8px; --r2:999px; --max:1180px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (max-width:700px){:root{--section:var(--s7)}}
+html[lang=ar]{--display:"Markazi Text",serif;--sans:"Tajawal",system-ui,sans-serif}
+html[lang=en]{--display:"Marcellus",serif;--sans:"Outfit",system-ui,sans-serif;
+  --t-lg:clamp(1.375rem,2vw,1.75rem); --t-xl:clamp(2rem,4.2vw,3.125rem); --t-hero:clamp(2.75rem,9vw,6rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:var(--t-base);line-height:1.9;background:var(--night);color:var(--silver-l);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-size:var(--t-sm);font-weight:300;line-height:1.75}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;background:var(--grain);opacity:.04}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block}
+.wrap{width:min(var(--max),100% - var(--s5));margin-inline:auto}
+.center{text-align:center}
+.silver{color:var(--silver)}
+.soft{color:var(--glow)}
+
+.kicker{display:inline-flex;align-items:center;gap:var(--s2);font-family:var(--sans);font-weight:500;font-size:var(--t-sm);color:var(--glow)}
+.kicker::before{content:"";width:var(--s3);height:1px;flex:none;background:currentColor;opacity:.7}
+html[lang=en] .kicker{font-size:var(--t-xs);letter-spacing:.28em;text-transform:uppercase;font-weight:400}
+.h2{font-family:var(--display);font-weight:600;font-size:var(--t-xl);line-height:1.25;margin-top:var(--s2)}
+html[lang=en] .h2{font-weight:400;line-height:1.15}
+.lead{font-size:var(--t-md);color:var(--mute);max-width:34em;margin-top:var(--s3)}
+.center .lead{margin-inline:auto}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);font-family:var(--sans);font-weight:500;font-size:var(--t-base);line-height:1.5;padding:var(--s2) var(--s4);border-radius:var(--r2);background:var(--silver-l);color:var(--night-1);transition:background-color .5s var(--ease),color .5s var(--ease),box-shadow .5s var(--ease);white-space:nowrap;cursor:pointer}
+.btn:hover{background:#fff}
+.btn.line{background:transparent;color:var(--silver-l);box-shadow:inset 0 0 0 1px var(--line)}
+.btn.line:hover{background:rgba(201,209,227,.06);box-shadow:inset 0 0 0 1px var(--silver)}
+html[lang=en] .btn{letter-spacing:.12em;text-transform:uppercase;font-size:var(--t-xs);font-weight:400}
+.mag-in{display:inline-flex;align-items:center;justify-content:center;gap:inherit}
+
+.progress{position:fixed;top:0;inset-inline:0;height:2px;z-index:70;background:var(--silver);transform-origin:right;transform:scaleX(0)}
+html[dir=ltr] .progress{transform-origin:left}
+
+/* nav */
+header.nav{position:fixed;inset:0 0 auto;z-index:50;padding:var(--s3) 0;transition:background-color .5s var(--ease),padding .5s var(--ease),transform .7s var(--ease),border-color .5s;border-bottom:1px solid transparent}
+header.nav.solid{background:var(--night);padding:var(--s2) 0;border-color:var(--line-s)}
+header.nav.hide{transform:translateY(-100%)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s2)}
+.brand{display:flex;align-items:center;gap:var(--s2);min-width:0}
+.mark{width:40px;height:40px;flex:none}
+.brand-t{font-family:var(--display);font-weight:700;font-size:var(--t-lg);line-height:1.1;white-space:nowrap}
+.brand-t small{display:block;font-family:var(--sans);font-weight:400;font-size:var(--t-xs);color:var(--mute-2)}
+html[lang=en] .brand-t{font-weight:400;font-size:var(--t-md);letter-spacing:.06em}
+html[lang=en] .brand-t small{letter-spacing:.2em;text-transform:uppercase}
+.menu{display:flex;gap:var(--s4);font-size:var(--t-sm);color:var(--mute)}
+html[lang=en] .menu{letter-spacing:.08em}
+.menu a{position:relative;padding:calc(var(--s1)/2) 0;transition:color .4s}
+.menu a::after{content:"";position:absolute;bottom:0;inset-inline:0;height:1px;background:var(--silver);transform:scaleX(0);transition:transform .5s var(--ease)}
+.menu a:hover{color:var(--silver-l)} .menu a:hover::after{transform:scaleX(1)}
+.nav-end{display:flex;align-items:center;gap:var(--s2)}
+.nav .btn{padding:var(--s1) var(--s3);font-size:var(--t-sm)}
+html[lang=en] .nav .btn{font-size:var(--t-xs)}
+.lang{position:relative;display:flex;border:1px solid var(--line);border-radius:var(--r2);padding:calc(var(--s1)/2);direction:ltr;flex:none;background:var(--night)}
+.lang>.mag-in{position:relative;display:flex}
+.lang button{position:relative;z-index:1;font-size:var(--t-xs);padding:calc(var(--s1)/2) var(--s2);border-radius:var(--r2);color:var(--mute);transition:color .4s var(--ease);font-family:"Outfit",sans-serif;letter-spacing:.06em}
+.lang button[data-lang=ar]{font-family:"Tajawal",sans-serif;letter-spacing:0}
+.lang button.on{color:var(--night-1)}
+.lang .pill{position:absolute;top:0;bottom:0;border-radius:var(--r2);background:var(--silver-l);transition:left .55s var(--ease),width .55s var(--ease)}
+@media (max-width:1020px){.menu{display:none}}
+@media (max-width:560px){.nav .btn{display:none}html[lang=en] .brand-t small{display:none}html[lang=en] .brand-t{font-size:var(--t-base);letter-spacing:.02em}.mark{width:32px;height:32px}}
+@media (max-width:360px){.brand-t small{display:none}}
+
+main{transition:opacity .35s var(--ease)}
+main.swap{opacity:0}
+
+/* hero: night sky, Pleiades draws itself */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:var(--s8) 0 var(--s7);overflow:hidden;text-align:center;
+  background:radial-gradient(70% 55% at 50% 0%,#131c42 0%,transparent 70%),radial-gradient(90% 60% at 50% 115%,#0e1638 0%,transparent 65%),var(--night)}
+#sky{position:absolute;inset:-6% 0 0;width:100%;height:106%;will-change:transform}
+.hero .horizon{position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(to top,rgba(6,10,28,.95),transparent);pointer-events:none}
+.cluster-par{position:absolute;left:50%;top:6%;width:min(980px,150vw);transform:translateX(-50%);will-change:transform;pointer-events:none}
+.cluster svg{width:100%;height:auto;overflow:visible}
+.cluster .ln{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2s var(--ease) var(--dd,0s)}
+.cluster.on .ln{stroke-dashoffset:0}
+.cluster .orb{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 3.2s var(--ease) .2s}
+.cluster.on .orb{stroke-dashoffset:0}
+.cluster .st{opacity:0;transform:scale(.4);transform-box:fill-box;transform-origin:center;transition:opacity 1s var(--ease) var(--dd,0s),transform 1.2s var(--ease) var(--dd,0s)}
+.cluster.on .st{opacity:1;transform:none}
+.cluster .halo{transform-box:fill-box;transform-origin:center;opacity:.7}
+.cluster.on .halo{animation:twinkle var(--tw,5s) ease-in-out var(--td,3s) infinite}
+@keyframes twinkle{50%{opacity:.3;transform:scale(.8)}}
+.hero .veil{position:absolute;left:50%;top:56%;width:min(860px,120vw);aspect-ratio:2/1;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(6,10,28,.82),rgba(6,10,28,.4) 60%,transparent);pointer-events:none}
+.hero .wrap{position:relative;width:min(820px,100% - var(--s5));margin-top:12vh}
+#heroCopy{will-change:transform,opacity}
+.hero h1{margin-top:var(--s2);line-height:1.1}
+.hero h1 .name{display:block;font-family:var(--display);font-weight:700;font-size:var(--t-hero);padding:.04em 0 .1em;color:var(--silver-l)}
+html[lang=en] .hero h1 .name{font-weight:400;letter-spacing:.02em;line-height:1.05}
+.hero h1 .sub{display:block;font-family:var(--display);font-weight:500;font-size:var(--t-lg);color:var(--silver);margin-top:var(--s1)}
+html[lang=en] .hero h1 .sub{font-family:var(--sans);font-weight:300;font-size:var(--t-sm);letter-spacing:.3em;text-transform:uppercase;margin-top:var(--s2)}
+.hero .lead{margin:var(--s3) auto var(--s4)}
+.ctas{display:flex;gap:var(--s2);justify-content:center;flex-wrap:wrap}
+.proof{display:inline-flex;align-items:center;gap:var(--s3);margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--line-s)}
+.proof>div{display:flex;align-items:baseline;gap:var(--s1);font-size:var(--t-sm);color:var(--mute)}
+.proof b{font-family:var(--display);font-weight:700;font-size:var(--t-lg);line-height:1;color:var(--silver-l)}
+html[lang=en] .proof b{font-weight:400}
+.proof .sep{width:1px;height:var(--s3);background:var(--line)}
+.stars{position:relative;display:inline-block;direction:ltr;font-size:var(--t-sm);line-height:1;letter-spacing:3px;color:rgba(201,209,227,.25);font-family:Arial,sans-serif}
+.stars::before{content:"★★★★★";position:absolute;inset:0 auto 0 0;width:var(--w,90%);overflow:hidden;color:var(--silver-l);white-space:nowrap}
+.scroll-cue{position:absolute;bottom:var(--s3);left:50%;width:1px;height:var(--s5);background:linear-gradient(var(--silver),transparent);animation:cue 2.8s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:600px){.hero .wrap{margin-top:16vh}.cluster-par{top:9%}.proof{gap:var(--s2)}}
+
+section{position:relative;padding:var(--section) 0}
+
+/* about: observatory dial + stats */
+.about{background:var(--night-1);overflow:hidden}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--s7);align-items:center}
+.dial{position:relative;width:min(440px,100%);aspect-ratio:1;margin-inline:auto}
+.dial .ring{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line)}
+.dial .ticks{position:absolute;inset:calc(var(--s2)*-1);border-radius:50%;background:repeating-conic-gradient(rgba(201,209,227,.4) 0 .4deg,transparent .4deg 6deg);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 9px),#000 calc(100% - 8px));mask:radial-gradient(closest-side,transparent calc(100% - 9px),#000 calc(100% - 8px));animation:spin 140s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dial .ph{position:absolute;inset:var(--s3);border-radius:50%;overflow:hidden;background:radial-gradient(60% 50% at 50% 30%,rgba(170,180,204,.12),transparent 70%),linear-gradient(170deg,#16224a,#0a1029)}
+.dial .ph .inner{position:absolute;inset:-12% 0;background:radial-gradient(circle at 30% 40%,rgba(255,255,255,.7) 0 1px,transparent 2px) 0 0/46px 46px,radial-gradient(circle at 70% 70%,rgba(255,255,255,.45) 0 1px,transparent 2px) 0 0/63px 63px;opacity:.5;will-change:transform}
+.dial .cap{position:absolute;bottom:22%;inset-inline:0;text-align:center;font-size:var(--t-sm);color:var(--silver)}
+html[lang=en] .dial .cap{font-size:var(--t-xs);letter-spacing:.24em;text-transform:uppercase}
+.dial .moon{position:absolute;top:28%;left:50%;width:72px;height:72px;margin-left:-36px;border-radius:50%;box-shadow:inset -14px 6px 0 0 #e3e8f4;transform:rotate(-20deg)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s2);margin-top:var(--s5)}
+.stat{padding:var(--s3);border:1px solid var(--line-s);border-radius:var(--r1)}
+.stat b{display:block;font-family:var(--display);font-weight:700;font-size:var(--t-xl);line-height:1.05;color:var(--silver-l)}
+html[lang=en] .stat b{font-weight:400}
+.stat span{font-size:var(--t-sm);color:var(--mute)}
+.stat .stars{margin-top:var(--s1);display:block;width:max-content}
+.mentions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s3);margin-top:var(--s4);font-size:var(--t-sm);color:var(--mute-2)}
+.mentions i{font-style:normal;display:inline-flex;align-items:center;gap:var(--s1);color:var(--silver-l)}
+.mentions i::before{content:"";width:5px;height:5px;border-radius:50%;border:1px solid var(--silver)}
+@media (max-width:900px){.about .wrap{grid-template-columns:1fr;gap:var(--s6)}.dial{width:min(320px,82%)}}
+@media (max-width:420px){.stat{padding:var(--s2)}}
+
+/* occasions: three tall arched cards that expand */
+.occ{background:var(--night)}
+.oc-row{display:flex;gap:var(--s2);height:560px;margin-top:var(--s6)}
+.oc{position:relative;flex:1;min-width:0;overflow:hidden;border-radius:240px 240px var(--r1) var(--r1);border:1px solid var(--line);text-align:start;padding:0;transition:flex 1s var(--ease),border-color .6s var(--ease);background:linear-gradient(180deg,#131d45,#0a1029 80%)}
+.oc.on{flex:2.3;border-color:rgba(201,209,227,.45)}
+.oc .bg{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.75) 0 1px,transparent 1.6px) 0 0/38px 38px,radial-gradient(circle,rgba(255,255,255,.4) 0 1px,transparent 1.6px) 19px 22px/57px 57px;opacity:.2;transition:transform 1.2s var(--ease),opacity .8s}
+.oc.on .bg{transform:scale(1.06);opacity:.32}
+.oc .gl{position:absolute;inset:0;background:radial-gradient(70% 40% at 50% 18%,rgba(170,180,204,.12),transparent 70%);opacity:.6;transition:opacity .8s}
+.oc.on .gl{opacity:1}
+.oc .ico{position:absolute;top:var(--s6);left:50%;width:84px;height:84px;margin-left:-42px;color:var(--silver);transition:transform 1s var(--ease)}
+.oc.on .ico{transform:scale(1.1)}
+.oc .body{position:absolute;inset:auto 0 0;padding:var(--s4);background:linear-gradient(to top,rgba(6,10,28,.95) 30%,transparent)}
+.oc .n{font-family:"Outfit",sans-serif;font-size:var(--t-xs);letter-spacing:.24em;color:var(--silver-d)}
+.oc h3{font-family:var(--display);font-weight:700;font-size:var(--t-lg);line-height:1.3;margin-top:var(--s1)}
+html[lang=en] .oc h3{font-weight:400}
+.oc .tag{font-size:var(--t-sm);color:var(--mute-2)}
+.oc p{max-width:420px;color:var(--mute);margin-top:var(--s2);opacity:0;transform:translateY(16px);max-height:0;overflow:hidden;transition:opacity .6s var(--ease),transform .8s var(--ease),max-height .8s var(--ease)}
+.oc.on p{opacity:1;transform:none;max-height:220px;transition-delay:.2s}
+.oc .plus{position:absolute;top:var(--s3);inset-inline-end:var(--s3);width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:var(--t-md);line-height:1;color:var(--silver);transition:transform .7s var(--ease),opacity .5s}
+.oc.on .plus{transform:rotate(45deg);opacity:0}
+.oc:focus-visible{outline:2px solid var(--silver);outline-offset:3px}
+@media (max-width:760px){
+  .oc-row{flex-direction:column;height:auto;gap:var(--s2)}
+  .oc{flex:none;min-height:152px;border-radius:var(--r1);transition:min-height .9s var(--ease),border-color .6s}
+  .oc.on{flex:none;min-height:384px}
+  .oc .ico{top:var(--s3);width:56px;height:56px;margin-left:-28px;opacity:.5}
+  .oc.on .ico{opacity:1}
+  .oc .body{padding:var(--s3)}
+}
+
+/* sections: two wings */
+.wings{background:var(--night-1)}
+.wing-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:0;margin-top:var(--s6);align-items:stretch}
+.wing{position:relative;padding:var(--s5);border:1px solid var(--line-s);border-radius:var(--r1);background:var(--night);overflow:hidden}
+.wing .art{width:64px;height:64px;color:var(--silver);margin-bottom:var(--s3)}
+.wing h3{font-family:var(--display);font-weight:700;font-size:var(--t-lg);line-height:1.3}
+html[lang=en] .wing h3{font-weight:400}
+.wing p{color:var(--mute);margin-top:var(--s1)}
+.wing ul{list-style:none;margin-top:var(--s3);display:grid;gap:var(--s1)}
+.wing li{display:flex;gap:var(--s2);align-items:center;color:var(--silver-l);font-size:var(--t-base)}
+.wing li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--silver);flex:none}
+.wing .ph{margin-top:var(--s4);height:144px;border-radius:var(--r1);border:1px dashed var(--line);display:grid;place-items:center;font-size:var(--t-sm);color:var(--mute-2)}
+html[lang=en] .wing .ph{font-size:var(--t-xs);letter-spacing:.2em;text-transform:uppercase}
+.axis{position:relative;width:var(--s7);display:flex;justify-content:center}
+.axis::before{content:"";position:absolute;top:10%;bottom:10%;width:1px;background:linear-gradient(transparent,var(--line),transparent)}
+.axis svg{position:relative;align-self:center;width:24px;height:24px;color:var(--silver);background:var(--night-1)}
+.wings .note-s{margin-top:var(--s4);font-size:var(--t-sm);color:var(--mute-2)}
+@media (max-width:860px){.wing-grid{grid-template-columns:1fr;gap:0}.axis{width:auto;height:var(--s6)}.axis::before{top:0;bottom:0;left:50%}.wing{padding:var(--s4) var(--s3)}}
+
+/* packages: segmented toggle + single detail card */
+.pk{background:var(--night)}
+.seg{position:relative;display:inline-flex;margin-top:var(--s5);padding:calc(var(--s1)/2);border:1px solid var(--line);border-radius:var(--r2);background:var(--night-1);max-width:100%}
+.seg button{position:relative;z-index:1;padding:var(--s1) var(--s3);border-radius:var(--r2);font-size:var(--t-base);font-weight:500;color:var(--mute);white-space:nowrap;transition:color .5s var(--ease)}
+html[lang=en] .seg button{font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;font-weight:400}
+.seg button[aria-selected=true]{color:var(--night-1)}
+.seg .ind{position:absolute;top:calc(var(--s1)/2);bottom:calc(var(--s1)/2);left:0;width:0;border-radius:var(--r2);background:var(--silver-l);transition:left .6s var(--ease),width .6s var(--ease)}
+.pk-card{position:relative;display:grid;grid-template-columns:.95fr 1.05fr;max-width:920px;margin:var(--s4) auto 0;border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;text-align:start;background:var(--night-1)}
+.pk-side{position:relative;padding:var(--s5);border-inline-end:1px solid var(--line-s);overflow:hidden}
+.pk-side::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.6) 0 1px,transparent 1.5px) 0 0/34px 34px;opacity:.1}
+.pk-side .ex{display:inline-block;font-size:var(--t-xs);color:var(--silver-d)}
+html[lang=en] .pk-side .ex{letter-spacing:.22em;text-transform:uppercase}
+.pk-side h3{position:relative;font-family:var(--display);font-weight:700;font-size:var(--t-xl);line-height:1.25;margin-top:var(--s2)}
+html[lang=en] .pk-side h3{font-weight:400}
+.pk-side .for{position:relative;color:var(--mute);margin-top:var(--s1)}
+.price{position:relative;margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--line-s)}
+.price small{display:block;font-size:var(--t-sm);color:var(--mute-2)}
+html[lang=en] .price small{font-size:var(--t-xs);letter-spacing:.22em;text-transform:uppercase}
+.price b{font-family:var(--display);font-weight:600;font-size:var(--t-lg);color:var(--silver-l)}
+html[lang=en] .price b{font-weight:400}
+.pk-main{padding:var(--s5)}
+.pk-main ul{list-style:none;display:grid;margin-bottom:var(--s4)}
+.pk-main li{display:flex;gap:var(--s2);align-items:center;padding:var(--s2) 0;border-bottom:1px solid var(--line-s);color:var(--silver-l)}
+.pk-main li:last-child{border-bottom:0}
+.pk-main li::before{content:"";width:var(--s2);height:1px;flex:none;background:var(--silver)}
+.pk-main .btn{width:100%;white-space:normal;text-align:center}
+.pk-card>*{min-width:0}
+.pk-swap{transition:opacity .45s var(--ease),transform .6s var(--ease)}
+.pk-card.out .pk-swap{opacity:0;transform:translateY(8px)}
+.pk-note{margin-top:var(--s3);font-size:var(--t-sm);color:var(--mute-2)}
+@media (max-width:760px){.seg{width:100%}.seg button{flex:1;padding:var(--s1);font-size:var(--t-sm)}html[lang=en] .seg button{font-size:var(--t-xs);letter-spacing:.04em}.pk-card{grid-template-columns:1fr}.pk-side{border-inline-end:0;border-bottom:1px solid var(--line-s);padding:var(--s4) var(--s3)}.pk-main{padding:var(--s4) var(--s3)}}
+
+/* gallery: filmstrip */
+.gal{background:var(--night-1);overflow:hidden}
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:var(--s3);flex-wrap:wrap}
+.gal-head .lead{max-width:440px}
+.strip-ctl{display:flex;align-items:center;gap:var(--s2)}
+.strip-ctl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--silver-l);transition:background-color .4s,color .4s,border-color .4s}
+.strip-ctl button:hover{background:var(--silver-l);color:var(--night-1);border-color:var(--silver-l)}
+html[dir=rtl] .strip-ctl svg{transform:scaleX(-1)}
+.strip-ctl .cnt{font-family:"Outfit",sans-serif;font-size:var(--t-xs);letter-spacing:.14em;color:var(--mute-2);min-width:64px;text-align:center}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:var(--s5);padding:var(--s5) var(--s3);cursor:grab;
+  background-color:#04071a;
+  background-image:repeating-linear-gradient(90deg,transparent 0 12px,rgba(201,209,227,.18) 12px 26px,transparent 26px 40px),repeating-linear-gradient(90deg,transparent 0 12px,rgba(201,209,227,.18) 12px 26px,transparent 26px 40px);
+  background-size:100% 10px,100% 10px;background-repeat:repeat-x;background-position:0 14px,0 calc(100% - 14px);background-attachment:local,local;
+  border-block:1px solid var(--line-s)}
+.strip::-webkit-scrollbar{display:none}
+.strip.drag{scroll-snap-type:none;cursor:grabbing}
+.strip.drag .fr{pointer-events:none}
+.fr{position:relative;flex:none;width:min(380px,74vw);aspect-ratio:4/3;margin-inline:var(--s1);scroll-snap-align:center;border-radius:var(--r1);overflow:hidden;background:linear-gradient(var(--a,165deg),var(--c1,#1d2b60),var(--c2,#0a1029));opacity:.35;transform:scale(.95);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.fr.in{opacity:1;transform:none}
+.fr::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 50% at var(--x,50%) 25%,rgba(220,228,255,.14),transparent 70%)}
+.fr svg{position:absolute;left:50%;top:44%;width:80px;height:80px;transform:translate(-50%,-50%);color:rgba(238,242,250,.55)}
+.fr .lb{position:absolute;bottom:var(--s2);inset-inline-start:var(--s2);font-family:var(--display);font-weight:600;font-size:var(--t-md);color:var(--silver-l)}
+html[lang=en] .fr .lb{font-weight:400;font-size:var(--t-sm);letter-spacing:.06em}
+.fr .ph-t{position:absolute;top:var(--s2);inset-inline-end:var(--s2);font-size:var(--t-xs);color:var(--mute)}
+html[lang=en] .fr .ph-t{letter-spacing:.18em;text-transform:uppercase}
+.fr .no{position:absolute;bottom:var(--s2);inset-inline-end:var(--s2);font-family:"Outfit",sans-serif;font-size:var(--t-xs);letter-spacing:.2em;color:var(--mute-2)}
+
+/* 3D tour teaser: walk-in perspective */
+.tour{background:var(--night)}
+.t-stage{position:relative;max-width:980px;height:440px;margin:var(--s6) auto 0;border-radius:var(--r1);overflow:hidden;border:1px solid var(--line);perspective:700px;background:linear-gradient(#0a1130,#05081a);touch-action:pan-y}
+.t-room{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .2s linear}
+.t-floor,.t-ceil{position:absolute;left:-50%;width:200%;height:900px;transform-origin:50% 0}
+.t-floor{top:62%;transform:rotateX(82deg);background:repeating-linear-gradient(90deg,rgba(201,209,227,.2) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(201,209,227,.2) 0 1px,transparent 1px 70px);-webkit-mask:linear-gradient(#000 0,transparent 80%);mask:linear-gradient(#000 0,transparent 80%)}
+.t-ceil{bottom:62%;transform-origin:50% 100%;transform:rotateX(-82deg);background:radial-gradient(circle,rgba(255,255,255,.8) 0 1px,transparent 2px) 0 0/60px 60px,radial-gradient(circle,rgba(170,180,204,.6) 0 1px,transparent 2px) 30px 30px/90px 90px;opacity:.55}
+.t-stage.run .t-floor{animation:walk 3.2s linear infinite}
+@keyframes walk{to{background-position:0 70px,0 70px}}
+.t-back{position:absolute;left:50%;top:50%;width:300px;height:200px;margin:-118px 0 0 -150px;color:var(--silver)}
+.t-play{position:absolute;left:50%;top:50%;width:80px;height:80px;margin:-40px 0 0 -40px;border-radius:50%;display:grid;place-items:center;background:var(--night-1);border:1px solid rgba(238,242,250,.5);color:var(--silver-l)}
+.t-badge{position:absolute;top:var(--s3);inset-inline-start:var(--s3);font-size:var(--t-xs);color:var(--silver);padding-bottom:calc(var(--s1)/2);border-bottom:1px solid var(--line)}
+html[lang=en] .t-badge{letter-spacing:.22em;text-transform:uppercase}
+.t-label{position:absolute;bottom:var(--s3);inset-inline:0;text-align:center;font-size:var(--t-sm);color:var(--mute)}
+html[lang=en] .t-label{font-size:var(--t-xs);letter-spacing:.2em;text-transform:uppercase}
+@media (max-width:700px){.t-stage{height:320px}.t-back{transform:scale(.7)}}
+
+/* contact */
+.contact{background:var(--night-1)}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s6);align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1);margin:var(--s4) 0 var(--s3)}
+.chip{padding:var(--s1) var(--s3);border-radius:var(--r1);border:1px solid var(--line);color:var(--mute);font-size:var(--t-base);transition:background-color .45s var(--ease),border-color .45s var(--ease),color .45s var(--ease)}
+html[lang=en] .chip{font-size:var(--t-sm)}
+.chip:hover{border-color:var(--silver);color:var(--silver-l)}
+.chip[aria-pressed=true]{background:var(--silver-l);border-color:var(--silver-l);color:var(--night-1)}
+.c-card{position:relative;padding:var(--s5) var(--s4);border-radius:var(--r1);border:1px solid var(--line);background:var(--night);overflow:hidden}
+.c-card .mini{position:absolute;top:calc(var(--s1)*-1);inset-inline-end:calc(var(--s1)*-1);width:176px;opacity:.3}
+.c-row{display:flex;gap:var(--s2);align-items:flex-start;padding:var(--s2) 0;border-bottom:1px solid var(--line-s)}
+.c-row:last-child{border-bottom:0}
+.c-row svg{flex:none;color:var(--glow);margin-top:var(--s1)}
+.c-row b{display:block;font-weight:500;color:var(--silver-l)}
+html[lang=en] .c-row b{font-weight:400}
+.c-row span,.c-row a{color:var(--mute);font-size:var(--t-base)}
+.c-row a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.c-row a:hover{color:var(--silver-l)}
+@media (max-width:900px){.contact .wrap{grid-template-columns:1fr;gap:var(--s5)}.c-card{padding:var(--s4) var(--s3)}}
+
+footer{background:#04071a;border-top:1px solid var(--line-s);padding:var(--s7) 0 var(--s8);text-align:center}
+footer .mark{width:48px;height:48px;margin:0 auto var(--s2)}
+footer .fname{font-family:var(--display);font-weight:700;font-size:var(--t-lg)}
+html[lang=en] footer .fname{font-weight:400;letter-spacing:.08em}
+footer p{color:var(--mute-2);font-size:var(--t-sm);margin-top:var(--s1)}
+footer p b{color:var(--silver-l);font-weight:500}
+
+/* demo label + WhatsApp: physical bottom-left, stacked */
+.note{position:fixed;bottom:var(--s2);left:var(--s2);z-index:60;max-width:calc(100vw - var(--s4));background:var(--night);border:1px solid var(--line);color:var(--mute);font-size:var(--t-xs);line-height:1.5;padding:var(--s1) var(--s2);border-radius:var(--r2)}
+.note b{color:var(--silver-l);font-weight:500}
+.wa{position:fixed;bottom:var(--s6);left:var(--s2);z-index:60;width:56px;height:56px;border-radius:50%;background:var(--night-2);border:1px solid var(--silver);display:grid;place-items:center;color:var(--silver-l);box-shadow:0 12px 28px -14px rgba(0,0,0,.8);transition:background-color .4s,color .4s}
+.wa:hover{background:var(--silver-l);color:var(--night-1)}
+
+/* reveal: short rise, ease-out, staggered */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .cluster .ln,.cluster .orb{stroke-dashoffset:0}.cluster .st{opacity:1;transform:none}
+  .fr{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<div class="progress" id="progress"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mk" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+      <path d="M9 23L15 17L21 20L27 12L31 15M15 17L17 9M21 20L22 28" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width=".8"/>
+      <g fill="currentColor"><circle cx="9" cy="23" r="1.4"/><circle cx="15" cy="17" r="1.8"/><circle cx="21" cy="20" r="2.3"/><circle cx="27" cy="12" r="1.7"/><circle cx="31" cy="15" r="1.2"/><circle cx="17" cy="9" r="1.3"/><circle cx="22" cy="28" r="1.4"/></g>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 30 30"><circle cx="15" cy="15" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="15" cy="15" r="2.6" fill="currentColor"/></symbol>
+    <symbol id="ic-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <svg class="mark" aria-hidden="true"><use href="#mk"/></svg>
+      <div class="brand-t"><span data-t="brand">قاعة الثريا</span><small data-t="brandSub">حي المهدية · الرياض</small></div>
+    </a>
+    <nav class="menu">
+      <a href="#about" data-t="nav1">القاعة</a>
+      <a href="#occasions" data-t="nav2">المناسبات</a>
+      <a href="#wings" data-t="nav3">الأقسام</a>
+      <a href="#packages" data-t="nav4">الباقات</a>
+      <a href="#gallery" data-t="nav5">المعرض</a>
+      <a href="#contact" data-t="nav6">التواصل</a>
+    </nav>
+    <div class="nav-end">
+      <div class="lang" data-mag role="group" aria-label="Language">
+        <span class="pill" id="pill"></span>
+        <button type="button" data-lang="ar" class="on">عربي</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="btn" href="#contact" data-mag data-t="book">احجز موعدك</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="cluster-par" id="clusterPar" aria-hidden="true">
+    <div class="cluster" id="cluster">
+      <svg viewBox="0 0 640 420" fill="none">
+        <defs>
+          <radialGradient id="halo"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".25" stop-color="#dfe6ff" stop-opacity=".55"/><stop offset="1" stop-color="#aab4cc" stop-opacity="0"/></radialGradient>
+          <radialGradient id="neb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#4a5788" stop-opacity=".16"/><stop offset="1" stop-color="#4a5788" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="320" cy="200" rx="260" ry="170" fill="url(#neb)"/>
+        <circle class="orb" pathLength="1" cx="320" cy="200" r="190" stroke="#c9d1e3" stroke-opacity=".12" stroke-dasharray="1"/>
+        <circle class="orb" pathLength="1" cx="320" cy="200" r="250" stroke="#c9d1e3" stroke-opacity=".07"/>
+        <g stroke="#dfe6ff" stroke-opacity=".5" stroke-width=".9" stroke-linecap="round">
+          <path class="ln" pathLength="1" style="--dd:.3s" d="M494 196L480 232"/>
+          <path class="ln" pathLength="1" style="--dd:.6s" d="M480 232L330 215"/>
+          <path class="ln" pathLength="1" style="--dd:1s" d="M330 215L300 286"/>
+          <path class="ln" pathLength="1" style="--dd:1.3s" d="M300 286L178 190"/>
+          <path class="ln" pathLength="1" style="--dd:1.7s" d="M178 190L150 128"/>
+          <path class="ln" pathLength="1" style="--dd:1.5s" d="M178 190L240 150"/>
+          <path class="ln" pathLength="1" style="--dd:1.9s" d="M240 150L262 92"/>
+          <path class="ln" pathLength="1" style="--dd:2.1s" d="M240 150L330 215"/>
+        </g>
+        <g>
+          <g class="st" style="--dd:.2s"><circle class="halo" style="--tw:5s;--td:3s" cx="494" cy="196" r="14" fill="url(#halo)"/><circle cx="494" cy="196" r="2.2" fill="#fff"/></g>
+          <g class="st" style="--dd:.5s"><circle class="halo" style="--tw:6s;--td:3.6s" cx="480" cy="232" r="20" fill="url(#halo)"/><circle cx="480" cy="232" r="3.2" fill="#fff"/></g>
+          <g class="st" style="--dd:.9s"><circle class="halo" style="--tw:4.4s;--td:3.2s" cx="330" cy="215" r="28" fill="url(#halo)"/><circle cx="330" cy="215" r="4.2" fill="#fff"/></g>
+          <g class="st" style="--dd:1.2s"><circle class="halo" style="--tw:5.6s;--td:4s" cx="300" cy="286" r="18" fill="url(#halo)"/><circle cx="300" cy="286" r="2.8" fill="#fff"/></g>
+          <g class="st" style="--dd:1.4s"><circle class="halo" style="--tw:6.4s;--td:3.4s" cx="178" cy="190" r="21" fill="url(#halo)"/><circle cx="178" cy="190" r="3.3" fill="#fff"/></g>
+          <g class="st" style="--dd:1.6s"><circle class="halo" style="--tw:5.2s;--td:4.4s" cx="150" cy="128" r="12" fill="url(#halo)"/><circle cx="150" cy="128" r="2" fill="#fff"/></g>
+          <g class="st" style="--dd:1.7s"><circle class="halo" style="--tw:4.8s;--td:3.8s" cx="240" cy="150" r="19" fill="url(#halo)"/><circle cx="240" cy="150" r="3" fill="#fff"/></g>
+          <g class="st" style="--dd:2s"><circle class="halo" style="--tw:5.8s;--td:4.2s" cx="262" cy="92" r="15" fill="url(#halo)"/><circle cx="262" cy="92" r="2.4" fill="#fff"/></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="horizon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div id="heroCopy">
+      <span class="kicker rv" data-t="heroKick">غرب الرياض · حي المهدية</span>
+      <h1 class="rv" style="--d:.15s"><span class="name silver" data-t="name">قاعة الثريا</span><span class="sub" data-t="heroSub">لمناسباتكم القريبة من القلب</span></h1>
+      <p class="lead rv" style="--d:.3s" data-t="heroP">قاعة هادئة بأجواء حميمة، تحتضن الملكات واستقبال المواليد واللقاءات العائلية، في مكان نظيف ومرتّب بعناية يذكرها ضيوفها.</p>
+      <div class="ctas rv" style="--d:.45s">
+        <a class="btn" href="#contact" id="heroWa" data-mag><svg width="18" height="18"><use href="#ic-wa"/></svg><span data-t="cta1">تواصل عبر واتساب</span></a>
+        <a class="btn line" href="#occasions" data-mag data-t="cta2">اكتشف المناسبات</a>
+      </div>
+      <div class="proof rv" style="--d:.6s">
+        <div><b data-num="4.5" data-dec="1">٤٫٥</b><span class="stars" style="--w:90%">★★★★★</span></div>
+        <span class="sep"></span>
+        <div><b data-num="402">٤٠٢</b><span data-t="reviews">مراجعة على قوقل</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="dial rv" aria-hidden="true">
+      <div class="ticks"></div><div class="ring"></div>
+      <div class="ph"><div class="inner" data-par="-0.06"></div><div class="moon"></div><div class="cap" data-t="aboutCap">مكان لصورة القاعة الحقيقية</div></div>
+    </div>
+    <div class="about-copy">
+      <span class="kicker rv" data-t="aboutKick">عن القاعة</span>
+      <h2 class="h2 rv" style="--d:.1s" data-t="aboutH">مساحة هادئة<br><span class="silver">تليق بلحظاتكم الخاصة</span></h2>
+      <p class="lead rv" style="--d:.2s" data-t="aboutP">في حي المهدية غرب الرياض، تستقبل قاعة الثريا المناسبات التي تجمع الأهل والمقرّبين. حجمٌ حميم يجعل كل ضيف قريباً، وأجواء هادئة، ونظافة وترتيب يتكرر ذكرهما في تقييمات الضيوف.</p>
+      <div class="stats" data-stagger>
+        <div class="stat rv"><b data-num="4.5" data-dec="1">٤٫٥</b><span data-t="s1">متوسط التقييم على قوقل</span><span class="stars" style="--w:90%">★★★★★</span></div>
+        <div class="stat rv"><b data-num="402">٤٠٢</b><span data-t="s2">مراجعة كتبها الضيوف</span></div>
+      </div>
+      <div class="mentions rv"><span data-t="mentL">مما يتكرر في التقييمات:</span><i data-t="m1">النظافة</i><i data-t="m2">الترتيب</i></div>
+    </div>
+  </div>
+</section>
+
+<section class="occ" id="occasions">
+  <div class="wrap">
+    <span class="kicker rv" data-t="occKick">المناسبات</span>
+    <h2 class="h2 rv" style="--d:.1s" data-t="occH">ثلاث مناسبات… <span class="silver">ومكان واحد يحتضنها</span></h2>
+    <div class="oc-row rv" style="--d:.2s" id="ocRow">
+      <button class="oc on" type="button" aria-expanded="true">
+        <span class="bg"></span><span class="gl"></span><span class="plus" aria-hidden="true">+</span>
+        <svg class="ico" viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="34" cy="50" r="18"/><circle cx="50" cy="50" r="18" stroke-opacity=".6"/><path d="M42 14l4 8h-8z" fill="currentColor" fill-opacity=".4"/><path d="M42 22v6"/></svg>
+        <span class="body"><span class="n">01</span><h3 data-t="o1h">الملكة</h3><span class="tag" data-t="o1t">عقد القران · لقاء العائلتين</span><p data-t="o1p">بداية الحكاية في أجواء دافئة وهادئة؛ تنسيق أنيق لطاولة الملكة ومساحة تجمع العائلتين براحة.</p></span>
+      </button>
+      <button class="oc" type="button" aria-expanded="false">
+        <span class="bg"></span><span class="gl"></span><span class="plus" aria-hidden="true">+</span>
+        <svg class="ico" viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M52 18a24 24 0 1 0 14 40A20 20 0 1 1 52 18z"/><path d="M30 14l1.6 4.4L36 20l-4.4 1.6L30 26l-1.6-4.4L24 20l4.4-1.6z" fill="currentColor" fill-opacity=".5"/><circle cx="62" cy="28" r="1.6" fill="currentColor"/></svg>
+        <span class="body"><span class="n">02</span><h3 data-t="o2h">استقبال المواليد</h3><span class="tag" data-t="o2t">مباركة · استقبال المهنئين</span><p data-t="o2p">احتفوا بالقادم الجديد مع الأهل والصديقات، في مساحة مريحة ومرتبة تستقبل المهنئين بهدوء.</p></span>
+      </button>
+      <button class="oc" type="button" aria-expanded="false">
+        <span class="bg"></span><span class="gl"></span><span class="plus" aria-hidden="true">+</span>
+        <svg class="ico" viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M42 10v8M32 26h20l4 8v24a6 6 0 0 1-6 6H34a6 6 0 0 1-6-6V34z"/><path d="M28 34h28M36 42v14M48 42v14" stroke-opacity=".6"/><circle cx="42" cy="22" r="4"/></svg>
+        <span class="body"><span class="n">03</span><h3 data-t="o3h">زواج صغير ولقاءات عائلية</h3><span class="tag" data-t="o3t">زواج محدود · تخرج · لمّة</span><p data-t="o3p">حين يكون العدد قليلاً والفرحة كبيرة؛ حجم مناسب يجعل الحفل دافئاً وكل ضيف قريباً.</p></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="wings" id="wings">
+  <div class="wrap">
+    <span class="kicker rv" data-t="wKick">الأقسام</span>
+    <h2 class="h2 rv" style="--d:.1s" data-t="wH">قسمان… <span class="silver">لراحة الجميع</span></h2>
+    <div class="wing-grid" style="text-align:start">
+      <div class="wing rv">
+        <svg class="art" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M10 50h44M14 50V30h36v20M20 30v-6h24v6"/><path d="M24 42h16" stroke-opacity=".6"/><path d="M46 14c0 4-3 6-3 6s3 2 3 6c0-4 3-6 3-6s-3-2-3-6z" fill="currentColor" fill-opacity=".4"/></svg>
+        <h3 data-t="menH">قسم الرجال</h3>
+        <p data-t="menP">مجلس استقبال مهيأ للتهنئة والضيافة وتقديم القهوة، بجلسات مرتبة تناسب المناسبات العائلية.</p>
+        <ul data-t="menL"><li>جلسات استقبال مرتبة</li><li>ركن للقهوة والضيافة</li><li>أجواء هادئة للتهنئة</li></ul>
+        <div class="ph" data-t="phW">مكان لصورة قسم الرجال</div>
+      </div>
+      <div class="axis" aria-hidden="true"><svg><use href="#spark"/></svg></div>
+      <div class="wing rv" style="--d:.15s">
+        <svg class="art" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M32 8v10M20 22h24M22 22c0 16-6 22-6 30h32c0-8-6-14-6-30"/><circle cx="32" cy="38" r="5" stroke-opacity=".6"/><circle cx="32" cy="18" r="2" fill="currentColor"/></svg>
+        <h3 data-t="womH">قسم النساء</h3>
+        <p data-t="womP">قاعة النساء بتنسيق ناعم وإضاءة هادئة، تحتضن فرحة الملكة واستقبال المولود بكل خصوصية.</p>
+        <ul data-t="womL"><li>تنسيق قابل للتخصيص</li><li>مساحة مريحة للضيفات</li><li>عناية بالنظافة والترتيب</li></ul>
+        <div class="ph" data-t="phM">مكان لصورة قسم النساء</div>
+      </div>
+    </div>
+    <p class="note-s rv" data-t="wNote">تفاصيل الأقسام وسعتها تُعتمد من إدارة القاعة في النسخة النهائية.</p>
+  </div>
+</section>
+
+<section class="pk" id="packages">
+  <div class="wrap center">
+    <span class="kicker rv" data-t="pKick">الباقات</span>
+    <h2 class="h2 rv" style="--d:.1s" data-t="pH">اختاروا مناسبتكم <span class="silver">ونرتّب الباقي</span></h2>
+    <div class="rv" style="--d:.2s">
+      <div class="seg" role="tablist" id="seg">
+        <span class="ind" id="segInd"></span>
+        <button type="button" role="tab" aria-selected="true" data-t="pt1">ملكة</button>
+        <button type="button" role="tab" aria-selected="false" data-t="pt2">مواليد</button>
+        <button type="button" role="tab" aria-selected="false" data-t="pt3">زواج صغير</button>
+      </div>
+    </div>
+    <div class="pk-card rv" style="--d:.3s" id="pkCard" role="tabpanel">
+      <div class="pk-side">
+        <div class="pk-swap">
+          <span class="ex" data-t="ex">مثال توضيحي</span>
+          <h3 id="pkName"></h3>
+          <p class="for" id="pkFor"></p>
+          <div class="price"><small data-t="priceL">السعر</small><b data-t="price">حسب الطلب</b></div>
+        </div>
+      </div>
+      <div class="pk-main">
+        <div class="pk-swap"><ul id="pkList"></ul></div>
+        <a class="btn" id="pkBtn" data-mag href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#ic-wa"/></svg><span id="pkCta"></span></a>
+      </div>
+    </div>
+    <p class="pk-note rv" data-t="pNote">الباقات أمثلة توضيحية؛ التفاصيل والأسعار الفعلية تُحدد مع إدارة القاعة.</p>
+  </div>
+</section>
+
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <div class="gal-head">
+      <div><span class="kicker rv" data-t="gKick">المعرض</span><h2 class="h2 rv" style="--d:.1s" data-t="gH">شريطٌ من <span class="silver">اللحظات</span></h2><p class="lead rv" style="--d:.2s" data-t="gP">إطارات مخصصة لصور القاعة الحقيقية؛ ما ترونه الآن تصاميم مؤقتة للعرض فقط.</p></div>
+      <div class="strip-ctl rv" style="--d:.3s">
+        <button type="button" id="sPrev" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span class="cnt" id="sCnt">01 / 07</span>
+        <button type="button" id="sNext" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="strip" id="strip">
+    <figure class="fr" style="--c1:#22336f;--x:40%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M14 66V36a26 26 0 0 1 52 0v30M24 66V40a16 16 0 0 1 32 0v26"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g1">القاعة الرئيسية</figcaption><span class="no">01</span></figure>
+    <figure class="fr" style="--c1:#2b2f62;--a:200deg;--x:70%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 50h48M22 50v14M58 50v14M26 50c0-8 6-12 14-12s14 4 14 12"/><circle cx="40" cy="28" r="6"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g2">طاولة الملكة</figcaption><span class="no">02</span></figure>
+    <figure class="fr" style="--c1:#1c2c5c;--x:30%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M50 18a22 22 0 1 0 12 36A18 18 0 1 1 50 18z"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g3">ركن المواليد</figcaption><span class="no">03</span></figure>
+    <figure class="fr" style="--c1:#26346a;--a:140deg;--x:60%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 58h56M16 58V40h48v18M24 40v-8h32v8"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g4">مجلس الرجال</figcaption><span class="no">04</span></figure>
+    <figure class="fr" style="--c1:#303a74;--x:50%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M40 8v14M22 30h36M26 30q14 20 28 0M32 40v8M40 42v10M48 40v8"/><circle cx="40" cy="58" r="3"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g5">الإضاءة</figcaption><span class="no">05</span></figure>
+    <figure class="fr" style="--c1:#1f2b5e;--a:190deg;--x:25%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M22 34h30v14a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12z"/><path d="M52 38h4a6 6 0 0 1 0 12h-4M30 26c0-4 4-4 4-8M40 26c0-4 4-4 4-8"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g6">الضيافة</figcaption><span class="no">06</span></figure>
+    <figure class="fr" style="--c1:#283770;--x:75%"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 68V24h40v44M30 68V40h20v28"/><path d="M40 10l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" fill="currentColor" fill-opacity=".4"/></svg><span class="ph-t" data-t="ph">صورة لاحقاً</span><figcaption class="lb" data-t="g7">المدخل</figcaption><span class="no">07</span></figure>
+  </div>
+</section>
+
+<section class="tour" id="tour">
+  <div class="wrap center">
+    <span class="kicker rv" data-t="tKick">جولة افتراضية</span>
+    <h2 class="h2 rv" style="--d:.1s" data-t="tH">تجوّلوا في الثريا <span class="silver">قبل الزيارة</span></h2>
+    <p class="lead rv" style="--d:.2s" data-t="tP">في النسخة النهائية نضيف جولة ثلاثية الأبعاد للقاعة الحقيقية، يتنقّل فيها الضيف بين الأقسام من جواله قبل أن يزورها.</p>
+    <div class="t-stage rv" style="--d:.3s" id="tStage" aria-hidden="true">
+      <div class="t-room" id="tRoom">
+        <div class="t-ceil"></div><div class="t-floor"></div>
+        <svg class="t-back" viewBox="0 0 300 200" fill="none" stroke="currentColor"><path d="M40 200V95a110 110 0 0 1 220 0v105" stroke-opacity=".7"/><path d="M70 200V100a80 80 0 0 1 160 0v100" stroke-opacity=".35"/><path d="M110 196v-30q0-12 12-12h56q12 0 12 12v30" stroke-opacity=".8"/><circle cx="150" cy="60" r="60" fill="#dfe6ff" fill-opacity=".06" stroke="none"/></svg>
+      </div>
+      <span class="t-badge" data-t="tBadge">قريباً</span>
+      <span class="t-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+      <span class="t-label" data-t="tLabel">معاينة توضيحية · حرّك المؤشر لتغيير الزاوية</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="kicker rv" data-t="cKick">التواصل والحجز</span>
+      <h2 class="h2 rv" style="--d:.1s" data-t="cH">لنرتّب مناسبتكم <span class="silver">القادمة</span></h2>
+      <p class="lead rv" style="--d:.2s" data-t="cP">اختاروا نوع المناسبة ثم أرسلوا لنا مباشرة على واتساب، وسنرد عليكم بالمواعيد المتاحة والتفاصيل.</p>
+      <div class="chips rv" style="--d:.3s" id="chips" role="group">
+        <button class="chip" type="button" aria-pressed="true" data-k="c1">الملكة</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="c2">استقبال مولود</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="c3">زواج صغير</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="c4">مناسبة أخرى</button>
+      </div>
+      <a class="btn rv" style="--d:.4s" id="cWa" data-mag href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#ic-wa"/></svg><span data-t="cBtn">أرسل عبر واتساب</span></a>
+    </div>
+    <div class="c-card rv" style="--d:.2s">
+      <svg class="mini" aria-hidden="true" viewBox="0 0 40 40" style="color:#c9d1e3"><use href="#mk"/></svg>
+      <div class="c-row"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b data-t="locH">الموقع</b><span data-t="loc">حي المهدية، غرب الرياض</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=%D9%82%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D8%AB%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D9%85%D9%87%D8%AF%D9%8A%D8%A9+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener" data-t="map">عرض على خرائط قوقل</a></div></div>
+      <div class="c-row"><svg width="20" height="20"><use href="#ic-wa"/></svg><div><b data-t="waH">واتساب</b><a href="https://wa.me/966580931398" target="_blank" rel="noopener" dir="ltr">058 093 1398</a></div></div>
+      <div class="c-row"><svg width="20" height="20" viewBox="0 0 30 30"><use href="#spark"/></svg><div><b data-t="rateH">تقييم الضيوف</b><span data-t="rate">٤٫٥ من ٥ على قوقل، من ٤٠٢ مراجعة</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <svg class="mark" aria-hidden="true" style="color:#c9d1e3"><use href="#mk"/></svg>
+  <div class="fname" data-t="brand">قاعة الثريا</div>
+  <p data-t="foot">نموذج تصميم تجريبي من <b>استوديو فانوس</b> — النسخة النهائية بصور القاعة الحقيقية وتفاصيلها.</p>
+</footer>
+</main>
+
+<div class="note" data-t="note">نموذج تجريبي من <b>استوديو فانوس</b></div>
+<a class="wa" id="waFloat" data-mag href="https://wa.me/966580931398" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="24" height="24"><use href="#ic-wa"/></svg></a>
+
+<script>
+var WA='966580931398';
+var T={
+ ar:{
+  title:'قاعة الثريا | حي المهدية، الرياض', brand:'قاعة الثريا', brandSub:'حي المهدية · الرياض',
+  nav1:'القاعة', nav2:'المناسبات', nav3:'الأقسام', nav4:'الباقات', nav5:'المعرض', nav6:'التواصل', book:'احجز موعدك',
+  heroKick:'غرب الرياض · حي المهدية', name:'قاعة الثريا', heroSub:'لمناسباتكم القريبة من القلب',
+  heroP:'قاعة هادئة بأجواء حميمة، تحتضن الملكات واستقبال المواليد واللقاءات العائلية، في مكان نظيف ومرتّب بعناية يذكرها ضيوفها.',
+  cta1:'تواصل عبر واتساب', cta2:'اكتشف المناسبات', reviews:'مراجعة على قوقل',
+  aboutCap:'مكان لصورة القاعة الحقيقية', aboutKick:'عن القاعة', aboutH:'مساحة هادئة<br><span class="silver">تليق بلحظاتكم الخاصة</span>',
+  aboutP:'في حي المهدية غرب الرياض، تستقبل قاعة الثريا المناسبات التي تجمع الأهل والمقرّبين. حجمٌ حميم يجعل كل ضيف قريباً، وأجواء هادئة، ونظافة وترتيب يتكرر ذكرهما في تقييمات الضيوف.',
+  s1:'متوسط التقييم على قوقل', s2:'مراجعة كتبها الضيوف', mentL:'مما يتكرر في التقييمات:', m1:'النظافة', m2:'الترتيب',
+  occKick:'المناسبات', occH:'ثلاث مناسبات… <span class="silver">ومكان واحد يحتضنها</span>',
+  o1h:'الملكة', o1t:'عقد القران · لقاء العائلتين', o1p:'بداية الحكاية في أجواء دافئة وهادئة؛ تنسيق أنيق لطاولة الملكة ومساحة تجمع العائلتين براحة.',
+  o2h:'استقبال المواليد', o2t:'مباركة · استقبال المهنئين', o2p:'احتفوا بالقادم الجديد مع الأهل والصديقات، في مساحة مريحة ومرتبة تستقبل المهنئين بهدوء.',
+  o3h:'زواج صغير ولقاءات عائلية', o3t:'زواج محدود · تخرج · لمّة', o3p:'حين يكون العدد قليلاً والفرحة كبيرة؛ حجم مناسب يجعل الحفل دافئاً وكل ضيف قريباً.',
+  wKick:'الأقسام', wH:'قسمان… <span class="silver">لراحة الجميع</span>',
+  menH:'قسم الرجال', menP:'مجلس استقبال مهيأ للتهنئة والضيافة وتقديم القهوة، بجلسات مرتبة تناسب المناسبات العائلية.', menL:['جلسات استقبال مرتبة','ركن للقهوة والضيافة','أجواء هادئة للتهنئة'], phW:'مكان لصورة قسم الرجال',
+  womH:'قسم النساء', womP:'قاعة النساء بتنسيق ناعم وإضاءة هادئة، تحتضن فرحة الملكة واستقبال المولود بكل خصوصية.', womL:['تنسيق قابل للتخصيص','مساحة مريحة للضيفات','عناية بالنظافة والترتيب'], phM:'مكان لصورة قسم النساء',
+  wNote:'تفاصيل الأقسام وسعتها تُعتمد من إدارة القاعة في النسخة النهائية.',
+  pKick:'الباقات', pH:'اختاروا مناسبتكم <span class="silver">ونرتّب الباقي</span>', pt1:'ملكة', pt2:'مواليد', pt3:'زواج صغير',
+  ex:'مثال توضيحي', priceL:'السعر', price:'حسب الطلب',
+  pk:[
+   {n:'باقة الملكة', f:'لعقد القران ولقاء العائلتين', l:['القاعة مجهّزة ومرتّبة','ركن ضيافة القهوة والشاي','تنسيق طاولة الملكة','خيارات الورد والإضاءة'], c:'اسأل عن باقة الملكة'},
+   {n:'باقة المواليد', f:'لاستقبال المهنئين بالمولود', l:['ركن استقبال المولود','تنسيق بالألوان التي تختارونها','ضيافة حلويات ومشروبات','مساحة مريحة للضيفات'], c:'اسأل عن باقة المواليد'},
+   {n:'باقة الزواج الصغير', f:'لحفل زواج بعدد محدود من الضيوف', l:['القاعة بقسميها','كوشة بتصميم هادئ','عشاء حسب الطلب','متابعة طوال الحفل'], c:'اسأل عن باقة الزواج الصغير'}
+  ],
+  pNote:'الباقات أمثلة توضيحية؛ التفاصيل والأسعار الفعلية تُحدد مع إدارة القاعة.',
+  gKick:'المعرض', gH:'شريطٌ من <span class="silver">اللحظات</span>', gP:'إطارات مخصصة لصور القاعة الحقيقية؛ ما ترونه الآن تصاميم مؤقتة للعرض فقط.', ph:'صورة لاحقاً',
+  g1:'القاعة الرئيسية', g2:'طاولة الملكة', g3:'ركن المواليد', g4:'مجلس الرجال', g5:'الإضاءة', g6:'الضيافة', g7:'المدخل',
+  tKick:'جولة افتراضية', tH:'تجوّلوا في الثريا <span class="silver">قبل الزيارة</span>', tP:'في النسخة النهائية نضيف جولة ثلاثية الأبعاد للقاعة الحقيقية، يتنقّل فيها الضيف بين الأقسام من جواله قبل أن يزورها.',
+  tBadge:'قريباً', tLabel:'معاينة توضيحية · حرّك المؤشر لتغيير الزاوية',
+  cKick:'التواصل والحجز', cH:'لنرتّب مناسبتكم <span class="silver">القادمة</span>', cP:'اختاروا نوع المناسبة ثم أرسلوا لنا مباشرة على واتساب، وسنرد عليكم بالمواعيد المتاحة والتفاصيل.',
+  c1:'الملكة', c2:'استقبال مولود', c3:'زواج صغير', c4:'مناسبة أخرى', cBtn:'أرسل عبر واتساب',
+  locH:'الموقع', loc:'حي المهدية، غرب الرياض', map:'عرض على خرائط قوقل', waH:'واتساب', rateH:'تقييم الضيوف', rate:'٤٫٥ من ٥ على قوقل، من ٤٠٢ مراجعة',
+  foot:'نموذج تصميم تجريبي من <b>استوديو فانوس</b> — النسخة النهائية بصور القاعة الحقيقية وتفاصيلها.',
+  note:'نموذج تجريبي من <b>استوديو فانوس</b>',
+  waMsg:'السلام عليكم، أرغب في الاستفسار عن حجز قاعة الثريا لمناسبة: ', waGen:'السلام عليكم، أرغب في الاستفسار عن حجز قاعة الثريا', waPk:'السلام عليكم، أرغب في معرفة تفاصيل وسعر: '
+ },
+ en:{
+  title:'Al-Thurayya Hall | Al-Mahdiyah, Riyadh', brand:'Al-Thurayya Hall', brandSub:'Al-Mahdiyah · Riyadh',
+  nav1:'The Hall', nav2:'Occasions', nav3:'Sections', nav4:'Packages', nav5:'Gallery', nav6:'Contact', book:'Book a Visit',
+  heroKick:'West Riyadh · Al-Mahdiyah', name:'Al-Thurayya', heroSub:'For the moments closest to your heart',
+  heroP:'A calm, intimate hall for milka ceremonies, newborn receptions and family gatherings — beautifully clean and thoughtfully arranged, just as its guests describe it.',
+  cta1:'Chat on WhatsApp', cta2:'Explore Occasions', reviews:'Google reviews',
+  aboutCap:'Space for a real photo of the hall', aboutKick:'About the Hall', aboutH:'A quiet space<br><span class="silver">for your special moments</span>',
+  aboutP:'In Al-Mahdiyah, west Riyadh, Al-Thurayya Hall welcomes the occasions that bring family and close friends together. An intimate size that keeps every guest close, a calm atmosphere, and the cleanliness and order guests mention again and again in their reviews.',
+  s1:'average rating on Google', s2:'reviews written by guests', mentL:'Often mentioned in reviews:', m1:'Cleanliness', m2:'Arrangement',
+  occKick:'Occasions', occH:'Three occasions, <span class="silver">one place to hold them</span>',
+  o1h:'Milka', o1t:'Marriage contract · Two families', o1p:'The beginning of your story in a warm, calm setting — an elegant milka table and a comfortable space for both families.',
+  o2h:'Newborn Reception', o2t:'Blessings · Welcoming guests', o2p:'Celebrate the new arrival with family and friends, in a comfortable, well-kept space that receives well-wishers in calm.',
+  o3h:'Small Weddings &amp; Family', o3t:'Intimate wedding · Graduation · Gathering', o3p:'When the guest list is small and the joy is big — the right size to keep the celebration warm and every guest close.',
+  wKick:'Sections', wH:'Two sections, <span class="silver">comfort for all</span>',
+  menH:"Men's Section", menP:'A reception majlis ready for congratulations, hospitality and Arabic coffee, with neatly arranged seating for family occasions.', menL:['Neatly arranged reception seating','Coffee &amp; hospitality corner','A calm setting for congratulations'], phW:"Space for a photo of the men's section",
+  womH:"Women's Section", womP:"The women's hall, with soft décor and gentle lighting, holds the joy of a milka or a newborn reception in full privacy.", womL:['Customisable décor','A comfortable space for guests','Care for cleanliness &amp; order'], phM:"Space for a photo of the women's section",
+  wNote:'Section details and capacity will be confirmed by the hall management in the final version.',
+  pKick:'Packages', pH:'Choose your occasion, <span class="silver">we arrange the rest</span>', pt1:'Milka', pt2:'Newborn', pt3:'Small Wedding',
+  ex:'Illustrative example', priceL:'Price', price:'On request',
+  pk:[
+   {n:'Milka Package', f:'For the marriage contract and the two families', l:['Hall prepared and arranged','Coffee &amp; tea hospitality corner','Milka table styling','Flower &amp; lighting options'], c:'Ask about the Milka Package'},
+   {n:'Newborn Package', f:'For welcoming well-wishers for the new baby', l:['Newborn reception corner','Décor in the colours you choose','Sweets &amp; drinks hospitality','A comfortable space for guests'], c:'Ask about the Newborn Package'},
+   {n:'Small Wedding Package', f:'For a wedding with a limited guest list', l:['Both sections of the hall','A calm, elegant kosha','Dinner on request','Coordination throughout the event'], c:'Ask about the Small Wedding Package'}
+  ],
+  pNote:'Packages are illustrative examples; actual details and prices are set with the hall management.',
+  gKick:'Gallery', gH:'A filmstrip of <span class="silver">moments</span>', gP:'Frames reserved for real photos of the hall; what you see now are temporary placeholders for this preview.', ph:'Photo soon',
+  g1:'Main Hall', g2:'Milka Table', g3:'Newborn Corner', g4:"Men's Majlis", g5:'Lighting', g6:'Hospitality', g7:'Entrance',
+  tKick:'Virtual Tour', tH:'Walk through Al-Thurayya <span class="silver">before you visit</span>', tP:'In the final version, we add a 3D tour of the real hall, letting guests move between its sections from their phones before visiting.',
+  tBadge:'Coming soon', tLabel:'Illustrative preview · move your cursor to change the angle',
+  cKick:'Contact &amp; Booking', cH:'Let’s plan your <span class="silver">next occasion</span>', cP:'Choose your occasion, then message us directly on WhatsApp — we’ll reply with available dates and details.',
+  c1:'Milka', c2:'Newborn reception', c3:'Small wedding', c4:'Other occasion', cBtn:'Send via WhatsApp',
+  locH:'Location', loc:'Al-Mahdiyah, west Riyadh', map:'View on Google Maps', waH:'WhatsApp', rateH:'Guest rating', rate:'4.5 out of 5 on Google, from 402 reviews',
+  foot:'A demo design concept by <b>Fanoos Studios</b> — the final version will feature the hall’s real photos and details.',
+  note:'Demo by <b>Fanoos Studios</b>',
+  waMsg:'Hello, I would like to inquire about booking Al-Thurayya Hall for: ', waGen:'Hello, I would like to inquire about booking Al-Thurayya Hall', waPk:'Hello, I would like details and pricing for: '
+ }
+};
+
+(function(){
+  var doc=document.documentElement, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var lang='ar', $=function(id){return document.getElementById(id)}, hooks=[];
+  function clamp(v){return Math.max(0,Math.min(1,v))}
+  function fmt(n,dec,l){return Number(n).toLocaleString(l==='ar'?'ar-SA':'en-US',{minimumFractionDigits:dec||0,maximumFractionDigits:dec||0})}
+  function numText(el,v,l){return fmt(v,+el.dataset.dec||0,l)}
+  function waLink(msg){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
+  // magnetic buttons: pull toward the cursor within ~80px, inner label trails 40% behind, lerps back on leave
+  (function(){
+    var els=Array.prototype.slice.call(document.querySelectorAll('[data-mag]'));
+    els.forEach(function(el){
+      if(el.querySelector('.mag-in'))return;
+      var s=document.createElement('span');s.className='mag-in';
+      if(el.dataset.t){s.dataset.t=el.dataset.t;el.removeAttribute('data-t')}
+      while(el.firstChild)s.appendChild(el.firstChild);
+      el.appendChild(s);
+    });
+    if(matchMedia('(hover:none),(pointer:coarse)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var R=80,MAX=14,PULL=.32,mx=-1e5,my=-1e5,raf=0;
+    var items=els.map(function(el){return {el:el,inner:el.querySelector('.mag-in'),x:0,y:0}});
+    function px(v){return v.toFixed(2)+'px'}
+    function tick(){
+      raf=0;var moving=false;
+      items.forEach(function(it){
+        var r=it.el.getBoundingClientRect(),tx=0,ty=0;
+        if(r.width){
+          var dx=mx-(r.left+r.width/2-it.x),dy=my-(r.top+r.height/2-it.y);
+          var ex=Math.max(0,Math.abs(dx)-r.width/2),ey=Math.max(0,Math.abs(dy)-r.height/2),d=Math.sqrt(ex*ex+ey*ey);
+          if(d<R){var f=1-d/R;tx=dx*PULL*f;ty=dy*PULL*f;var m=Math.sqrt(tx*tx+ty*ty);if(m>MAX){tx*=MAX/m;ty*=MAX/m}}
+        }
+        it.x+=(tx-it.x)*.16;it.y+=(ty-it.y)*.16;
+        if(Math.abs(tx-it.x)<.05&&Math.abs(ty-it.y)<.05){it.x=tx;it.y=ty}else{moving=true}
+        var on=it.x||it.y;
+        it.el.style.translate=on?px(it.x)+' '+px(it.y):'';
+        if(it.inner)it.inner.style.translate=on?px(it.x*-.4)+' '+px(it.y*-.4):'';
+      });
+      if(moving)kick();
+    }
+    function kick(){if(!raf)raf=requestAnimationFrame(tick)}
+    function away(){mx=my=-1e5;kick()}
+    addEventListener('pointermove',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;kick()},{passive:true});
+    document.documentElement.addEventListener('mouseleave',away);
+    addEventListener('blur',away);
+    addEventListener('scroll',kick,{passive:true});
+  })();
+
+  function apply(l){
+    var d=T[l]; lang=l;
+    doc.lang=l; doc.dir=l==='ar'?'rtl':'ltr'; document.title=d.title;
+    document.querySelectorAll('[data-t]').forEach(function(el){
+      var v=d[el.dataset.t];
+      if(Array.isArray(v)){var lis=el.children;if(lis.length===v.length){v.forEach(function(x,i){lis[i].innerHTML=x})}else{el.innerHTML=v.map(function(x){return '<li>'+x+'</li>'}).join('')}}
+      else if(v!=null){el.innerHTML=v}
+    });
+    document.querySelectorAll('[data-num]').forEach(function(el){if(el.dataset.done)el.textContent=numText(el,el.dataset.num,l)});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
+    movePill(); hooks.forEach(function(f){f(l)});
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  function movePill(){var on=document.querySelector('.lang button.on'),p=$('pill');if(!on)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px'}
+
+  var saved=null; try{saved=localStorage.getItem('lang')}catch(e){}
+  var q=null; try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+
+  // reveal on view, with fallbacks so nothing stays hidden
+  document.querySelectorAll('[data-stagger]').forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.setProperty('--d',(i*0.08)+'s')})});
+  var pending=Array.prototype.slice.call(document.querySelectorAll('.rv'));
+  function reveal(el){el.classList.add('in')}
+  function sweepPending(){
+    if(!pending.length)return; var h=innerHeight;
+    pending=pending.filter(function(el){if(el.classList.contains('in'))return false;var r=el.getBoundingClientRect();if(r.top<h*0.96&&r.bottom>-h*0.5){reveal(el);return false}return true});
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){reveal(e.target);io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -5% 0px'});
+    pending.forEach(function(el){io.observe(el)});
+  }else{pending.forEach(reveal);pending=[]}
+  setTimeout(sweepPending,1600);
+  setTimeout(function(){pending.forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*3)reveal(el)})},5000);
+
+  // hero intro: constellation draws itself
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+    document.querySelectorAll('.hero .rv').forEach(reveal);
+    $('cluster').classList.add('on');
+  })});
+
+  // count-ups
+  function countUp(el){
+    var end=+el.dataset.num;
+    if(reduce){el.dataset.done=1;el.textContent=numText(el,end,lang);return}
+    var t0=performance.now();(function tick(t){var p=Math.min(1,(t-t0)/1900),v=end*(1-Math.pow(1-p,4));el.textContent=numText(el,(+el.dataset.dec?v:Math.round(v)),lang);if(p<1)requestAnimationFrame(tick);else el.dataset.done=1})(t0);
+  }
+  var nums=document.querySelectorAll('[data-num]');
+  if('IntersectionObserver' in window){
+    var nio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;nio.unobserve(e.target);countUp(e.target)})},{threshold:.5});
+    nums.forEach(function(el){nio.observe(el)});
+  }else{nums.forEach(function(el){el.dataset.done=1;el.textContent=numText(el,el.dataset.num,lang)})}
+
+  // starfield canvas: few stars, ~30fps, paused when hidden
+  (function(){
+    var cv=$('sky'),hero=$('top'),ctx=cv.getContext&&cv.getContext('2d'); if(!ctx)return;
+    var stars=[],W=0,H=0,dpr=Math.min(1.5,window.devicePixelRatio||1),visible=true,last=0,shoot=null,nextShoot=performance.now()+6000;
+    function build(){
+      W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+      var n=Math.min(170,Math.round(W*H/8000));stars=[];
+      for(var i=0;i<n;i++){stars.push({x:Math.random()*W,y:Math.random()*H*.9,r:Math.random()<.12?Math.random()*1.1+1:Math.random()*.8+.25,a:Math.random()*.6+.25,s:Math.random()*1.4+.4,p:Math.random()*6.3})}
+    }
+    function draw(t){
+      ctx.clearRect(0,0,W,H);
+      for(var i=0;i<stars.length;i++){var s=stars[i],a=reduce?s.a:s.a*(.6+.4*Math.sin(t*.001*s.s+s.p));ctx.globalAlpha=a;ctx.fillStyle=s.r>1?'#eef2ff':'#c9d1e3';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,6.283);ctx.fill()}
+      if(!reduce){
+        if(!shoot&&t>nextShoot){shoot={x:W*(.2+Math.random()*.6),y:H*(.05+Math.random()*.25),l:0};nextShoot=t+9000+Math.random()*7000}
+        if(shoot){shoot.l+=0.018;var k=shoot.l,dx=doc.dir==='rtl'?-1:1,x=shoot.x+dx*k*260,y=shoot.y+k*120;
+          var g=ctx.createLinearGradient(x,y,x-dx*90,y-42);g.addColorStop(0,'rgba(238,242,255,'+(1-k)+')');g.addColorStop(1,'rgba(238,242,255,0)');
+          ctx.globalAlpha=1;ctx.strokeStyle=g;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-dx*90,y-42);ctx.stroke();if(k>=1)shoot=null}
+      }
+      ctx.globalAlpha=1;
+    }
+    function loop(t){if(!visible||document.hidden){raf=0;return}if(t-last>33){last=t;draw(t)}raf=requestAnimationFrame(loop)}
+    var raf=0;function start(){if(!raf&&!reduce)raf=requestAnimationFrame(loop)}
+    build();draw(performance.now());
+    var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){build();draw(performance.now())},200)});
+    if(reduce)return;
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)start()},{threshold:0}).observe(hero)}
+    document.addEventListener('visibilitychange',function(){if(!document.hidden)start()});
+    start();
+  })();
+
+  // scroll-linked
+  var nav=$('nav'),bar=$('progress'),hc=$('heroCopy'),cp=$('clusterPar'),sky=$('sky'),pars=document.querySelectorAll('[data-par]'),lastY=0,ticking=false;
+  function onScroll(){
+    var y=scrollY,h=innerHeight,max=doc.scrollHeight-h;
+    bar.style.transform='scaleX('+(max>0?y/max:0)+')';
+    nav.classList.toggle('solid',y>40);
+    nav.classList.toggle('hide',y>h*0.9&&y>lastY+2); if(y<lastY-2)nav.classList.remove('hide'); lastY=y;
+    if(!reduce&&y<h*1.2){var p=y/h;
+      hc.style.transform='translate3d(0,'+(-p*70)+'px,0)';hc.style.opacity=String(Math.max(0,1-p*1.3));
+      cp.style.transform='translateX(-50%) translate3d(0,'+(p*-40)+'px,0) scale('+(1+p*0.1)+') rotate('+(p*4)+'deg)';
+      sky.style.transform='translate3d(0,'+(p*50)+'px,0)'}
+    if(!reduce){pars.forEach(function(el){var r=el.parentNode.getBoundingClientRect();el.style.transform='translate3d(0,'+((r.top+r.height/2-h/2)*(+el.dataset.par))+'px,0)'})}
+    sweepPending(); ticking=false;
+  }
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  addEventListener('resize',onScroll);
+
+  // occasions: tall cards expand on hover / tap / focus
+  (function(){
+    var cards=Array.prototype.slice.call(document.querySelectorAll('.oc')),hoverable=matchMedia('(hover:hover) and (min-width:761px)');
+    function set(i){cards.forEach(function(c,j){c.classList.toggle('on',j===i);c.setAttribute('aria-expanded',j===i?'true':'false')})}
+    cards.forEach(function(c,i){
+      c.addEventListener('mouseenter',function(){if(hoverable.matches)set(i)});
+      c.addEventListener('focus',function(){set(i)});
+      c.addEventListener('click',function(){set(i)});
+    });
+  })();
+
+  // packages: segmented toggle + single crossfading card
+  (function(){
+    var seg=$('seg'),tabs=Array.prototype.slice.call(seg.querySelectorAll('button')),ind=$('segInd'),card=$('pkCard'),ai=0,tm;
+    function moveInd(){var t=tabs[ai];ind.style.left=t.offsetLeft+'px';ind.style.width=t.offsetWidth+'px'}
+    function fill(){
+      var p=T[lang].pk[ai];
+      $('pkName').innerHTML=p.n;$('pkFor').innerHTML=p.f;$('pkCta').innerHTML=p.c;
+      $('pkList').innerHTML=p.l.map(function(x){return '<li>'+x+'</li>'}).join('');
+      var tmp=document.createElement('div');tmp.innerHTML=p.n;
+      $('pkBtn').href=waLink(T[lang].waPk+tmp.textContent);
+    }
+    function set(i,focus){
+      if(i===ai&&!focus){return}
+      ai=i;
+      tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i?'true':'false');t.tabIndex=j===i?0:-1});
+      moveInd(); if(focus)tabs[i].focus();
+      if(reduce){fill();return}
+      clearTimeout(tm);card.classList.add('out');tm=setTimeout(function(){fill();card.classList.remove('out')},380);
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){set(i)});
+      t.addEventListener('keydown',function(e){var d=0;if(e.key==='ArrowRight')d=lang==='ar'?-1:1;else if(e.key==='ArrowLeft')d=lang==='ar'?1:-1;if(d){e.preventDefault();set((ai+d+tabs.length)%tabs.length,true)}});
+    });
+    addEventListener('resize',moveInd); if(document.fonts&&document.fonts.ready)document.fonts.ready.then(moveInd);
+    hooks.push(function(){fill();setTimeout(moveInd,0)});
+  })();
+
+  // filmstrip: arrows, drag, counter, reveal frames
+  (function(){
+    var strip=$('strip'),frames=Array.prototype.slice.call(strip.querySelectorAll('.fr')),cnt=$('sCnt'),n=frames.length;
+    function two(v){return v.toLocaleString(lang==='ar'?'ar-SA':'en-US',{minimumIntegerDigits:2})}
+    function current(){var r=strip.getBoundingClientRect(),c=r.left+r.width/2,best=0,bd=1e9;frames.forEach(function(f,i){var fr=f.getBoundingClientRect(),d=Math.abs(fr.left+fr.width/2-c);if(d<bd){bd=d;best=i}});return best}
+    function label(){cnt.textContent=two(current()+1)+' / '+two(n)}
+    function go(dir){var i=Math.max(0,Math.min(n-1,current()+dir)),f=frames[i],r=strip.getBoundingClientRect(),fr=f.getBoundingClientRect();strip.scrollBy({left:(fr.left+fr.width/2)-(r.left+r.width/2),behavior:reduce?'auto':'smooth'})}
+    $('sPrev').addEventListener('click',function(){go(-1)});
+    $('sNext').addEventListener('click',function(){go(1)});
+    var st=false;strip.addEventListener('scroll',function(){if(!st){st=true;requestAnimationFrame(function(){label();st=false})}},{passive:true});
+    var down=null,moved=false;
+    strip.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down={x:e.clientX,s:strip.scrollLeft};moved=false});
+    addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-down.x;if(Math.abs(dx)>4){moved=true;strip.classList.add('drag')}strip.scrollLeft=down.s-dx});
+    addEventListener('pointerup',function(){if(!down)return;down=null;if(moved){var keep=strip.scrollLeft;strip.classList.remove('drag');strip.scrollLeft=keep;go(0)}});
+    if('IntersectionObserver' in window){var fio=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('in',e.intersectionRatio>.45)})},{root:strip,threshold:[0,.45,.9]});frames.forEach(function(f){fio.observe(f)})}else{frames.forEach(function(f){f.classList.add('in')})}
+    hooks.push(function(){setTimeout(label,0)}); label();
+  })();
+
+  // tour teaser: pointer tilt, walk loop only while visible
+  (function(){
+    var st=$('tStage'),room=$('tRoom');
+    function tilt(x,y){var r=st.getBoundingClientRect(),px=(x-r.left)/r.width-.5,py=(y-r.top)/r.height-.5;room.style.transform='rotateY('+(px*-14).toFixed(2)+'deg) rotateX('+(py*8).toFixed(2)+'deg)'}
+    if(!reduce){
+      st.addEventListener('mousemove',function(e){tilt(e.clientX,e.clientY)});
+      st.addEventListener('touchmove',function(e){tilt(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+      st.addEventListener('mouseleave',function(){room.style.transform=''});
+      if('IntersectionObserver' in window){new IntersectionObserver(function(es){st.classList.toggle('run',es[0].isIntersecting)}).observe(st)}else{st.classList.add('run')}
+    }
+  })();
+
+  // contact chips -> WhatsApp message
+  (function(){
+    var chips=Array.prototype.slice.call(document.querySelectorAll('.chip')),btn=$('cWa'),k='c1';
+    function upd(){btn.href=waLink(T[lang].waMsg+T[lang][k]);$('heroWa').href=waLink(T[lang].waGen);$('waFloat').href=waLink(T[lang].waGen)}
+    chips.forEach(function(c){c.addEventListener('click',function(){k=c.dataset.k;chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});upd()})});
+    hooks.push(upd);
+  })();
+
+  apply(q==='en'||q==='ar'?q:(saved==='en'?'en':'ar'));
+  addEventListener('resize',movePill); if(document.fonts&&document.fonts.ready)document.fonts.ready.then(movePill);
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.dataset.lang===lang)return;
+      var m=$('main');
+      if(reduce){apply(b.dataset.lang);return}
+      m.classList.add('swap');
+      setTimeout(function(){apply(b.dataset.lang);m.classList.remove('swap')},320);
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>
