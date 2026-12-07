@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قصر حكايتي لك | حي بدر، الرياض</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f2e8d5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --paper:#f2e8d5; --paper2:#e8dabe; --paper3:#faf5ea;
+  --ink:#1d1a16; --ink2:#3b342a; --mute:#6b5e4b;
+  --ox:#6b1e23; --ox-d:#4b1519; --gilt:#a8843a; --gilt-l:#d2b26a;
+  --rule:rgba(29,26,22,.2); --rule-s:rgba(29,26,22,.1);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s6:48px; --s8:64px; --s12:96px; --s16:128px;
+  --r1:2px; --r2:999px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+html[lang=ar]{--fd:"Aref Ruqaa",serif;--fh:"Amiri",serif;--fb:"Amiri",serif;
+  --t1:.875rem;--t2:1rem;--t3:1.1875rem;--t4:1.5rem;--t5:clamp(1.875rem,5.4vw,3.125rem);--t6:clamp(3.25rem,14vw,7.5rem);--lh:1.95}
+html[lang=en]{--fd:"Cormorant Garamond",Georgia,serif;--fh:"Cormorant Garamond",Georgia,serif;--fb:"Lora",Georgia,serif;
+  --t1:.8125rem;--t2:.9375rem;--t3:1.0625rem;--t4:1.5rem;--t5:clamp(2.125rem,5vw,3.375rem);--t6:clamp(3.25rem,11vw,6.75rem);--lh:1.7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);font-size:var(--t3);line-height:var(--lh);background:var(--paper);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(120% 80% at 50% 0%,transparent 55%,rgba(120,90,40,.10)),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block}
+:focus-visible{outline:2px solid var(--gilt);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2 * var(--s3));margin-inline:auto}
+.sec{padding-block:var(--s12)}
+@media (max-width:720px){.sec{padding-block:var(--s8)}}
+
+/* type */
+.ch-head{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s3);color:var(--gilt)}
+.ch-no{font-family:var(--fd);font-size:var(--t4);line-height:1.2;white-space:nowrap}
+html[lang=en] .ch-no{font-style:italic;font-weight:500}
+.ch-rule{flex:1;height:1px;background:linear-gradient(to left,var(--gilt),transparent)}
+html[dir=ltr] .ch-rule{background:linear-gradient(to right,var(--gilt),transparent)}
+.ch-pg{font-family:var(--fh);font-size:var(--t2);color:var(--mute)}
+.h2{font-family:var(--fh);font-weight:700;font-size:var(--t5);line-height:1.35;color:var(--ink);max-width:16ch}
+html[lang=en] .h2{font-weight:500;line-height:1.08;letter-spacing:-.01em}
+.h2 em{font-style:normal;color:var(--ox)}
+html[lang=en] .h2 em{font-style:italic}
+.lead{color:var(--ink2);max-width:58ch;margin-top:var(--s3)}
+.cap{font-size:var(--t1);color:var(--mute);line-height:1.6}
+html[lang=en] .cap{font-style:italic}
+.orn{width:72px;height:16px;color:var(--gilt);margin-block:var(--s3)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:var(--s1) var(--s3);border-radius:var(--r1);font-family:var(--fb);font-size:var(--t2);font-weight:700;line-height:1.3;background:var(--ox);color:var(--paper3);box-shadow:inset 0 0 0 1px var(--ox);transition:background-color .5s var(--ease),color .5s var(--ease),box-shadow .5s var(--ease);white-space:nowrap;will-change:transform}
+html[lang=en] .btn{font-weight:500;letter-spacing:.02em}
+.btn .mag-in{display:inline-flex;align-items:center;gap:var(--s1);will-change:transform}
+.btn:hover{background:var(--ox-d)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper3)}
+.btn.gilt{background:var(--gilt-l);color:var(--ox-d);box-shadow:none}
+.btn.gilt:hover{background:var(--paper3)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .6s var(--ease),box-shadow .6s var(--ease),transform .7s var(--ease)}
+.hd.solid{background:rgba(242,232,213,.96);box-shadow:0 1px 0 var(--rule-s)}
+.hd.hide{transform:translateY(-100%)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:72px}
+.brand{display:flex;align-items:center;gap:var(--s1);min-width:0}
+.seal{width:44px;height:44px;flex:none;color:var(--ox)}
+.brand-t{font-family:var(--fd);font-size:var(--t4);line-height:1.1;white-space:nowrap;color:var(--ink)}
+html[lang=en] .brand-t{font-size:var(--t4);font-weight:600}
+.menu{display:flex;gap:var(--s3);font-size:var(--t2)}
+.menu a{position:relative;padding-block:var(--s1);color:var(--ink2);transition:color .4s var(--ease)}
+.menu a::after{content:"";position:absolute;inset-inline:0;bottom:4px;height:1px;background:var(--ox);transform:scaleX(0);transition:transform .6s var(--ease)}
+.menu a:hover{color:var(--ox)} .menu a:hover::after{transform:scaleX(1)}
+.hd-act{display:flex;align-items:center;gap:var(--s2)}
+.lang{position:relative;display:flex;border-radius:var(--r2);box-shadow:inset 0 0 0 1px var(--rule);padding:4px}
+.lang button{position:relative;z-index:1;min-width:44px;min-height:36px;padding-inline:var(--s1);border-radius:var(--r2);font-family:"Lora","Amiri",serif;font-size:var(--t1);transition:color .4s var(--ease)}
+.lang button.on{color:var(--paper3)}
+.lang .pill{position:absolute;top:4px;bottom:4px;border-radius:var(--r2);background:var(--ink);transition:left .5s var(--ease),width .5s var(--ease)}
+.hd-cta{min-height:44px;padding-inline:var(--s2)}
+@media (max-width:1000px){.menu{display:none}}
+@media (max-width:520px){.brand-t{display:none}.hd-cta{font-size:var(--t1);padding-inline:var(--s2)}.hd-act{gap:var(--s1)}}
+
+/* progress ribbon */
+.ribbon{position:fixed;top:0;inset-inline:0;height:2px;z-index:60;background:var(--gilt);transform:scaleX(0);transform-origin:right}
+html[dir=ltr] .ribbon{transform-origin:left}
+
+/* hero / title page */
+.hero{padding-top:calc(72px + var(--s6));padding-bottom:var(--s8);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s6);align-items:center}
+.tp{position:relative;padding:var(--s6) var(--s4);text-align:center}
+.tp::before,.tp::after{content:"";position:absolute;pointer-events:none;border:1px solid var(--ink)}
+.tp::before{inset:0}
+.tp::after{inset:var(--s1);border-color:var(--gilt)}
+.eyebrow{font-size:var(--t2);color:var(--mute);letter-spacing:.02em}
+html[lang=en] .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:var(--t1)}
+.hero-t{margin-top:var(--s2);font-weight:400}
+.hero-t .a{display:block;font-family:var(--fh);font-size:var(--t4);color:var(--ox);line-height:1.2}
+html[lang=en] .hero-t .a{font-style:italic}
+.hero-t .b{display:block;font-family:var(--fd);font-size:var(--t6);line-height:1.15;color:var(--ink);font-weight:700}
+html[lang=en] .hero-t .b{font-weight:600;letter-spacing:-.02em;line-height:1}
+.tag{font-size:var(--t4);font-family:var(--fh);line-height:1.6;color:var(--ink2);max-width:28ch;margin-inline:auto}
+html[lang=en] .tag{font-style:italic;line-height:1.35}
+.rate{display:inline-flex;align-items:center;gap:var(--s1);margin-top:var(--s3);font-size:var(--t2);color:var(--ink2);flex-wrap:wrap;justify-content:center}
+.stars{display:flex;gap:2px;color:var(--gilt)} .stars svg{width:16px;height:16px}
+.rate b{font-family:var(--fh);font-size:var(--t4);color:var(--ink);line-height:1}
+.ctas{display:flex;gap:var(--s2);justify-content:center;flex-wrap:wrap;margin-top:var(--s4)}
+.hero-art{position:relative;will-change:transform}
+.hero-art svg{width:100%;height:auto;max-width:460px;margin-inline:auto}
+.draw-ink{fill:none;stroke:var(--ink);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.draw-gilt{fill:none;stroke:var(--gilt);stroke-width:1.2;stroke-linecap:round}
+.js .draw .ln{stroke-dasharray:1;stroke-dashoffset:1}
+.js .draw.go .ln{animation-name:draw;animation-duration:2.6s;animation-timing-function:cubic-bezier(.2,.7,.2,1);animation-fill-mode:forwards;animation-delay:var(--dd,0s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.fill-in{opacity:0;transition:opacity 1.6s var(--ease) 1.6s}
+.draw.go .fill-in,.no-js .fill-in{opacity:1}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;max-width:220px;margin-inline:auto;margin-bottom:calc(-1 * var(--s2))}.hero{padding-top:calc(72px + var(--s2))}.tp{padding:var(--s6) var(--s3)}}
+
+/* contents */
+.toc{margin-top:var(--s8);display:grid;grid-template-columns:200px 1fr;gap:var(--s4);border-top:1px solid var(--rule);padding-top:var(--s4)}
+.toc h2{font-family:var(--fd);font-size:var(--t4);color:var(--ox);font-weight:400;line-height:1.3}
+html[lang=en] .toc h2{font-style:italic;font-weight:500}
+.toc ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s6)}
+.toc a{display:flex;align-items:baseline;gap:var(--s1);min-height:44px;padding-block:var(--s1);font-size:var(--t2);color:var(--ink2);transition:color .4s var(--ease)}
+.toc a:hover{color:var(--ox)}
+.toc a i{font-style:normal;font-family:var(--fh);color:var(--gilt);min-width:2ch}
+.toc a .dots{flex:1;border-bottom:1px dotted var(--rule);transform:translateY(-4px)}
+@media (max-width:720px){.toc{grid-template-columns:1fr;gap:var(--s1)}.toc ol{grid-template-columns:1fr}}
+
+/* chapter 1 */
+.ab{display:grid;grid-template-columns:1.3fr .7fr;gap:var(--s8);margin-top:var(--s6);align-items:start}
+.prose p+p{margin-top:var(--s2)}
+.prose .dropcap::first-letter{font-family:var(--fd);font-size:3.4em;line-height:.9;color:var(--ox);float:right;margin-inline-end:var(--s1);margin-top:var(--s1)}
+html[dir=ltr] .prose .dropcap::first-letter{float:left;font-family:"Cormorant Garamond",serif;font-weight:600}
+.margin{border-inline-start:1px solid var(--gilt);padding-inline-start:var(--s3)}
+.margin h3{font-family:var(--fh);font-size:var(--t2);color:var(--gilt);font-weight:700;margin-bottom:var(--s2)}
+html[lang=en] .margin h3{font-family:var(--fb);letter-spacing:.16em;text-transform:uppercase;font-size:var(--t1);font-weight:500}
+.margin li{list-style:none;padding-block:var(--s2);border-bottom:1px solid var(--rule-s);font-size:var(--t3);line-height:1.6}
+.margin li span{display:block;font-size:var(--t1);color:var(--mute)}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);margin-top:var(--s8);border-block:1px solid var(--rule)}
+.fig{padding:var(--s4) var(--s3);border-inline-start:1px solid var(--rule)}
+.fig:first-child{border-inline-start:0}
+.fig b{display:block;font-family:var(--fh);font-size:var(--t5);line-height:1.1;color:var(--ink);font-weight:700}
+html[lang=en] .fig b{font-weight:600}
+.fig span{font-size:var(--t2);color:var(--mute)}
+@media (max-width:860px){.ab{grid-template-columns:1fr;gap:var(--s6)}.figs{grid-template-columns:1fr}.fig{border-inline-start:0;border-top:1px solid var(--rule)}.fig:first-child{border-top:0}}
+
+/* chapter 2 spaces */
+.spaces{margin-top:var(--s6);border-top:1px solid var(--ink)}
+.sp{display:grid;grid-template-columns:64px 1fr 1.2fr 180px;gap:var(--s4);align-items:center;padding-block:var(--s4);border-bottom:1px solid var(--rule)}
+.sp-n{font-family:var(--fd);font-size:var(--t5);color:var(--gilt);line-height:1}
+.sp h3{font-family:var(--fh);font-size:var(--t4);font-weight:700;line-height:1.3}
+html[lang=en] .sp h3{font-weight:600}
+.sp p{color:var(--ink2);font-size:var(--t2)}
+.sp .cap{text-align:end}
+.sp.hl{background:linear-gradient(to left,rgba(107,30,35,.07),transparent)}
+.sp.hl h3{color:var(--ox)}
+.sp-badge{display:inline-block;margin-inline-start:var(--s1);font-family:var(--fb);font-size:var(--t1);color:var(--ox);border:1px solid var(--ox);border-radius:var(--r2);padding:0 var(--s1);vertical-align:middle;font-weight:400}
+.note{margin-top:var(--s3)}
+@media (max-width:860px){.sp{grid-template-columns:48px 1fr;gap:var(--s1) var(--s2)}.sp p,.sp .cap{grid-column:2}.sp .cap{text-align:start}}
+
+/* chapter 3 night */
+.night{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.night .h2{color:var(--paper3)} .night .h2 em{color:var(--gilt-l)}
+.night .lead{color:rgba(242,232,213,.75)}
+.night .cap{color:rgba(242,232,213,.55)}
+.nt{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--s8);margin-top:var(--s6)}
+.nt-side{position:sticky;top:calc(72px + var(--s4));align-self:start}
+.clock{font-family:var(--fh);font-size:var(--t6);line-height:1;color:var(--gilt-l);font-weight:700;transition:opacity .4s var(--ease)}
+html[lang=en] .clock{font-weight:500}
+.clock-l{font-size:var(--t2);color:rgba(242,232,213,.6);margin-top:var(--s1)}
+.tl{position:relative;list-style:none;padding-inline-start:var(--s6)}
+.tl::before,.tl::after{content:"";position:absolute;inset-inline-start:11px;top:var(--s1);bottom:var(--s1);width:1px;background:rgba(242,232,213,.2)}
+.tl::after{background:var(--gilt-l);transform-origin:top;transform:scaleY(var(--fill,0))}
+.tl li{position:relative;padding-bottom:var(--s8)}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;inset-inline-start:calc(-1 * var(--s6) + 5px);top:var(--s1);width:13px;height:13px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px rgba(242,232,213,.35);z-index:1;transition:background-color .5s var(--ease),box-shadow .5s var(--ease)}
+.tl li.on::before{background:var(--gilt-l);box-shadow:0 0 0 4px rgba(210,178,106,.18)}
+.tl time{font-family:var(--fh);font-size:var(--t2);color:var(--gilt-l)}
+.tl h3{font-family:var(--fd);font-size:var(--t5);font-weight:400;line-height:1.3;color:var(--paper3);transition:color .5s var(--ease)}
+html[lang=en] .tl h3{font-weight:500;font-style:italic}
+.tl li:not(.on) h3{color:rgba(242,232,213,.5)}
+.tl p{color:rgba(242,232,213,.75);max-width:44ch;margin-top:var(--s1)}
+.night-orn{position:absolute;inset-inline-end:calc(-1 * var(--s8));top:var(--s8);width:360px;opacity:.07;color:var(--gilt-l);pointer-events:none}
+@media (max-width:860px){.nt{grid-template-columns:1fr;gap:var(--s4)}.nt-side{position:static}.clock{font-size:var(--t5)}.tl{padding-inline-start:var(--s4)}.tl li::before{inset-inline-start:calc(-1 * var(--s4) + 5px)}.tl li{padding-bottom:var(--s6)}}
+
+/* chapter 4 packages */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin-top:var(--s6);align-items:stretch}
+.ed{position:relative;display:flex;flex-direction:column;padding:var(--s4) var(--s4) var(--s4);background:var(--paper3);border-radius:var(--r1);box-shadow:0 0 0 1px var(--rule)}
+.ed::after{content:"";position:absolute;inset:var(--s1);border:1px solid var(--rule-s);pointer-events:none}
+.ed-k{font-family:var(--fd);font-size:var(--t3);color:var(--gilt)}
+html[lang=en] .ed-k{font-style:italic}
+.ed h3{font-family:var(--fh);font-size:var(--t5);line-height:1.2;font-weight:700;margin-top:var(--s1)}
+html[lang=en] .ed h3{font-weight:600}
+.ed .d{font-size:var(--t2);color:var(--mute);margin-top:var(--s1)}
+.ed ul{list-style:none;margin-block:var(--s3);border-top:1px solid var(--rule-s);flex:1}
+.ed li{padding-block:var(--s1);border-bottom:1px solid var(--rule-s);font-size:var(--t2);display:flex;gap:var(--s1)}
+.ed li::before{content:"";flex:none;width:6px;height:6px;margin-top:.75em;transform:rotate(45deg);background:var(--gilt)}
+.ed .pr{font-family:var(--fh);font-size:var(--t4);line-height:1.3}
+.ed .pr small{display:block;font-size:var(--t1);color:var(--mute);font-family:var(--fb)}
+.ed .btn{margin-top:var(--s3);position:relative;z-index:1}
+.ed.ft{background:var(--ox);color:var(--paper3);box-shadow:none}
+.ed.ft::after{border-color:rgba(210,178,106,.45)}
+.ed.ft .d,.ed.ft .pr small{color:rgba(250,245,234,.7)}
+.ed.ft ul,.ed.ft li{border-color:rgba(250,245,234,.16)}
+.ed.ft li::before{background:var(--gilt-l)}
+.ed.ft .ed-k{color:var(--gilt-l)}
+.ribbon-tag{position:absolute;top:0;inset-inline-end:var(--s4);background:var(--gilt-l);color:var(--ox-d);font-size:var(--t1);padding:var(--s1) var(--s1) var(--s2);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);z-index:1}
+@media (max-width:900px){.pk{grid-template-columns:1fr}}
+
+/* chapter 5 calendar */
+.cal-wrap{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"intro cal" "pick cal";gap:var(--s6) var(--s8);margin-top:var(--s6);align-items:start}
+.cal-intro{grid-area:intro}.cal{grid-area:cal}.pick{grid-area:pick}
+.cal{background:var(--paper3);box-shadow:0 0 0 1px var(--rule);border-radius:var(--r1);padding:var(--s3)}
+.cal-h{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);padding-bottom:var(--s2);border-bottom:1px solid var(--rule-s)}
+.cal-h h3{font-family:var(--fh);font-size:var(--t4);font-weight:700;line-height:1.2}
+html[lang=en] .cal-h h3{font-weight:600}
+.cal-nav{display:flex;gap:var(--s1)}
+.cal-nav button{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--rule);display:grid;place-items:center;transition:background-color .4s var(--ease),opacity .4s}
+.cal-nav button:hover:not(:disabled){background:var(--paper2)}
+.cal-nav button:disabled{opacity:.3;cursor:default}
+.cal-nav svg{width:16px;height:16px}
+.flip{transform:scaleX(-1)}
+html[dir=ltr] .cal-nav svg,html[dir=ltr] .tour-ctl svg{transform:scaleX(-1)}
+html[dir=ltr] .cal-nav svg.flip,html[dir=ltr] .tour-ctl svg.flip{transform:none}
+.grid7{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:var(--s2)}
+.wd{font-size:var(--t1);color:var(--mute);text-align:center;padding-block:var(--s1)}
+.day{aspect-ratio:1;min-height:40px;display:grid;place-items:center;border-radius:var(--r1);font-family:var(--fh);font-size:var(--t2);position:relative;transition:background-color .35s var(--ease),color .35s var(--ease)}
+.day.free{box-shadow:inset 0 0 0 1px var(--rule-s)}
+.day.free:hover{background:var(--paper2)}
+.day.bk{color:rgba(29,26,22,.35);background:repeating-linear-gradient(135deg,transparent 0 5px,rgba(107,30,35,.09) 5px 6px);cursor:not-allowed}
+.day.bk::after{content:"";position:absolute;width:40%;height:1px;background:var(--ox);opacity:.5;transform:rotate(-30deg)}
+.day.past{color:rgba(29,26,22,.22);cursor:default}
+.day.sel{background:var(--ox);color:var(--paper3);box-shadow:none}
+.legend{display:flex;gap:var(--s3);margin-top:var(--s2);font-size:var(--t1);color:var(--mute);flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:var(--s1)}
+.legend i{width:14px;height:14px;border-radius:var(--r1);box-shadow:inset 0 0 0 1px var(--rule)}
+.legend i.b{background:repeating-linear-gradient(135deg,transparent 0 3px,rgba(107,30,35,.3) 3px 4px)}
+.legend i.s{background:var(--ox);box-shadow:none}
+.pick{border-top:1px solid var(--ink);padding-top:var(--s3)}
+.pick-d{font-family:var(--fd);font-size:var(--t5);line-height:1.3;color:var(--ox);margin-block:var(--s2);min-height:1.3em}
+html[lang=en] .pick-d{font-style:italic;font-weight:500}
+.pick .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+@media (max-width:860px){.cal-wrap{grid-template-columns:1fr;grid-template-areas:"intro" "cal" "pick";gap:var(--s4)}.cal{padding:var(--s2)}.grid7{gap:2px}}
+
+/* chapter 6 album + tour */
+.album{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s3);margin-top:var(--s6)}
+.fr{position:relative;background:var(--paper3);padding:var(--s2) var(--s2) var(--s1);box-shadow:0 1px 0 var(--rule),0 12px 24px -18px rgba(29,26,22,.5)}
+.fr:nth-child(1){grid-column:span 4}.fr:nth-child(2){grid-column:span 2}.fr:nth-child(3){grid-column:span 2}.fr:nth-child(4){grid-column:span 2}.fr:nth-child(5){grid-column:span 2}
+.fr::before,.fr::after{content:"";position:absolute;width:28px;height:28px;background:var(--ink2);z-index:1}
+.fr::before{top:0;inset-inline-start:0;clip-path:polygon(0 0,100% 0,0 100%)}
+html[dir=rtl] .fr::before{clip-path:polygon(0 0,100% 0,100% 100%)}
+.fr::after{bottom:0;inset-inline-end:0;clip-path:polygon(100% 0,100% 100%,0 100%)}
+html[dir=rtl] .fr::after{clip-path:polygon(0 0,100% 100%,0 100%)}
+.fr .art{aspect-ratio:4/3;background:var(--paper2);display:grid;place-items:center;overflow:hidden}
+.fr:nth-child(1) .art{aspect-ratio:16/9}
+.fr .art svg{width:70%;height:auto;color:var(--ink2);transition:transform 1.2s var(--ease)}
+.fr:hover .art svg{transform:scale(1.04)}
+.fr figcaption{display:flex;justify-content:space-between;gap:var(--s2);padding-top:var(--s1);font-size:var(--t1);color:var(--mute);flex-wrap:wrap}
+.fr figcaption b{font-family:var(--fh);color:var(--ink);font-size:var(--t2)}
+@media (max-width:860px){.album{grid-template-columns:1fr 1fr;gap:var(--s2)}.fr:nth-child(n){grid-column:span 1}.fr:nth-child(1){grid-column:span 2}.fr:nth-child(5){grid-column:span 2}}
+
+.tour{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--s6);align-items:center;margin-top:var(--s12);border-top:1px solid var(--rule);padding-top:var(--s8)}
+.stage{position:relative;height:400px;perspective:1000px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:radial-gradient(60% 60% at 50% 55%,var(--paper3),transparent 70%)}
+.stage:active{cursor:grabbing}
+.room{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:scale(var(--k,1)) rotateX(-14deg) rotateY(var(--ry,-24deg))}
+.face{position:absolute;backface-visibility:visible}
+.face svg{width:100%;height:100%}
+.wall{width:320px;height:190px;left:-160px;top:-95px;background:#efe3c9;box-shadow:inset 0 0 0 1px rgba(29,26,22,.25)}
+.w-back{transform:translateZ(-160px)}
+.w-left{transform:rotateY(90deg) translateZ(-160px)}
+.w-right{transform:rotateY(-90deg) translateZ(-160px)}
+.floor{width:320px;height:320px;left:-160px;top:-160px;transform:rotateX(90deg) translateZ(-95px);background:#e3d3b2;box-shadow:inset 0 0 0 1px rgba(29,26,22,.25)}
+.chand{position:absolute;width:60px;height:70px;left:-30px;top:-95px;transform:translateZ(-20px)}
+.tour-ctl{display:flex;gap:var(--s1);margin-top:var(--s3);align-items:center;flex-wrap:wrap}
+.tour-ctl button{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--rule);display:grid;place-items:center}
+.tour-ctl svg{width:16px;height:16px}
+.hint{position:absolute;bottom:var(--s2);inset-inline:0;text-align:center;font-size:var(--t1);color:var(--mute);pointer-events:none}
+.badge{display:inline-block;font-size:var(--t1);color:var(--ox);border:1px solid var(--ox);border-radius:var(--r2);padding:0 var(--s2);margin-top:var(--s2)}
+@media (max-width:860px){.tour{grid-template-columns:1fr;gap:var(--s3)}.stage{height:320px;--k:.78}}
+
+/* chapter 7 guests + notes */
+.gw{display:grid;grid-template-columns:auto 1fr;gap:var(--s8);align-items:center;margin-top:var(--s6)}
+.big{font-family:var(--fd);font-size:clamp(5rem,20vw,10rem);line-height:.9;color:var(--ox)}
+html[lang=en] .big{font-weight:600}
+.big-s{text-align:center;font-size:var(--t2);color:var(--mute)}
+.big-s .stars{justify-content:center;margin-bottom:var(--s1)}
+.themes{list-style:none}
+.themes li{padding-block:var(--s3);border-bottom:1px solid var(--rule);font-family:var(--fh);font-size:var(--t4);line-height:1.5;display:grid;grid-template-columns:var(--s6) 1fr}
+html[lang=en] .themes li{font-style:italic}
+.themes li::before{content:"“";font-family:var(--fd);color:var(--gilt);font-size:var(--t5);line-height:1}
+html[dir=rtl] .themes li::before{content:"”"}
+@media (max-width:720px){.gw{grid-template-columns:1fr;gap:var(--s4);text-align:start}.themes li{font-size:var(--t3)}}
+
+.faq{margin-top:var(--s6);border-top:1px solid var(--ink);max-width:820px}
+.fq{border-bottom:1px solid var(--rule)}
+.fq-q{width:100%;display:grid;grid-template-columns:var(--s4) 1fr 24px;gap:var(--s2);align-items:center;text-align:start;padding-block:var(--s3);min-height:56px;font-family:var(--fh);font-size:var(--t4);line-height:1.4}
+html[lang=en] .fq-q{font-weight:600}
+.fq-q sup{font-family:var(--fb);font-size:var(--t1);color:var(--gilt);align-self:start;padding-top:var(--s1)}
+.fq-q .pm{position:relative;width:16px;height:16px;justify-self:end}
+.fq-q .pm::before,.fq-q .pm::after{content:"";position:absolute;inset:7px 0 auto;height:1px;background:var(--ink);transition:transform .5s var(--ease)}
+.fq-q .pm::after{transform:rotate(90deg)}
+.fq.open .pm::after{transform:rotate(0)}
+.fq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.fq.open .fq-a{grid-template-rows:1fr}
+.fq-a>div{overflow:hidden}
+.fq-a p{padding-inline-start:calc(var(--s4) + var(--s2));padding-bottom:var(--s3);color:var(--ink2);max-width:62ch}
+
+/* ledger dashboard */
+.ledger{margin-top:var(--s12);background:var(--paper3);box-shadow:0 0 0 1px var(--rule);border-radius:var(--r1);overflow:hidden}
+.lg-h{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:var(--s2) var(--s3);background:var(--ink);color:var(--paper);flex-wrap:wrap}
+.lg-h b{font-family:var(--fh);font-size:var(--t3)}
+.lg-h span{font-size:var(--t1);color:rgba(242,232,213,.6)}
+.lg-b{display:grid;grid-template-columns:repeat(3,1fr) 2fr}
+.kpi{padding:var(--s3);border-inline-end:1px solid var(--rule-s)}
+.kpi b{display:block;font-family:var(--fh);font-size:var(--t5);line-height:1.1}
+.kpi span{font-size:var(--t1);color:var(--mute)}
+.rows{list-style:none;padding:var(--s2) var(--s3)}
+.rows li{display:flex;justify-content:space-between;gap:var(--s2);padding-block:var(--s1);border-bottom:1px dotted var(--rule);font-size:var(--t2)}
+.rows li:last-child{border:0}
+.st{font-size:var(--t1);padding:0 var(--s1);border-radius:var(--r2);box-shadow:inset 0 0 0 1px currentColor;white-space:nowrap;align-self:center}
+.st.ok{color:#3e6b46}.st.wait{color:var(--gilt)}.st.new{color:var(--ox)}
+@media (max-width:860px){.lg-b{grid-template-columns:repeat(3,1fr)}.rows{grid-column:1/-1;border-top:1px solid var(--rule-s)}.kpi{padding:var(--s2)}.kpi b{font-size:var(--t4)}}
+
+/* epilogue / contact */
+.epi{background:var(--paper2);position:relative}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);margin-top:var(--s6)}
+.ct dl{border-top:1px solid var(--ink)}
+.ct dl div{display:grid;grid-template-columns:140px 1fr;gap:var(--s2);padding-block:var(--s2);border-bottom:1px solid var(--rule);align-items:center}
+.ct dt{font-size:var(--t1);color:var(--mute)}
+html[lang=en] .ct dt{letter-spacing:.14em;text-transform:uppercase}
+.ct dd{font-family:var(--fh);font-size:var(--t3)}
+.ct dd a{border-bottom:1px solid var(--gilt);transition:color .4s var(--ease)}
+.ct dd a:hover{color:var(--ox)}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.ct-act{display:flex;flex-direction:column;gap:var(--s2);align-items:flex-start;justify-content:center}
+.ct-act .btn{min-width:260px}
+@media (max-width:860px){.ct{grid-template-columns:1fr;gap:var(--s4)}.ct dl div{grid-template-columns:1fr;gap:0}.ct-act .btn{width:100%;min-width:0}}
+
+footer{padding-block:var(--s8) calc(var(--s12) + var(--s2));text-align:center;border-top:1px solid var(--rule)}
+.fin{font-family:var(--fd);font-size:var(--t5);color:var(--ox);line-height:1.2}
+html[lang=en] .fin{font-style:italic}
+footer p{font-size:var(--t1);color:var(--mute);margin-top:var(--s2)}
+
+/* floating */
+.wa{position:fixed;right:var(--s3);bottom:var(--s3);z-index:40;width:56px;height:56px;border-radius:50%;background:#1f5e3d;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);transition:transform .5s var(--ease),background-color .4s}
+.wa:hover{background:#174a30}
+.wa svg{width:26px;height:26px}
+.demo{position:fixed;left:var(--s2);bottom:var(--s2);z-index:40;font-family:var(--fb);font-size:12px;line-height:1.4;background:var(--ink);color:var(--paper);padding:var(--s1) var(--s2);border-radius:var(--r2);max-width:calc(100% - 120px)}
+@media (max-width:520px){.wa{right:var(--s2);bottom:var(--s2)}}
+
+/* reveal */
+.js .rv{opacity:0;transform:translate3d(0,24px,0);transition:opacity .9s var(--ease) var(--d,0s),transform 1.1s var(--ease) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .js .draw .ln{stroke-dashoffset:0;animation:none}
+  .fill-in{opacity:1;transition:none}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<div class="ribbon" id="ribbon"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.1 1.2 6-5.4-3-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></symbol>
+  <symbol id="ic-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+  <symbol id="chev" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="orn" viewBox="0 0 72 16"><path d="M0 8h26M46 8h26" stroke="currentColor" stroke-width="1" fill="none"/><path d="M36 2l6 6-6 6-6-6z" fill="none" stroke="currentColor"/><circle cx="36" cy="8" r="1.6" fill="currentColor"/><circle cx="28" cy="8" r="1.2" fill="currentColor"/><circle cx="44" cy="8" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="arch" viewBox="0 0 200 150"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M40 150V70a60 60 0 0 1 120 0v80"/><path d="M54 150V74a46 46 0 0 1 92 0v76"/><path d="M10 150h180"/><path d="M100 14v10M96 18h8"/><circle cx="100" cy="64" r="6"/></g></symbol>
+  <symbol id="table" viewBox="0 0 200 150"><g fill="none" stroke="currentColor" stroke-width="1.2"><ellipse cx="100" cy="100" rx="70" ry="22"/><path d="M30 100v14a70 22 0 0 0 140 0v-14"/><path d="M100 78V40M88 52l12-12 12 12"/><circle cx="100" cy="36" r="4"/><path d="M60 92q8-6 16 0M124 92q8-6 16 0"/></g></symbol>
+  <symbol id="chandelier" viewBox="0 0 200 150"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M100 0v30"/><path d="M40 60q60 40 120 0"/><path d="M60 60q40 24 80 0"/><path d="M100 30q-40 4-60 30M100 30q40 4 60 30M100 30v50"/><path d="M40 60v10M60 60v12M80 70v12M100 80v14M120 70v12M140 60v12M160 60v10"/><circle cx="40" cy="74" r="3"/><circle cx="60" cy="76" r="3"/><circle cx="80" cy="86" r="3"/><circle cx="100" cy="98" r="3"/><circle cx="120" cy="86" r="3"/><circle cx="140" cy="76" r="3"/><circle cx="160" cy="74" r="3"/></g></symbol>
+  <symbol id="door" viewBox="0 0 200 150"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M60 150V60l40-40 40 40v90"/><path d="M100 20v130"/><path d="M76 150V68l24-24 24 24v82"/><circle cx="94" cy="104" r="2"/><circle cx="106" cy="104" r="2"/><path d="M20 150h160"/></g></symbol>
+  <symbol id="kosha" viewBox="0 0 200 150"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M30 130h140M40 130V60q60-50 120 0v70"/><path d="M70 130v-30h60v30"/><path d="M76 100q24-18 48 0"/><path d="M40 60q30 20 60 0 30 20 60 0"/><circle cx="100" cy="40" r="3"/></g></symbol>
+</svg>
+
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" aria-label="قصر حكايتي لك" data-ta="brand">
+      <svg class="seal" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="none" stroke="currentColor"/><circle cx="22" cy="22" r="17.5" fill="none" stroke="#a8843a" stroke-width=".8"/><path d="M13 28V19a9 9 0 0 1 18 0v9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M17 28v-8a5 5 0 0 1 10 0v8" fill="none" stroke="currentColor" stroke-width="1"/><path d="M11 28h22" stroke="currentColor"/><circle cx="22" cy="10" r="1.4" fill="#a8843a"/></svg>
+      <span class="brand-t" data-t="brand">قصر حكايتي لك</span>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#ch1" data-t="n1">الحكاية</a>
+      <a href="#ch2" data-t="n2">الأمكنة</a>
+      <a href="#ch3" data-t="n3">ليلة الفرح</a>
+      <a href="#ch4" data-t="n4">الباقات</a>
+      <a href="#ch5" data-t="n5">المواعيد</a>
+      <a href="#ch8" data-t="n6">التواصل</a>
+    </nav>
+    <div class="hd-act">
+      <div class="lang" role="group" aria-label="Language"><span class="pill" id="pill"></span><button type="button" data-lang="ar" lang="ar">عربي</button><button type="button" data-lang="en" lang="en">EN</button></div>
+      <a class="btn hd-cta mag" href="#ch5"><span class="mag-in" data-t="visit">احجز موعد زيارة</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Title page -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="tp">
+        <p class="eyebrow rv" data-t="hk">حي بدر · الرياض</p>
+        <h1 class="hero-t rv"><span class="a" data-t="h1a">قصر</span><span class="b" data-t="h1b">حكايتي لك</span></h1>
+        <svg class="orn rv" style="margin-inline:auto" aria-hidden="true"><use href="#orn"/></svg>
+        <p class="tag rv" data-t="tag">لكل ليلة فرحٍ حكاية… ولحكايتكم قصرٌ يتّسع لكل من تحبّون.</p>
+        <div class="rate rv">
+          <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg style="opacity:.35"><use href="#star"/></svg></span>
+          <b data-t="rt">٤٫١</b><span data-t="rtl">من ٣٬٨٠٠ مراجعة على قوقل</span>
+        </div>
+        <div class="ctas rv">
+          <a class="btn mag" href="#ch5"><span class="mag-in" data-t="cta1">تحقّقوا من تاريخ ليلتكم</span></a>
+          <a class="btn line mag wa-link" href="#" target="_blank" rel="noopener"><span class="mag-in"><svg aria-hidden="true"><use href="#ic-wa"/></svg><span data-t="cta2">راسلونا على واتساب</span></span></a>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true">
+        <svg class="draw" id="drawSvg" viewBox="0 0 420 460">
+          <!-- palace rising from an open book -->
+          <g class="draw-gilt">
+            <path d="M210 40v-26"/><path d="M203 22h14"/>
+            <path d="M150 120q60-110 120 0"/>
+            <path d="M60 210q16-40 32 0M328 210q16-40 32 0"/>
+          </g>
+          <g class="draw-ink">
+            <path d="M140 330V150q0-36 70-58 70 22 70 58v180"/>
+            <path d="M162 330V170a48 48 0 0 1 96 0v160"/>
+            <path d="M184 330V196a26 26 0 0 1 52 0v134"/>
+            <path d="M150 120h120"/>
+            <path d="M60 330V210h32v120M328 330V210h32v120"/>
+            <path d="M92 330V240a24 24 0 0 1 48 0M280 240a24 24 0 0 1 48 0v90"/>
+            <path d="M100 330v-70a16 16 0 0 1 32 0v70M288 330v-70a16 16 0 0 1 32 0v70"/>
+            <path d="M40 330h340"/>
+            <path d="M44 352q80-14 166 6 86-20 166-6"/>
+            <path d="M44 352v40q80-14 166 6 86-20 166-6v-40"/>
+            <path d="M210 358v40"/>
+            <path d="M70 366q60-8 120 6M70 378q60-8 120 6M230 372q60-14 120-6M230 384q60-14 120-6"/>
+          </g>
+          <g class="fill-in">
+            <circle cx="210" cy="196" r="3" fill="#a8843a"/>
+            <circle cx="76" cy="226" r="2" fill="#a8843a"/><circle cx="344" cy="226" r="2" fill="#a8843a"/>
+            <path d="M200 330v-40a10 10 0 0 1 20 0v40z" fill="#6b1e23" opacity=".85"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <nav class="toc rv" aria-labelledby="tocH">
+      <h2 id="tocH" data-t="toc">فهرس الحكاية</h2>
+      <ol>
+        <li><a href="#ch1"><i>١</i><span data-t="toc1">قصرٌ يتّسع للحكاية</span><span class="dots"></span></a></li>
+        <li><a href="#ch2"><i>٢</i><span data-t="toc2">الأمكنة</span><span class="dots"></span></a></li>
+        <li><a href="#ch3"><i>٣</i><span data-t="toc3">ليلة الحكاية</span><span class="dots"></span></a></li>
+        <li><a href="#ch4"><i>٤</i><span data-t="toc4">الباقات</span><span class="dots"></span></a></li>
+        <li><a href="#ch5"><i>٥</i><span data-t="toc5">اختاروا ليلتكم</span><span class="dots"></span></a></li>
+        <li><a href="#ch6"><i>٦</i><span data-t="toc6">الألبوم والجولة</span><span class="dots"></span></a></li>
+        <li><a href="#ch7"><i>٧</i><span data-t="toc7">ما يقوله الضيوف</span><span class="dots"></span></a></li>
+        <li><a href="#ch8"><i>٨</i><span data-t="toc8">الخاتمة: التواصل</span><span class="dots"></span></a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Chapter 1 -->
+<section class="sec" id="ch1">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c1">الفصل الأول</span><span class="ch-rule"></span><span class="ch-pg">١</span></div>
+    <h2 class="h2 rv" data-t="c1h">قصرٌ يتّسع <em>للحكاية كلّها</em></h2>
+    <div class="ab">
+      <div class="prose rv">
+        <p class="dropcap" data-t="c1p1">في حي بدر، تبدأ حكايات كثيرة في مكان واحد. قصر حكايتي لك قاعة رحبة صُمّمت لتتّسع لعدد كبير من الضيوف، فلا يضطر أحد إلى الانتظار عند الباب، ولا تضيق الفرحة بمن جاء يشاركها.</p>
+        <p data-t="c1p2">وحين يحين موعد العشاء، تُفتح صالة طعام واسعة تجمع الأهل والأحبة على مائدة واحدة. هذه ليست عبارات إعلانية؛ إنها ما يذكره الضيوف في مراجعاتهم مرة بعد مرة.</p>
+      </div>
+      <aside class="margin rv" style="--d:.12s">
+        <h3 data-t="mgH">على هامش الحكاية</h3>
+        <ul>
+          <li data-t="mg1">مساحة كبيرة<span>تتسع لعدد كبير من الضيوف</span></li>
+          <li data-t="mg2">صالة طعام واسعة<span>تجمع الجميع في وقت واحد</span></li>
+          <li data-t="mg3">حي بدر، الرياض<span>موقع القصر</span></li>
+        </ul>
+      </aside>
+    </div>
+    <div class="figs" data-stagger>
+      <div class="fig rv"><b data-num="4.1" data-dec="1">٤٫١</b><span data-t="f1">تقييم قوقل من ٥</span></div>
+      <div class="fig rv"><b data-num="3800">٣٬٨٠٠</b><span data-t="f2">مراجعة من ضيوف القصر</span></div>
+      <div class="fig rv"><b data-t="f3b">رحبة</b><span data-t="f3">مساحة لعدد كبير من الضيوف</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Chapter 2 -->
+<section class="sec" id="ch2" style="padding-top:0">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c2">الفصل الثاني</span><span class="ch-rule"></span><span class="ch-pg">٢</span></div>
+    <h2 class="h2 rv" data-t="c2h">أمكنةُ <em>الحكاية</em></h2>
+    <p class="lead rv" data-t="c2p">لكل مشهد من ليلتكم مكانه. هذه أقسام القصر كما نتخيلها في الموقع النهائي، بسعات تقريبية للتوضيح.</p>
+    <div class="spaces" data-stagger>
+      <div class="sp rv"><span class="sp-n">١</span><h3 data-t="sp1h">قاعة النساء الكبرى</h3><p data-t="sp1p">مساحة رحبة تتسع لعدد كبير من الضيفات، والكوشة في صدر القاعة.</p><span class="cap" data-t="sp1c">نحو ٨٠٠ ضيفة · تقريبي</span></div>
+      <div class="sp rv"><span class="sp-n">٢</span><h3 data-t="sp2h">قسم الرجال</h3><p data-t="sp2p">مجلس واسع للاستقبال والتهاني والقهوة، بمدخل مستقل.</p><span class="cap" data-t="sp2c">نحو ٤٠٠ ضيف · تقريبي</span></div>
+      <div class="sp rv hl"><span class="sp-n">٣</span><h3><span data-t="sp3h">صالة الطعام</span><span class="sp-badge" data-t="sp3b">يمدحها الضيوف</span></h3><p data-t="sp3p">صالة طعام واسعة تستقبل الجميع في وقت واحد، فلا ينتظر أحد دوره.</p><span class="cap" data-t="sp3c">مئات المقاعد · تقريبي</span></div>
+      <div class="sp rv"><span class="sp-n">٤</span><h3 data-t="sp4h">جناح العروس</h3><p data-t="sp4p">غرفة خاصة هادئة للتجهيز والتصوير قبل الزفة.</p><span class="cap" data-t="sp4c">خاص · مثال</span></div>
+      <div class="sp rv"><span class="sp-n">٥</span><h3 data-t="sp5h">بهو الاستقبال</h3><p data-t="sp5p">مدخل يليق بأول سطر في الحكاية: قهوة وبخور وترحيب.</p><span class="cap" data-t="sp5c">مثال توضيحي</span></div>
+    </div>
+    <p class="cap note rv" data-t="c2n">* السعات والأقسام أمثلة توضيحية، وتُعتمد التفاصيل الفعلية من إدارة القصر في النسخة النهائية.</p>
+  </div>
+</section>
+
+<!-- Chapter 3: the night -->
+<section class="sec night" id="ch3">
+  <svg class="night-orn" viewBox="0 0 200 150" aria-hidden="true"><use href="#chandelier"/></svg>
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c3">الفصل الثالث</span><span class="ch-rule"></span><span class="ch-pg" style="color:rgba(242,232,213,.5)">٣</span></div>
+    <div class="nt">
+      <div class="nt-side">
+        <h2 class="h2 rv" data-t="c3h">ليلةُ <em>الحكاية</em></h2>
+        <p class="lead rv" data-t="c3p">من أول فنجان قهوة حتى آخر صورة، هكذا تمضي ليلة الفرح في القصر.</p>
+        <div class="clock rv" id="clock" aria-hidden="true">٨:٣٠</div>
+        <div class="clock-l rv" data-t="c3c">التوقيتات مثال توضيحي، وتُحدَّد مع إدارة القصر.</div>
+      </div>
+      <ol class="tl" id="tl">
+        <li data-time="tl1t"><time data-t="tl1t">٨:٣٠ مساءً</time><h3 data-t="tl1h">الاستقبال</h3><p data-t="tl1p">تُفتح الأبواب، وتستقبل القهوة والبخور الضيوف في بهو القصر.</p></li>
+        <li data-time="tl2t"><time data-t="tl2t">٩:٣٠ مساءً</time><h3 data-t="tl2h">السهرة</h3><p data-t="tl2p">تمتلئ القاعة الكبرى بالضيفات، وتتسع المساحة للجميع دون زحام.</p></li>
+        <li data-time="tl3t"><time data-t="tl3t">١١:٠٠ مساءً</time><h3 data-t="tl3h">الزفة</h3><p data-t="tl3p">تخفت الأضواء، وتبدأ الزفة… اللحظة التي ينتظرها الجميع.</p></li>
+        <li data-time="tl4t"><time data-t="tl4t">١٢:٣٠ بعد منتصف الليل</time><h3 data-t="tl4h">العشاء</h3><p data-t="tl4p">تُفتح صالة الطعام الواسعة، أكثر ما يذكره الضيوف، ليجتمع الجميع على مائدة واحدة.</p></li>
+        <li data-time="tl5t"><time data-t="tl5t">٢:٠٠ فجراً</time><h3 data-t="tl5h">الوداع</h3><p data-t="tl5p">تُختم الليلة بالدعوات والصور… وتبقى الحكاية.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Chapter 4 packages -->
+<section class="sec" id="ch4">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c4">الفصل الرابع</span><span class="ch-rule"></span><span class="ch-pg">٤</span></div>
+    <h2 class="h2 rv" data-t="c4h">ثلاث طبعات <em>لحكايتكم</em></h2>
+    <p class="lead rv" data-t="c4p">أمثلة توضيحية لطريقة عرض الباقات؛ تُحدَّد التفاصيل والأسعار الفعلية مع إدارة القصر.</p>
+    <div class="pk" data-stagger>
+      <article class="ed rv">
+        <span class="ed-k" data-t="p1k">الطبعة الأولى</span>
+        <h3 data-t="p1h">الملكة</h3>
+        <p class="d" data-t="p1d">لعقد القران والمناسبات العائلية الأصغر.</p>
+        <ul><li data-t="p1a">القاعة مجهزة ومرتبة</li><li data-t="p1b">ضيافة القهوة والشاي</li><li data-t="p1c">تنسيق مبسّط للمدخل</li></ul>
+        <p class="pr"><span data-t="price">السعر عند الطلب</span><small data-t="ex">مثال توضيحي</small></p>
+        <a class="btn line mag pk-link" data-pk="p1h" href="#" target="_blank" rel="noopener"><span class="mag-in" data-t="pkb">اطلب التفاصيل</span></a>
+      </article>
+      <article class="ed ft rv">
+        <span class="ribbon-tag" data-t="rec">مقترحة</span>
+        <span class="ed-k" data-t="p2k">الطبعة الثانية</span>
+        <h3 data-t="p2h">الزواج</h3>
+        <p class="d" data-t="p2d">ليلة الزفاف كاملة، من الاستقبال حتى الوداع.</p>
+        <ul><li data-t="p2a">قاعة النساء وقسم الرجال</li><li data-t="p2b">كوشة وتنسيق بحسب ذوقكم</li><li data-t="p2c">العشاء في صالة الطعام الواسعة</li><li data-t="p2d2">جناح العروس</li></ul>
+        <p class="pr"><span data-t="from">من ••• ريال</span><small data-t="ex">مثال توضيحي</small></p>
+        <a class="btn gilt mag pk-link" data-pk="p2h" href="#" target="_blank" rel="noopener"><span class="mag-in" data-t="pkb">اطلب التفاصيل</span></a>
+      </article>
+      <article class="ed rv">
+        <span class="ed-k" data-t="p3k">الطبعة الفاخرة</span>
+        <h3 data-t="p3h">الباقة الملكية</h3>
+        <p class="d" data-t="p3d">للحكايات الكبيرة التي لا تُنسى.</p>
+        <ul><li data-t="p3a">كل ما في باقة الزواج</li><li data-t="p3b">بوفيه موسّع وضيافة طوال الليلة</li><li data-t="p3c">إضاءة خاصة للزفة</li><li data-t="p3e">منسّقة للمناسبة</li></ul>
+        <p class="pr"><span data-t="price">السعر عند الطلب</span><small data-t="ex">مثال توضيحي</small></p>
+        <a class="btn line mag pk-link" data-pk="p3h" href="#" target="_blank" rel="noopener"><span class="mag-in" data-t="pkb">اطلب التفاصيل</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Chapter 5 calendar -->
+<section class="sec" id="ch5" style="padding-top:0">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c5">الفصل الخامس</span><span class="ch-rule"></span><span class="ch-pg">٥</span></div>
+    <div class="cal-wrap">
+      <div class="cal-intro">
+        <h2 class="h2 rv" data-t="c5h">اختاروا <em>ليلتكم</em></h2>
+        <p class="lead rv" data-t="c5p">تصفّحوا الشهرين القادمين واختاروا تاريخاً متاحاً، وستصلكم رسالة واتساب جاهزة باسم القصر والتاريخ.</p>
+      </div>
+        <div class="pick rv">
+          <span class="cap" data-t="pickL">التاريخ المختار</span>
+          <div class="pick-d" id="pickD" aria-live="polite" data-t="pickNone">لم تختاروا بعد</div>
+          <a class="btn mag" id="pickBtn" href="#" target="_blank" rel="noopener" aria-disabled="true"><span class="mag-in"><svg aria-hidden="true"><use href="#ic-wa"/></svg><span data-t="pickB">أرسلوا التاريخ عبر واتساب</span></span></a>
+          <p class="cap" style="margin-top:var(--s2)" data-t="calNote">التوافر هنا تجريبي؛ في النسخة النهائية يُحدَّث من لوحة تحكم القصر.</p>
+        </div>
+      <div class="cal rv" style="--d:.1s">
+        <div class="cal-h">
+          <h3 id="calT" aria-live="polite"></h3>
+          <div class="cal-nav">
+            <button type="button" id="calPrev" aria-label="الشهر السابق" data-ta="prev"><svg><use href="#chev"/></svg></button>
+            <button type="button" id="calNext" aria-label="الشهر التالي" data-ta="next"><svg class="flip"><use href="#chev"/></svg></button>
+          </div>
+        </div>
+        <div class="grid7" id="calW" aria-hidden="true"></div>
+        <div class="grid7" id="calG" role="grid"></div>
+        <div class="legend"><span><i></i><b data-t="lgF" style="font-weight:400">متاح</b></span><span><i class="b"></i><b data-t="lgB" style="font-weight:400">محجوز</b></span><span><i class="s"></i><b data-t="lgS" style="font-weight:400">اختياركم</b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Chapter 6 album + tour -->
+<section class="sec" id="ch6" style="padding-top:0">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c6">الفصل السادس</span><span class="ch-rule"></span><span class="ch-pg">٦</span></div>
+    <h2 class="h2 rv" data-t="c6h">ألبومُ <em>القصر</em></h2>
+    <p class="lead rv" data-t="c6p">صفحات محجوزة لصور القاعة الحقيقية؛ الرسومات الحالية مؤقتة لأغراض العرض.</p>
+    <div class="album" data-stagger>
+      <figure class="fr rv"><div class="art"><svg viewBox="0 0 200 150" style="width:46%"><use href="#kosha"/></svg></div><figcaption><b data-t="g1">القاعة الكبرى والكوشة</b><span data-t="gph">صور القاعة الحقيقية هنا</span></figcaption></figure>
+      <figure class="fr rv"><div class="art"><svg viewBox="0 0 200 150"><use href="#table"/></svg></div><figcaption><b data-t="g2">صالة الطعام</b><span data-t="gph">صور القاعة الحقيقية هنا</span></figcaption></figure>
+      <figure class="fr rv"><div class="art"><svg viewBox="0 0 200 150"><use href="#door"/></svg></div><figcaption><b data-t="g3">المدخل</b><span data-t="gph">صور القاعة الحقيقية هنا</span></figcaption></figure>
+      <figure class="fr rv"><div class="art"><svg viewBox="0 0 200 150"><use href="#arch"/></svg></div><figcaption><b data-t="g4">جناح العروس</b><span data-t="gph">صور القاعة الحقيقية هنا</span></figcaption></figure>
+      <figure class="fr rv"><div class="art"><svg viewBox="0 0 200 150"><use href="#chandelier"/></svg></div><figcaption><b data-t="g5">الإضاءة والثريات</b><span data-t="gph">صور القاعة الحقيقية هنا</span></figcaption></figure>
+    </div>
+
+    <div class="tour" id="tour">
+      <div>
+        <span class="ch-no rv" style="color:var(--gilt)" data-t="trK">جولة ثلاثية الأبعاد</span>
+        <h3 class="h2 rv" style="margin-top:var(--s1)" data-t="trH">ادخلوا القصر <em>قبل زيارته</em></h3>
+        <p class="lead rv" data-t="trP">اسحبوا المجسّم لتدوروا في القاعة. في النسخة النهائية نبني جولة ثلاثية الأبعاد حقيقية من داخل القصر.</p>
+        <span class="badge rv" data-t="trB">الجولة الحقيقية في النسخة النهائية</span>
+        <div class="tour-ctl rv">
+          <button type="button" id="tL" aria-label="تدوير لليمين" data-ta="rotR"><svg><use href="#chev"/></svg></button>
+          <button type="button" id="tR" aria-label="تدوير لليسار" data-ta="rotL"><svg class="flip"><use href="#chev"/></svg></button>
+        </div>
+      </div>
+      <div class="stage rv" id="stage" tabindex="0" role="img" aria-label="مجسّم توضيحي للقاعة، اسحب للتدوير" data-ta="stageL">
+        <div class="room" id="room">
+          <div class="face floor"><svg viewBox="0 0 320 320" aria-hidden="true"><g fill="none" stroke="#6b5e4b" stroke-opacity=".5"><rect x="110" y="20" width="100" height="40"/><g id="tbls"><circle cx="80" cy="130" r="16"/><circle cx="160" cy="130" r="16"/><circle cx="240" cy="130" r="16"/><circle cx="80" cy="200" r="16"/><circle cx="160" cy="200" r="16"/><circle cx="240" cy="200" r="16"/><circle cx="80" cy="270" r="16"/><circle cx="160" cy="270" r="16"/><circle cx="240" cy="270" r="16"/></g><path d="M160 60v250" stroke-dasharray="3 5" stroke="#6b1e23"/></g></svg></div>
+          <div class="face wall w-back"><svg viewBox="0 0 320 190" aria-hidden="true"><g fill="none" stroke="#3b342a" stroke-width="1"><path d="M110 190V100q50-60 100 0v90"/><path d="M124 190V106q36-44 72 0v84"/><path d="M30 190V90a24 24 0 0 1 48 0v100M242 190V90a24 24 0 0 1 48 0v100"/><path d="M0 30h320" stroke="#a8843a"/></g><path d="M140 190v-40h40v40z" fill="#6b1e23" opacity=".75"/></svg></div>
+          <div class="face wall w-left"><svg viewBox="0 0 320 190" aria-hidden="true"><g fill="none" stroke="#3b342a"><path d="M40 190V80a30 30 0 0 1 60 0v110M130 190V80a30 30 0 0 1 60 0v110M220 190V80a30 30 0 0 1 60 0v110"/><path d="M0 30h320" stroke="#a8843a"/></g></svg></div>
+          <div class="face wall w-right"><svg viewBox="0 0 320 190" aria-hidden="true"><g fill="none" stroke="#3b342a"><path d="M40 190V80a30 30 0 0 1 60 0v110M130 190V80a30 30 0 0 1 60 0v110M220 190V80a30 30 0 0 1 60 0v110"/><path d="M0 30h320" stroke="#a8843a"/></g></svg></div>
+          <div class="face chand"><svg viewBox="0 0 200 150" style="color:#a8843a" aria-hidden="true"><use href="#chandelier"/></svg></div>
+        </div>
+        <p class="hint" data-t="trHint">اسحبوا للتدوير ↔</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Chapter 7 guests + footnotes -->
+<section class="sec" id="ch7" style="padding-top:0">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c7">الفصل السابع</span><span class="ch-rule"></span><span class="ch-pg">٧</span></div>
+    <h2 class="h2 rv" data-t="c7h">ما يكتبه <em>الضيوف</em></h2>
+    <div class="gw">
+      <div class="rv">
+        <div class="big" data-num="4.1" data-dec="1">٤٫١</div>
+        <div class="big-s"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg style="opacity:.35"><use href="#star"/></svg></span><span data-t="gwS">من ٣٬٨٠٠ مراجعة على قوقل</span></div>
+      </div>
+      <div>
+        <p class="cap rv" data-t="gwK">الضيوف يمدحون…</p>
+        <ul class="themes" data-stagger>
+          <li class="rv" data-t="th1">المساحة الكبيرة التي تتسع لعدد كبير من الضيوف.</li>
+          <li class="rv" data-t="th2">صالة الطعام الواسعة التي تجمع الجميع في وقت واحد.</li>
+        </ul>
+        <p class="cap rv" style="margin-top:var(--s2)" data-t="gwN">ملخّص لمضمون مراجعات قوقل بإعادة الصياغة، دون اقتباسات أو أسماء.</p>
+      </div>
+    </div>
+
+    <div class="ch-head rv" style="margin-top:var(--s12)"><span class="ch-no" data-t="fqK">حواشي</span><span class="ch-rule"></span></div>
+    <h3 class="h2 rv" data-t="fqH">أسئلة <em>قبل الحجز</em></h3>
+    <div class="faq" id="faq">
+      <div class="fq rv"><button class="fq-q" type="button" aria-expanded="false"><sup>١</sup><span data-t="q1">كم العربون المطلوب لتأكيد الحجز؟</span><span class="pm"></span></button><div class="fq-a"><div><p data-t="a1">يُؤكَّد الحجز بعربون تحدد إدارة القصر قيمته وشروطه، وتظهر التفاصيل المعتمدة هنا في النسخة النهائية.</p></div></div></div>
+      <div class="fq rv"><button class="fq-q" type="button" aria-expanded="false"><sup>٢</sup><span data-t="q2">هل يُسمح بمتعهد ضيافة أو مضيفات من الخارج؟</span><span class="pm"></span></button><div class="fq-a"><div><p data-t="a2">تختلف السياسة بحسب الباقة والمناسبة؛ اسألونا عبر واتساب، وتُضاف الإجابة المعتمدة هنا لاحقاً.</p></div></div></div>
+      <div class="fq rv"><button class="fq-q" type="button" aria-expanded="false"><sup>٣</sup><span data-t="q3">هل تتوفر مواقف للسيارات؟</span><span class="pm"></span></button><div class="fq-a"><div><p data-t="a3">تُضاف معلومات المواقف وطريقة الوصول من إدارة القصر في النسخة النهائية.</p></div></div></div>
+      <div class="fq rv"><button class="fq-q" type="button" aria-expanded="false"><sup>٤</sup><span data-t="q4">متى يمكن زيارة القصر ومعاينته؟</span><span class="pm"></span></button><div class="fq-a"><div><p data-t="a4">مثال: يومياً من ٥ مساءً حتى ١٠ مساءً بموعد مسبق. تُعتمد الأوقات الفعلية من الإدارة.</p></div></div></div>
+    </div>
+
+    <div class="ledger rv" aria-label="معاينة لوحة تحكم الحجوزات" data-ta="lgA">
+      <div class="lg-h"><b data-t="lgT">لوحة تحكم الحجوزات</b><span data-t="lgN">معاينة لما يراه صاحب القصر · بيانات وهمية</span></div>
+      <div class="lg-b">
+        <div class="kpi"><b>١٤</b><span data-t="k1">حجوزات هذا الشهر</span></div>
+        <div class="kpi"><b>٦</b><span data-t="k2">طلبات واتساب جديدة</span></div>
+        <div class="kpi"><b>٣</b><span data-t="k3">زيارات مجدولة</span></div>
+        <ul class="rows">
+          <li><span data-t="r1">الخميس · زواج · قاعة النساء</span><span class="st ok" data-t="sOk">مؤكد</span></li>
+          <li><span data-t="r2">الجمعة · ملكة</span><span class="st wait" data-t="sW">بانتظار العربون</span></li>
+          <li><span data-t="r3">السبت · زيارة معاينة</span><span class="st new" data-t="sN">جديد</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Epilogue: contact -->
+<section class="sec epi" id="ch8">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ch-no" data-t="c8">الخاتمة</span><span class="ch-rule"></span><span class="ch-pg">٨</span></div>
+    <h2 class="h2 rv" data-t="c8h">لنكتب حكايتكم <em>معاً</em></h2>
+    <div class="ct">
+      <dl class="rv">
+        <div><dt data-t="ctP">الهاتف</dt><dd><a href="tel:+966565496387"><span class="ltr">056 549 6387</span></a></dd></div>
+        <div><dt data-t="ctW">واتساب</dt><dd><a class="wa-link" href="#" target="_blank" rel="noopener"><span class="ltr">+966 56 549 6387</span></a></dd></div>
+        <div><dt data-t="ctD">الموقع</dt><dd data-t="ctDv">حي بدر، الرياض</dd></div>
+        <div><dt data-t="ctH">أوقات الزيارة</dt><dd data-t="ctHv">يومياً ٥ – ١٠ مساءً (مثال)</dd></div>
+      </dl>
+      <div class="ct-act rv" style="--d:.1s">
+        <a class="btn mag wa-link" href="#" target="_blank" rel="noopener"><span class="mag-in"><svg aria-hidden="true"><use href="#ic-wa"/></svg><span data-t="ctB1">احجزوا موعد زيارة عبر واتساب</span></span></a>
+        <a class="btn line mag" id="mapLink" href="#" target="_blank" rel="noopener"><span class="mag-in" data-t="ctB2">افتحوا الموقع في Google Maps</span></a>
+        <a class="btn line mag" href="tel:+966565496387"><span class="mag-in" data-t="ctB3">اتصلوا بنا</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="orn" style="margin-inline:auto" aria-hidden="true"><use href="#orn"/></svg>
+    <div class="fin" data-t="fin">تمّت… وتبدأ حكايتكم</div>
+    <p><span data-t="fName">قصر حكايتي لك</span> <span data-t="yr">© ٢٠٢٦</span> · <span data-t="fBy">تصميم استوديو فانوس</span></p>
+  </div>
+</footer>
+
+<a class="wa wa-link" href="#" target="_blank" rel="noopener" aria-label="راسلونا على واتساب" data-ta="waA"><svg aria-hidden="true"><use href="#ic-wa"/></svg></a>
+<div class="demo" data-t="demo">نموذج تجريبي من استوديو فانوس</div>
+
+<script>
+var WA='966565496387';
+var T={
+ar:{
+ title:'قصر حكايتي لك | حي بدر، الرياض', brand:'قصر حكايتي لك',
+ n1:'الحكاية',n2:'الأمكنة',n3:'ليلة الفرح',n4:'الباقات',n5:'المواعيد',n6:'التواصل',visit:'احجز موعد زيارة',
+ hk:'حي بدر · الرياض',h1a:'قصر',h1b:'حكايتي لك',tag:'لكل ليلة فرحٍ حكاية… ولحكايتكم قصرٌ يتّسع لكل من تحبّون.',
+ rt:'٤٫١',rtl:'من ٣٬٨٠٠ مراجعة على قوقل',cta1:'تحقّقوا من تاريخ ليلتكم',cta2:'راسلونا على واتساب',
+ toc:'فهرس الحكاية',toc1:'قصرٌ يتّسع للحكاية',toc2:'الأمكنة',toc3:'ليلة الحكاية',toc4:'الباقات',toc5:'اختاروا ليلتكم',toc6:'الألبوم والجولة',toc7:'ما يقوله الضيوف',toc8:'الخاتمة: التواصل',
+ c1:'الفصل الأول',c1h:'قصرٌ يتّسع <em>للحكاية كلّها</em>',
+ c1p1:'في حي بدر، تبدأ حكايات كثيرة في مكان واحد. قصر حكايتي لك قاعة رحبة صُمّمت لتتّسع لعدد كبير من الضيوف، فلا يضطر أحد إلى الانتظار عند الباب، ولا تضيق الفرحة بمن جاء يشاركها.',
+ c1p2:'وحين يحين موعد العشاء، تُفتح صالة طعام واسعة تجمع الأهل والأحبة على مائدة واحدة. هذه ليست عبارات إعلانية؛ إنها ما يذكره الضيوف في مراجعاتهم مرة بعد مرة.',
+ mgH:'على هامش الحكاية',mg1:'مساحة كبيرة<span>تتسع لعدد كبير من الضيوف</span>',mg2:'صالة طعام واسعة<span>تجمع الجميع في وقت واحد</span>',mg3:'حي بدر، الرياض<span>موقع القصر</span>',
+ f1:'تقييم قوقل من ٥',f2:'مراجعة من ضيوف القصر',f3b:'رحبة',f3:'مساحة لعدد كبير من الضيوف',
+ c2:'الفصل الثاني',c2h:'أمكنةُ <em>الحكاية</em>',c2p:'لكل مشهد من ليلتكم مكانه. هذه أقسام القصر كما نتخيلها في الموقع النهائي، بسعات تقريبية للتوضيح.',
+ sp1h:'قاعة النساء الكبرى',sp1p:'مساحة رحبة تتسع لعدد كبير من الضيفات، والكوشة في صدر القاعة.',sp1c:'نحو ٨٠٠ ضيفة · تقريبي',
+ sp2h:'قسم الرجال',sp2p:'مجلس واسع للاستقبال والتهاني والقهوة، بمدخل مستقل.',sp2c:'نحو ٤٠٠ ضيف · تقريبي',
+ sp3h:'صالة الطعام',sp3b:'يمدحها الضيوف',sp3p:'صالة طعام واسعة تستقبل الجميع في وقت واحد، فلا ينتظر أحد دوره.',sp3c:'مئات المقاعد · تقريبي',
+ sp4h:'جناح العروس',sp4p:'غرفة خاصة هادئة للتجهيز والتصوير قبل الزفة.',sp4c:'خاص · مثال',
+ sp5h:'بهو الاستقبال',sp5p:'مدخل يليق بأول سطر في الحكاية: قهوة وبخور وترحيب.',sp5c:'مثال توضيحي',
+ c2n:'* السعات والأقسام أمثلة توضيحية، وتُعتمد التفاصيل الفعلية من إدارة القصر في النسخة النهائية.',
+ c3:'الفصل الثالث',c3h:'ليلةُ <em>الحكاية</em>',c3p:'من أول فنجان قهوة حتى آخر صورة، هكذا تمضي ليلة الفرح في القصر.',c3c:'التوقيتات مثال توضيحي، وتُحدَّد مع إدارة القصر.',
+ tl1t:'٨:٣٠ مساءً',tl1h:'الاستقبال',tl1p:'تُفتح الأبواب، وتستقبل القهوة والبخور الضيوف في بهو القصر.',
+ tl2t:'٩:٣٠ مساءً',tl2h:'السهرة',tl2p:'تمتلئ القاعة الكبرى بالضيفات، وتتسع المساحة للجميع دون زحام.',
+ tl3t:'١١:٠٠ مساءً',tl3h:'الزفة',tl3p:'تخفت الأضواء، وتبدأ الزفة… اللحظة التي ينتظرها الجميع.',
+ tl4t:'١٢:٣٠ بعد منتصف الليل',tl4h:'العشاء',tl4p:'تُفتح صالة الطعام الواسعة، أكثر ما يذكره الضيوف، ليجتمع الجميع على مائدة واحدة.',
+ tl5t:'٢:٠٠ فجراً',tl5h:'الوداع',tl5p:'تُختم الليلة بالدعوات والصور… وتبقى الحكاية.',
+ clocks:['٨:٣٠','٩:٣٠','١١:٠٠','١٢:٣٠','٢:٠٠'],
+ c4:'الفصل الرابع',c4h:'ثلاث طبعات <em>لحكايتكم</em>',c4p:'أمثلة توضيحية لطريقة عرض الباقات؛ تُحدَّد التفاصيل والأسعار الفعلية مع إدارة القصر.',
+ p1k:'الطبعة الأولى',p1h:'الملكة',p1d:'لعقد القران والمناسبات العائلية الأصغر.',p1a:'القاعة مجهزة ومرتبة',p1b:'ضيافة القهوة والشاي',p1c:'تنسيق مبسّط للمدخل',
+ p2k:'الطبعة الثانية',p2h:'الزواج',p2d:'ليلة الزفاف كاملة، من الاستقبال حتى الوداع.',p2a:'قاعة النساء وقسم الرجال',p2b:'كوشة وتنسيق بحسب ذوقكم',p2c:'العشاء في صالة الطعام الواسعة',p2d2:'جناح العروس',
+ p3k:'الطبعة الفاخرة',p3h:'الباقة الملكية',p3d:'للحكايات الكبيرة التي لا تُنسى.',p3a:'كل ما في باقة الزواج',p3b:'بوفيه موسّع وضيافة طوال الليلة',p3c:'إضاءة خاصة للزفة',p3e:'منسّقة للمناسبة',
+ price:'السعر عند الطلب',from:'من ••• ريال',ex:'مثال توضيحي',pkb:'اطلب التفاصيل',rec:'مقترحة',
+ c5:'الفصل الخامس',c5h:'اختاروا <em>ليلتكم</em>',c5p:'تصفّحوا الشهرين القادمين واختاروا تاريخاً متاحاً، وستصلكم رسالة واتساب جاهزة باسم القصر والتاريخ.',
+ pickL:'التاريخ المختار',pickNone:'لم تختاروا بعد',pickB:'أرسلوا التاريخ عبر واتساب',calNote:'التوافر هنا تجريبي؛ في النسخة النهائية يُحدَّث من لوحة تحكم القصر.',
+ prev:'الشهر السابق',next:'الشهر التالي',lgF:'متاح',lgB:'محجوز',lgS:'اختياركم',bkd:'محجوز',
+ wd:['أحد','إثنين','ثلاثاء','أربعاء','خميس','جمعة','سبت'],
+ c6:'الفصل السادس',c6h:'ألبومُ <em>القصر</em>',c6p:'صفحات محجوزة لصور القاعة الحقيقية؛ الرسومات الحالية مؤقتة لأغراض العرض.',
+ g1:'القاعة الكبرى والكوشة',g2:'صالة الطعام',g3:'المدخل',g4:'جناح العروس',g5:'الإضاءة والثريات',gph:'صور القاعة الحقيقية هنا',
+ trK:'جولة ثلاثية الأبعاد',trH:'ادخلوا القصر <em>قبل زيارته</em>',trP:'اسحبوا المجسّم لتدوروا في القاعة. في النسخة النهائية نبني جولة ثلاثية الأبعاد حقيقية من داخل القصر.',trB:'الجولة الحقيقية في النسخة النهائية',trHint:'اسحبوا للتدوير ↔',rotR:'تدوير لليمين',rotL:'تدوير لليسار',stageL:'مجسّم توضيحي للقاعة، اسحب للتدوير',
+ c7:'الفصل السابع',c7h:'ما يكتبه <em>الضيوف</em>',gwS:'من ٣٬٨٠٠ مراجعة على قوقل',gwK:'الضيوف يمدحون…',th1:'المساحة الكبيرة التي تتسع لعدد كبير من الضيوف.',th2:'صالة الطعام الواسعة التي تجمع الجميع في وقت واحد.',gwN:'ملخّص لمضمون مراجعات قوقل بإعادة الصياغة، دون اقتباسات أو أسماء.',
+ fqK:'حواشي',fqH:'أسئلة <em>قبل الحجز</em>',
+ q1:'كم العربون المطلوب لتأكيد الحجز؟',a1:'يُؤكَّد الحجز بعربون تحدد إدارة القصر قيمته وشروطه، وتظهر التفاصيل المعتمدة هنا في النسخة النهائية.',
+ q2:'هل يُسمح بمتعهد ضيافة أو مضيفات من الخارج؟',a2:'تختلف السياسة بحسب الباقة والمناسبة؛ اسألونا عبر واتساب، وتُضاف الإجابة المعتمدة هنا لاحقاً.',
+ q3:'هل تتوفر مواقف للسيارات؟',a3:'تُضاف معلومات المواقف وطريقة الوصول من إدارة القصر في النسخة النهائية.',
+ q4:'متى يمكن زيارة القصر ومعاينته؟',a4:'مثال: يومياً من ٥ مساءً حتى ١٠ مساءً بموعد مسبق. تُعتمد الأوقات الفعلية من الإدارة.',
+ lgA:'معاينة لوحة تحكم الحجوزات',lgT:'لوحة تحكم الحجوزات',lgN:'معاينة لما يراه صاحب القصر · بيانات وهمية',k1:'حجوزات هذا الشهر',k2:'طلبات واتساب جديدة',k3:'زيارات مجدولة',
+ r1:'الخميس · زواج · قاعة النساء',r2:'الجمعة · ملكة',r3:'السبت · زيارة معاينة',sOk:'مؤكد',sW:'بانتظار العربون',sN:'جديد',
+ c8:'الخاتمة',c8h:'لنكتب حكايتكم <em>معاً</em>',ctP:'الهاتف',ctW:'واتساب',ctD:'الموقع',ctDv:'حي بدر، الرياض',ctH:'أوقات الزيارة',ctHv:'يومياً ٥ – ١٠ مساءً (مثال)',
+ ctB1:'احجزوا موعد زيارة عبر واتساب',ctB2:'افتحوا الموقع في Google Maps',ctB3:'اتصلوا بنا',
+ fin:'تمّت… وتبدأ حكايتكم',yr:'© ٢٠٢٦',fName:'قصر حكايتي لك',fBy:'تصميم استوديو فانوس',demo:'نموذج تجريبي من استوديو فانوس',waA:'راسلونا على واتساب',
+ waGen:'السلام عليكم، أرغب في الاستفسار عن حجز قصر حكايتي لك',waDate:'السلام عليكم، أرغب في حجز قصر حكايتي لك بتاريخ: ',waPk:'السلام عليكم، أرغب في معرفة تفاصيل باقة: '
+},
+en:{
+ title:'Hikayati Lak Palace | Badr, Riyadh', brand:'Hikayati Lak Palace',
+ n1:'The Story',n2:'Spaces',n3:'The Night',n4:'Packages',n5:'Dates',n6:'Contact',visit:'Book a Visit',
+ hk:'Badr District · Riyadh',h1a:'The Palace of',h1b:'My Story for You',tag:'Every wedding night is a story — and yours deserves a palace with room for everyone you love.',
+ rt:'4.1',rtl:'from 3,800 Google reviews',cta1:'Check your date',cta2:'Message us on WhatsApp',
+ toc:'Contents',toc1:'A palace for the whole story',toc2:'The Spaces',toc3:'The Night',toc4:'Packages',toc5:'Choose your night',toc6:'Album &amp; tour',toc7:'What guests say',toc8:'Epilogue: contact',
+ c1:'Chapter One',c1h:'A palace with room <em>for the whole story</em>',
+ c1p1:'In Badr district, many stories begin in one place. Hikayati Lak is a generous hall built to welcome a large number of guests, so no one waits at the door and the celebration never feels too small for those who came to share it.',
+ c1p2:'And when dinner is served, a spacious dining hall gathers family and friends around one table. These aren’t advertising lines; they are what guests mention in their reviews, again and again.',
+ mgH:'In the margin',mg1:'A large space<span>room for a great many guests</span>',mg2:'A spacious dining hall<span>everyone seated at once</span>',mg3:'Badr, Riyadh<span>the palace’s district</span>',
+ f1:'Google rating out of 5',f2:'reviews from guests',f3b:'Generous',f3:'space for a large number of guests',
+ c2:'Chapter Two',c2h:'The places <em>of the story</em>',c2p:'Every scene of your night has its place. These are the palace’s spaces as we imagine them on the final site, with approximate capacities for illustration.',
+ sp1h:'The Great Women’s Hall',sp1p:'A generous hall for a large number of guests, with the kosha at its heart.',sp1c:'about 800 guests · approx.',
+ sp2h:'Men’s Section',sp2p:'A wide majlis for welcomes, congratulations and coffee, with its own entrance.',sp2c:'about 400 guests · approx.',
+ sp3h:'The Dining Hall',sp3b:'Praised by guests',sp3p:'A spacious dining hall that seats everyone at once, so nobody waits their turn.',sp3c:'hundreds of seats · approx.',
+ sp4h:'The Bride’s Suite',sp4p:'A quiet private room to get ready and take photos before the zaffa.',sp4c:'private · example',
+ sp5h:'The Reception Foyer',sp5p:'An entrance worthy of the story’s first line: coffee, incense and a warm welcome.',sp5c:'illustrative example',
+ c2n:'* Capacities and sections are illustrative examples; actual details will be confirmed by the palace management in the final version.',
+ c3:'Chapter Three',c3h:'The night <em>of the story</em>',c3p:'From the first cup of coffee to the last photograph, this is how a wedding night unfolds at the palace.',c3c:'Times are an illustrative example, set with the palace management.',
+ tl1t:'8:30 pm',tl1h:'The Welcome',tl1p:'The doors open, and coffee and incense greet guests in the palace foyer.',
+ tl2t:'9:30 pm',tl2h:'The Evening',tl2p:'The great hall fills with guests, with room for everyone and no crowding.',
+ tl3t:'11:00 pm',tl3h:'The Zaffa',tl3p:'The lights dim and the zaffa begins — the moment everyone has been waiting for.',
+ tl4t:'12:30 am',tl4h:'Dinner',tl4p:'The spacious dining hall opens — the thing guests mention most — and everyone gathers at one table.',
+ tl5t:'2:00 am',tl5h:'Farewell',tl5p:'The night closes with blessings and photographs… and the story remains.',
+ clocks:['8:30','9:30','11:00','12:30','2:00'],
+ c4:'Chapter Four',c4h:'Three editions <em>of your story</em>',c4p:'Illustrative examples of how packages will be presented; actual details and prices are set with the palace management.',
+ p1k:'First Edition',p1h:'Milka',p1d:'For marriage contracts and smaller family occasions.',p1a:'Hall prepared &amp; arranged',p1b:'Coffee &amp; tea hospitality',p1c:'Simple entrance styling',
+ p2k:'Second Edition',p2h:'The Wedding',p2d:'The full wedding night, from welcome to farewell.',p2a:'Women’s hall &amp; men’s section',p2b:'Kosha &amp; décor to your taste',p2c:'Dinner in the spacious dining hall',p2d2:'The bride’s suite',
+ p3k:'Deluxe Edition',p3h:'The Royal Package',p3d:'For grand stories that are never forgotten.',p3a:'Everything in The Wedding',p3b:'Extended buffet &amp; all-night hospitality',p3c:'Special zaffa lighting',p3e:'A dedicated event coordinator',
+ price:'Price on request',from:'From ••• SAR',ex:'Illustrative example',pkb:'Ask for details',rec:'Suggested',
+ c5:'Chapter Five',c5h:'Choose <em>your night</em>',c5p:'Browse the next two months and pick an available date — we’ll open a ready WhatsApp message with the palace name and your date.',
+ pickL:'Selected date',pickNone:'Nothing chosen yet',pickB:'Send this date on WhatsApp',calNote:'Availability here is a demo; in the final version it updates from the palace’s dashboard.',
+ prev:'Previous month',next:'Next month',lgF:'Available',lgB:'Booked',lgS:'Your choice',bkd:'booked',
+ wd:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
+ c6:'Chapter Six',c6h:'The palace <em>album</em>',c6p:'Pages reserved for real photographs of the hall; the current drawings are temporary placeholders.',
+ g1:'Great hall &amp; kosha',g2:'Dining hall',g3:'Entrance',g4:'Bride’s suite',g5:'Lighting &amp; chandeliers',gph:'Real hall photos go here',
+ trK:'3D Tour',trH:'Step inside <em>before you visit</em>',trP:'Drag the model to turn around the hall. In the final version we build a real 3D tour from inside the palace.',trB:'Real tour in the final version',trHint:'Drag to rotate ↔',rotR:'Rotate left',rotL:'Rotate right',stageL:'Illustrative model of the hall, drag to rotate',
+ c7:'Chapter Seven',c7h:'What guests <em>write</em>',gwS:'from 3,800 Google reviews',gwK:'Guests praise…',th1:'The large space, with room for a great many guests.',th2:'The spacious dining hall that seats everyone at once.',gwN:'A paraphrased summary of Google reviews — no quotes, no names.',
+ fqK:'Footnotes',fqH:'Questions <em>before booking</em>',
+ q1:'What deposit is needed to confirm a booking?',a1:'Bookings are confirmed with a deposit whose amount and terms are set by the palace management; the confirmed details will appear here in the final version.',
+ q2:'Can we bring outside caterers or hospitality staff?',a2:'The policy depends on the package and occasion; ask us on WhatsApp, and the official answer will be added here.',
+ q3:'Is parking available?',a3:'Parking and directions will be added by the palace management in the final version.',
+ q4:'When can we visit and view the palace?',a4:'Example: daily from 5 pm to 10 pm by appointment. Actual hours are confirmed by the management.',
+ lgA:'Bookings dashboard preview',lgT:'Bookings Dashboard',lgN:'A preview of the owner’s view · sample data',k1:'bookings this month',k2:'new WhatsApp requests',k3:'scheduled visits',
+ r1:'Thursday · Wedding · Women’s hall',r2:'Friday · Milka',r3:'Saturday · Viewing visit',sOk:'Confirmed',sW:'Awaiting deposit',sN:'New',
+ c8:'Epilogue',c8h:'Let’s write your story <em>together</em>',ctP:'Phone',ctW:'WhatsApp',ctD:'Location',ctDv:'Badr District, Riyadh',ctH:'Visiting hours',ctHv:'Daily 5 – 10 pm (example)',
+ ctB1:'Book a visit on WhatsApp',ctB2:'Open in Google Maps',ctB3:'Call us',
+ fin:'The end… and your story begins',yr:'© 2026',fName:'Hikayati Lak Palace',fBy:'Designed by Fanoos Studios',demo:'Demo by Fanoos Studios',waA:'Message us on WhatsApp',
+ waGen:'Hello, I would like to ask about booking Hikayati Lak Palace',waDate:'Hello, I would like to book Hikayati Lak Palace on: ',waPk:'Hello, I would like details on the package: '
+}};
+
+(function(){
+  var doc=document.documentElement,$=function(i){return document.getElementById(i)};
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var lang='ar',hooks=[];
+  function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
+  function txt(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent}
+  function fmt(n,dec,l){return Number(n).toLocaleString(l==='ar'?'ar-SA':'en-US',{minimumFractionDigits:dec||0,maximumFractionDigits:dec||0})}
+
+  function apply(l){
+    var d=T[l];lang=l;doc.lang=l;doc.dir=l==='ar'?'rtl':'ltr';document.title=d.title;
+    document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.dataset.t];if(typeof v==='string')e.innerHTML=v});
+    document.querySelectorAll('[data-ta]').forEach(function(e){var v=d[e.dataset.ta];if(v)e.setAttribute('aria-label',txt(v))});
+    document.querySelectorAll('[data-num]').forEach(function(e){e.textContent=fmt(e.dataset.num,+e.dataset.dec||0,l)});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    document.querySelectorAll('.wa-link').forEach(function(a){a.href=wa(d.waGen)});
+    document.querySelectorAll('.pk-link').forEach(function(a){a.href=wa(d.waPk+txt(d[a.dataset.pk]))});
+    $('mapLink').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('قصر حكايتي لك الرياض');
+    document.querySelectorAll('.toc i').forEach(function(e,i){e.textContent=fmt(i+1,0,l)});
+    document.querySelectorAll('.ch-pg,.sp-n,.fq-q sup').forEach(function(e){if(!e.dataset.n)e.dataset.n=e.textContent.replace(/[٠-٩]/g,function(c){return '٠١٢٣٤٥٦٧٨٩'.indexOf(c)});e.textContent=fmt(e.dataset.n,0,l)});
+    document.querySelectorAll('.kpi b').forEach(function(e){if(!e.dataset.n)e.dataset.n=e.textContent.replace(/[٠-٩]/g,function(c){return '٠١٢٣٤٥٦٧٨٩'.indexOf(c)});e.textContent=fmt(e.dataset.n,0,l)});
+    movePill();hooks.forEach(function(f){f(l)});
+    try{localStorage.setItem('hikayati-lang',l)}catch(e){}
+  }
+  function movePill(){var on=document.querySelector('.lang button.on'),p=$('pill');if(!on)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px'}
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){if(b.dataset.lang!==lang)apply(b.dataset.lang)})});
+  addEventListener('resize',movePill);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(movePill);
+
+  /* reveal */
+  document.querySelectorAll('[data-stagger]').forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.setProperty('--d',(i*.08)+'s')})});
+  var rvs=document.querySelectorAll('.rv');
+  function show(e){e.classList.add('in')}
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    rvs.forEach(function(e){if(!e.closest('.hero'))io.observe(e)});
+  }else{rvs.forEach(show)}
+  // hero entrance: staggered title page + line drawing
+  var hr=document.querySelectorAll('.hero .tp .rv');
+  hr.forEach(function(e,i){e.style.setProperty('--d',(.15+i*.12)+'s')});
+  var draw=$('drawSvg');
+  draw.querySelectorAll('path,circle').forEach(function(p,i){if(p.closest('.fill-in'))return;p.setAttribute('pathLength','1');p.classList.add('ln');p.style.setProperty('--dd',(i*.06).toFixed(2)+'s')});
+  requestAnimationFrame(function(){requestAnimationFrame(function(){hr.forEach(show);draw.classList.add('go');setTimeout(function(){document.querySelectorAll('.hero .rv').forEach(show)},900)})});
+
+  /* counters */
+  function countUp(e){
+    var end=+e.dataset.num,dec=+e.dataset.dec||0;
+    if(reduce){e.dataset.done=1;e.textContent=fmt(end,dec,lang);return}
+    var t0=performance.now();(function tick(t){var p=Math.min(1,(t-t0)/1800),v=end*(1-Math.pow(1-p,4));e.textContent=fmt(dec?v:Math.round(v),dec,lang);if(p<1)requestAnimationFrame(tick);else e.dataset.done=1})(t0);
+  }
+  var nums=document.querySelectorAll('[data-num]');
+  if('IntersectionObserver' in window){var nio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){nio.unobserve(e.target);countUp(e.target)}})},{threshold:.6});nums.forEach(function(e){nio.observe(e)})}
+  else nums.forEach(function(e){e.dataset.done=1});
+
+  /* scroll: header, ribbon, parallax, night timeline */
+  var hd=$('hd'),rib=$('ribbon'),art=$('heroArt'),tl=$('tl'),items=tl.querySelectorAll('li'),clock=$('clock'),lastY=0,ticking=false,cur=-1;
+  function onScroll(){
+    var y=scrollY,h=innerHeight,max=doc.scrollHeight-h;
+    rib.style.transform='scaleX('+(max>0?y/max:0)+')';
+    hd.classList.toggle('solid',y>24);
+    if(y>h*.8&&y>lastY+4)hd.classList.add('hide');else if(y<lastY-4)hd.classList.remove('hide');lastY=y;
+    if(!reduce&&y<h*1.3)art.style.transform='translate3d(0,'+(y*.12).toFixed(1)+'px,0)';
+    var r=tl.getBoundingClientRect(),line=h*.55,f=Math.max(0,Math.min(1,(line-r.top)/r.height));
+    tl.style.setProperty('--fill',f.toFixed(3));
+    var a=0;items.forEach(function(li,i){var on=li.getBoundingClientRect().top<line;li.classList.toggle('on',on);if(on)a=i});
+    if(a!==cur){cur=a;setClock()}
+    ticking=false;
+  }
+  function setClock(){clock.textContent=T[lang].clocks[Math.max(cur,0)]}
+  hooks.push(setClock);
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  addEventListener('resize',onScroll);
+
+  /* calendar */
+  (function(){
+    var today=new Date();today.setHours(0,0,0,0);
+    var months=[new Date(today.getFullYear(),today.getMonth(),1),new Date(today.getFullYear(),today.getMonth()+1,1)];
+    var mi=0,sel=null,G=$('calG'),W=$('calW');
+    function booked(d){var k=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate(),h=(Math.imul(k,2654435761)>>>0)%100,wd=d.getDay();return h<((wd===4||wd===5)?64:wd===3?34:20)}
+    function loc(){return lang==='ar'?'ar-SA-u-ca-gregory-nu-arab':'en-GB'}
+    function dstr(d){return new Intl.DateTimeFormat(loc(),{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d)}
+    function render(){
+      var d=T[lang],m=months[mi],y=m.getFullYear(),mo=m.getMonth(),n=new Date(y,mo+1,0).getDate(),off=m.getDay();
+      $('calT').textContent=new Intl.DateTimeFormat(loc(),{month:'long',year:'numeric'}).format(m);
+      W.innerHTML=d.wd.map(function(w){return '<span class="wd">'+w+'</span>'}).join('');
+      var h='';for(var i=0;i<off;i++)h+='<span></span>';
+      for(var day=1;day<=n;day++){
+        var dt=new Date(y,mo,day),past=dt<today,bk=!past&&booked(dt),isSel=sel&&+sel===+dt;
+        var cls='day'+(past?' past':bk?' bk':' free')+(isSel?' sel':'');
+        var lab=dstr(dt)+(bk?' — '+d.bkd:'');
+        h+='<button type="button" class="'+cls+'" data-d="'+day+'"'+(past||bk?' disabled':'')+' aria-label="'+lab+'"'+(isSel?' aria-pressed="true"':'')+'>'+fmt(day,0,lang)+'</button>';
+      }
+      G.innerHTML=h;
+      $('calPrev').disabled=mi===0;$('calNext').disabled=mi===1;
+      var b=$('pickBtn'),pd=$('pickD');
+      if(sel){pd.removeAttribute('data-t');pd.textContent=dstr(sel);b.href=wa(d.waDate+dstr(sel));b.setAttribute('aria-disabled','false')}
+      else{pd.textContent=d.pickNone;b.href='#';b.setAttribute('aria-disabled','true')}
+    }
+    G.addEventListener('click',function(e){var b=e.target.closest('.day.free');if(!b)return;var m=months[mi];sel=new Date(m.getFullYear(),m.getMonth(),+b.dataset.d);render();
+      var fb=G.querySelector('.sel');if(fb)fb.focus()});
+    $('calPrev').addEventListener('click',function(){if(mi>0){mi--;render()}});
+    $('calNext').addEventListener('click',function(){if(mi<1){mi++;render()}});
+    hooks.push(render);
+  })();
+
+  /* FAQ */
+  document.querySelectorAll('.fq-q').forEach(function(q){q.addEventListener('click',function(){var f=q.parentNode,o=!f.classList.contains('open');f.classList.toggle('open',o);q.setAttribute('aria-expanded',o)})});
+
+  /* 3D room: drag to rotate */
+  (function(){
+    var st=$('stage'),room=$('room'),ry=-24,tr=-24,drag=false,sx=0,s0=0,raf=0;
+    function set(v){room.style.setProperty('--ry',v.toFixed(2)+'deg')}
+    function clamp(v){return Math.max(-70,Math.min(70,v))}
+    function loop(){ry+=(tr-ry)*(reduce?1:.12);set(ry);if(Math.abs(tr-ry)>.05)raf=requestAnimationFrame(loop);else{ry=tr;set(ry);raf=0}}
+    function go(v){tr=clamp(v);if(!raf)raf=requestAnimationFrame(loop)}
+    st.addEventListener('pointerdown',function(e){drag=true;sx=e.clientX;s0=tr;st.setPointerCapture(e.pointerId)});
+    st.addEventListener('pointermove',function(e){if(drag)go(s0+(e.clientX-sx)*.35)});
+    ['pointerup','pointercancel'].forEach(function(t){st.addEventListener(t,function(){drag=false})});
+    st.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(tr-15)}if(e.key==='ArrowRight'){e.preventDefault();go(tr+15)}});
+    $('tL').addEventListener('click',function(){go(tr+(lang==='ar'?20:-20))});
+    $('tR').addEventListener('click',function(){go(tr+(lang==='ar'?-20:20))});
+    set(ry);
+  })();
+
+  /* magnetic buttons */
+  if(fine&&!reduce){
+    var mags=[],mx=-9999,my=-9999,run=false;
+    document.querySelectorAll('.mag').forEach(function(el){mags.push({el:el,inn:el.querySelector('.mag-in'),x:0,y:0})});
+    function tick(){
+      var moving=false;
+      mags.forEach(function(m){
+        var r=m.el.getBoundingClientRect(),cx=r.left+r.width/2-m.x,cy=r.top+r.height/2-m.y,dx=mx-cx,dy=my-cy;
+        var ex=Math.max(0,Math.abs(dx)-r.width/2),ey=Math.max(0,Math.abs(dy)-r.height/2),dist=Math.sqrt(ex*ex+ey*ey),tx=0,ty=0;
+        if(dist<80){var k=1-dist/80;tx=Math.max(-14,Math.min(14,dx*.3))*k;ty=Math.max(-14,Math.min(14,dy*.3))*k}
+        m.x+=(tx-m.x)*.16;m.y+=(ty-m.y)*.16;
+        if(Math.abs(tx-m.x)>.05||Math.abs(ty-m.y)>.05)moving=true;
+        m.el.style.transform='translate3d('+m.x.toFixed(2)+'px,'+m.y.toFixed(2)+'px,0)';
+        if(m.inn)m.inn.style.transform='translate3d('+(m.x*.6).toFixed(2)+'px,'+(m.y*.6).toFixed(2)+'px,0)';
+      });
+      if(moving)requestAnimationFrame(tick);else run=false;
+    }
+    function kick(){if(!run){run=true;requestAnimationFrame(tick)}}
+    addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;kick()},{passive:true});
+    document.addEventListener('mouseleave',function(){mx=my=-9999;kick()});
+    addEventListener('scroll',kick,{passive:true});
+  }
+
+  /* init language */
+  var q=null,s=null;
+  try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+  try{s=localStorage.getItem('hikayati-lang')}catch(e){}
+  apply(q==='en'||q==='ar'?q:(s==='en'?'en':'ar'));
+  onScroll();
+})();
+</script>
+</body>
+</html>
