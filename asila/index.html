@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قاعة الأصيلة | حي القيروان، شمال الرياض</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3ede1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ruwudu:wght@400;500;600;700&family=Beiruti:wght@300;400;500;600&family=Young+Serif&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --cream:#f3ede1; --sand:#e9dfcb; --sand2:#ddd0b5; --paper:#faf6ee;
+  --olive:#46502f; --olive-d:#2a301c; --olive-dd:#1f2415; --sage:#8e9a76; --sage-l:#c6cdb2;
+  --terra:#ae5638; --terra-d:#8c4229; --terra-l:#d68c66;
+  --ink:#2b2a20; --ink-m:rgba(43,42,32,.74); --ink-s:rgba(43,42,32,.56);
+  --line:rgba(70,80,47,.22); --line-s:rgba(70,80,47,.12);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:40px; --s6:48px; --s8:64px; --s10:80px; --s12:96px; --s16:128px;
+  --r1:8px; --r2:999px;
+  --ease:cubic-bezier(.25,.7,.2,1);
+}
+html[lang=ar]{--fd:"Ruwudu",serif;--fb:"Beiruti",system-ui,sans-serif;--lh:1.85;
+  --t1:.875rem;--t2:1rem;--t3:1.125rem;--t4:1.5rem;--t5:clamp(2rem,5vw,3.25rem);--t6:clamp(3.25rem,10vw,7rem)}
+html[lang=en]{--fd:"Young Serif",Georgia,serif;--fb:"Onest",system-ui,sans-serif;--lh:1.7;
+  --t1:.8125rem;--t2:.9375rem;--t3:1.0625rem;--t4:1.375rem;--t5:clamp(1.875rem,4.4vw,3rem);--t6:clamp(3rem,8vw,5.75rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);font-weight:400;font-size:var(--t3);line-height:var(--lh);background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html[lang=en] body{font-weight:300}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block}
+b,strong{font-weight:600}
+html[lang=en] b{font-weight:500}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.wrap{width:min(1180px,100% - 2 * var(--s3));margin-inline:auto}
+.sec{padding-block:var(--s12);position:relative}
+@media (max-width:760px){.sec{padding-block:var(--s8)}}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+.eyebrow{display:flex;align-items:center;gap:var(--s1);font-size:var(--t2);color:var(--terra);font-weight:500}
+html[lang=en] .eyebrow{font-size:var(--t1);letter-spacing:.2em;text-transform:uppercase}
+.eyebrow svg{width:24px;height:16px;flex:none}
+.h2{font-family:var(--fd);font-weight:600;font-size:var(--t5);line-height:1.3;margin-top:var(--s2);max-width:18ch;color:var(--olive-d);text-wrap:balance}
+html[lang=en] .h2{font-weight:400;line-height:1.12}
+.h2 em{font-style:normal;color:var(--terra)}
+.lead{color:var(--ink-m);max-width:56ch;margin-top:var(--s3)}
+.cap{font-size:var(--t1);color:var(--ink-s);line-height:1.6}
+
+/* najdi crenellation band */
+.cren{height:var(--s3);color:var(--sage);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M0 24V14l8-8 8 8 8-8 8 8v10z' fill='%238e9a76' fill-opacity='.28'/%3E%3Cpath d='M12 16h8v8h-8z' fill='%23ae5638' fill-opacity='.35'/%3E%3C/svg%3E") repeat-x bottom/32px 24px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:var(--s1) var(--s3);border-radius:var(--r2);font-family:var(--fb);font-size:var(--t2);font-weight:500;line-height:1.3;background:var(--terra);color:var(--paper);white-space:nowrap;transition:background-color .5s var(--ease),color .5s var(--ease),box-shadow .5s var(--ease);will-change:transform}
+html[lang=en] .btn{font-weight:400;letter-spacing:.02em}
+.btn .mi{display:inline-flex;align-items:center;gap:var(--s1);will-change:transform}
+.btn:hover{background:var(--terra-d)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.ol{background:transparent;color:var(--olive-d);box-shadow:inset 0 0 0 1px var(--olive)}
+.btn.ol:hover{background:var(--olive);color:var(--paper)}
+.btn.sg{background:var(--olive);color:var(--paper)}
+.btn.sg:hover{background:var(--olive-d)}
+.btn.lt{background:var(--paper);color:var(--olive-d)}
+.btn.lt:hover{background:var(--sand)}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .6s var(--ease),transform .7s var(--ease),box-shadow .6s}
+.hd.solid{background:rgba(243,237,225,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line-s)}
+.hd.hide{transform:translateY(-100%)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:80px}
+.brand{display:flex;align-items:center;gap:var(--s1);min-width:0;color:var(--olive-d)}
+.logo{width:36px;height:44px;flex:none}
+.brand-t{font-family:var(--fd);font-weight:700;font-size:var(--t4);line-height:1.1;white-space:nowrap}
+html[lang=en] .brand-t{font-weight:400;font-size:var(--t3)}
+.brand-t small{display:block;font-family:var(--fb);font-weight:400;font-size:12px;color:var(--terra)}
+html[lang=en] .brand-t small{letter-spacing:.18em;text-transform:uppercase;font-size:10px;margin-top:4px}
+.menu{display:flex;gap:var(--s3);font-size:var(--t2);color:var(--ink-m)}
+.menu a{padding:var(--s1) 0;position:relative;transition:color .4s}
+.menu a::before{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--terra);transform:scale(0);transition:transform .5s var(--ease)}
+.menu a:hover{color:var(--terra)}.menu a:hover::before{transform:none}
+.hd-act{display:flex;align-items:center;gap:var(--s2)}
+.lang{display:flex;background:var(--sand);border-radius:var(--r2);padding:4px;position:relative}
+.lang button{position:relative;z-index:1;min-width:44px;min-height:36px;padding-inline:var(--s1);border-radius:var(--r2);font-family:"Onest","Beiruti",sans-serif;font-size:var(--t1);color:var(--ink-m);transition:color .4s}
+.lang button.on{color:var(--paper)}
+.lang .pill{position:absolute;top:4px;bottom:4px;border-radius:var(--r2);background:var(--olive);transition:left .5s var(--ease),width .5s var(--ease)}
+.hd .btn{min-height:44px;padding-inline:var(--s2)}
+@media (max-width:1060px){.menu{display:none}}
+@media (max-width:560px){.brand-t small{display:none}.brand-t{font-size:var(--t3)}.hd .btn{font-size:var(--t1)}.hd-act{gap:var(--s1)}}
+@media (max-width:400px){.brand-t{display:none}}
+
+/* hero */
+.hero{padding-block:calc(80px + var(--s6)) var(--s8);position:relative}
+.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s8);align-items:center}
+.hero-k{font-size:var(--t2);color:var(--terra);font-weight:500}
+html[lang=en] .hero-k{letter-spacing:.2em;text-transform:uppercase;font-size:var(--t1)}
+.hero h1{font-family:var(--fd);font-weight:700;font-size:var(--t6);line-height:1.05;color:var(--olive-d);margin-top:var(--s2)}
+html[lang=en] .hero h1{font-weight:400;line-height:1;letter-spacing:-.015em}
+.hero h1 small{display:block;font-size:.34em;font-weight:500;color:var(--terra);line-height:1.4}
+html[lang=en] .hero h1 small{font-weight:400;font-size:.3em;margin-bottom:var(--s1)}
+.hero-tag{font-size:var(--t4);font-family:var(--fd);font-weight:500;color:var(--olive);line-height:1.5;margin-top:var(--s3);max-width:24ch}
+html[lang=en] .hero-tag{font-weight:400;line-height:1.35;font-size:var(--t4)}
+.hero-p{color:var(--ink-m);max-width:46ch;margin-top:var(--s2)}
+.ctas{display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s4)}
+.gate{position:relative;justify-self:center;width:min(480px,100%)}
+.gate-w{aspect-ratio:4/5.4;border-radius:999px 999px var(--r1) var(--r1);overflow:hidden;position:relative;box-shadow:0 0 0 var(--s1) var(--paper),0 0 0 calc(var(--s1) + 1px) var(--sand2),0 40px 64px -40px rgba(42,48,28,.55)}
+.gate-w svg{width:100%;height:100%}
+.js .gate-w svg{transform:scale(1.12);transition:transform 2.4s var(--ease)}
+.gate.in .gate-w svg{transform:none}
+.sun{transition:transform .2s linear}
+.palm{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}
+.palm.p2{animation-duration:9s;animation-delay:-3s}
+.palm.p3{animation-duration:8s;animation-delay:-5s}
+@keyframes sway{from{transform:rotate(-1.4deg)}to{transform:rotate(1.4deg)}}
+.lantern{animation:flick 3.2s ease-in-out infinite alternate}
+@keyframes flick{to{opacity:.55}}
+.stamp{position:absolute;inset-inline-start:calc(-1 * var(--s4));bottom:var(--s8);width:136px;height:136px;border-radius:50%;background:var(--olive);color:var(--paper);display:grid;place-content:center;text-align:center;box-shadow:0 16px 32px -16px rgba(31,36,21,.6)}
+.stamp b{font-family:var(--fd);font-size:2.5rem;line-height:1;font-weight:600}
+html[lang=en] .stamp b{font-weight:400}
+.stamp span{font-size:12px;line-height:1.4;color:var(--sage-l);padding-inline:var(--s2)}
+.stamp .stars{justify-content:center;margin-block:4px}
+.stars{display:inline-flex;gap:2px;color:var(--terra-l)}.stars svg{width:12px;height:12px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:var(--s4);margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--line)}
+.facts div{font-size:var(--t1);color:var(--ink-s);line-height:1.5}
+.facts b{display:block;font-family:var(--fd);font-size:var(--t4);color:var(--olive-d);font-weight:600;line-height:1.3}
+html[lang=en] .facts b{font-weight:400}
+@media (max-width:900px){.hero-g{grid-template-columns:1fr;gap:var(--s6)}.gate{order:-1;width:min(360px,88%)}.stamp{width:112px;height:112px;inset-inline-start:calc(-1 * var(--s2));bottom:var(--s4)}.stamp b{font-size:2rem}.facts{grid-template-columns:1fr 1fr;gap:var(--s2)}}
+
+/* place: site map */
+.place{background:var(--sand)}
+.pl-top{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:end}
+.pl-top .lead{margin-top:0}
+.map{display:grid;grid-template-columns:1.35fr .65fr;gap:var(--s4);margin-top:var(--s8);align-items:stretch}
+.plan{position:relative;background:var(--paper);border-radius:var(--r1);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.plan svg{width:100%;height:auto}
+.pin{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;display:grid;place-items:center;font-family:"Onest",sans-serif;font-size:var(--t1);font-weight:500;color:var(--paper);background:var(--olive);box-shadow:0 0 0 4px rgba(250,246,238,.9);transition:background-color .4s var(--ease),transform .5s var(--ease)}
+.pin::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px solid var(--terra);opacity:0;transform:scale(.6);transition:opacity .5s,transform .6s var(--ease)}
+.pin:hover{transform:scale(1.08)}
+.pin[aria-pressed=true]{background:var(--terra)}
+.pin[aria-pressed=true]::after{opacity:1;transform:none}
+.plan figcaption{position:absolute;inset-inline-start:var(--s2);bottom:var(--s2)}
+.spot{background:var(--olive);color:var(--paper);border-radius:var(--r1);padding:var(--s4);display:flex;flex-direction:column}
+.spot .no{font-family:"Onest",sans-serif;font-size:var(--t1);color:var(--terra-l);letter-spacing:.12em}
+.spot h3{font-family:var(--fd);font-size:var(--t5);font-weight:600;line-height:1.2;margin-top:var(--s1)}
+html[lang=en] .spot h3{font-weight:400}
+.spot p{color:rgba(250,246,238,.78);margin-top:var(--s2);font-size:var(--t2)}
+.spot .tg{margin-top:auto;padding-top:var(--s3);font-size:var(--t1);color:var(--sage-l)}
+.spot .sw{transition:opacity .4s var(--ease),transform .5s var(--ease)}
+.spot.swap .sw{opacity:0;transform:translateY(8px)}
+.sp-nav{display:flex;gap:var(--s1);margin-top:var(--s3)}
+.sp-nav button{flex:1;height:4px;border-radius:var(--r2);background:rgba(250,246,238,.2);transition:background-color .4s}
+.sp-nav button.on{background:var(--terra-l)}
+.sp-nav button{position:relative}
+.sp-nav button::before{content:"";position:absolute;inset:-20px 0}
+@media (max-width:900px){.pl-top{grid-template-columns:1fr;gap:var(--s2)}.map{grid-template-columns:1fr}.pin{width:36px;height:36px;margin:-18px 0 0 -18px}}
+
+/* dinner */
+.dinner{background:var(--olive-d);color:var(--paper);overflow:hidden}
+.dinner .h2{color:var(--paper)}
+.dinner .h2 em{color:var(--terra-l)}
+.dinner .lead{color:rgba(250,246,238,.74)}
+.dinner .eyebrow{color:var(--terra-l)}
+.dn{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--s8);align-items:center}
+.dn-art{position:relative}
+.dn-art svg{width:100%;height:auto}
+.steam path{stroke-dasharray:4 6;animation:steam 4s linear infinite}
+@keyframes steam{to{stroke-dashoffset:-40}}
+.menu-card{background:var(--paper);color:var(--ink);border-radius:var(--r1);padding:var(--s6) var(--s6) var(--s4);position:relative;box-shadow:0 0 0 1px var(--sand2) inset}
+.menu-card::before{content:"";position:absolute;inset:var(--s1);border:1px solid var(--sand2);border-radius:4px;pointer-events:none}
+.menu-card h3{font-family:var(--fd);font-weight:700;font-size:var(--t4);text-align:center;color:var(--olive-d)}
+html[lang=en] .menu-card h3{font-weight:400}
+.menu-card .sub{display:block;text-align:center;font-size:var(--t1);color:var(--terra)}
+.course{display:grid;grid-template-columns:auto 1fr;gap:var(--s2) var(--s3);padding-block:var(--s2);border-bottom:1px dashed var(--sand2)}
+.course:last-of-type{border-bottom:0}
+.course span{font-size:var(--t1);color:var(--terra);min-width:88px;padding-top:4px}
+.course b{display:block;font-family:var(--fd);font-weight:600;font-size:var(--t3);color:var(--olive-d)}
+html[lang=en] .course b{font-weight:400}
+.course p{font-size:var(--t1);color:var(--ink-s)}
+.menu-card .cap{text-align:center;margin-top:var(--s2)}
+.praise-line{display:flex;align-items:center;gap:var(--s2);margin-top:var(--s4);padding:var(--s2) var(--s3);border-radius:var(--r2);background:rgba(250,246,238,.08);font-size:var(--t2);color:rgba(250,246,238,.86);width:fit-content;max-width:100%}
+.praise-line svg{width:20px;height:20px;color:var(--terra-l);flex:none}
+@media (max-width:900px){.dn{grid-template-columns:1fr;gap:var(--s4)}.menu-card{padding:var(--s4) var(--s3) var(--s3)}.dn-art{max-width:400px}}
+
+/* packages: rows */
+.rows{margin-top:var(--s6);border-top:1px solid var(--olive)}
+.row{display:grid;grid-template-columns:72px 1fr 1.4fr auto;gap:var(--s4);align-items:center;padding-block:var(--s4);border-bottom:1px solid var(--line);position:relative}
+.row::before{content:"";position:absolute;inset:0 calc(-1 * var(--s2));border-radius:var(--r1);background:var(--sand);opacity:0;transition:opacity .5s var(--ease);z-index:-1}
+.row:hover::before{opacity:1}
+.row .ic{width:64px;height:64px;color:var(--terra)}
+.row h3{font-family:var(--fd);font-weight:700;font-size:var(--t4);line-height:1.3;color:var(--olive-d)}
+html[lang=en] .row h3{font-weight:400}
+.row h3 small{display:block;font-family:var(--fb);font-weight:400;font-size:var(--t1);color:var(--ink-s)}
+.row ul{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s1)}
+.row li{font-size:var(--t1);padding:4px var(--s2);border-radius:var(--r2);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink-m)}
+.row .end{display:flex;flex-direction:column;align-items:flex-end;gap:var(--s1);text-align:end}
+.row .end small{font-size:var(--t1);color:var(--ink-s)}
+.row.hl h3::after{content:attr(data-flag);display:inline-block;margin-inline-start:var(--s1);vertical-align:middle;font-family:var(--fb);font-size:12px;font-weight:500;color:var(--paper);background:var(--terra);padding:0 var(--s1);border-radius:var(--r2);line-height:1.8}
+@media (max-width:900px){.row{grid-template-columns:56px 1fr;gap:var(--s2)}.row .ic{width:48px;height:48px}.row ul,.row .end{grid-column:1/-1}.row .end{align-items:stretch;text-align:start}.row .end .btn{width:100%}}
+
+/* calendar: two months side by side */
+.dates{background:var(--paper)}
+.cal-top{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s3);flex-wrap:wrap}
+.legend{display:flex;gap:var(--s3);flex-wrap:wrap;font-size:var(--t1);color:var(--ink-s)}
+.legend span{display:inline-flex;align-items:center;gap:var(--s1)}
+.legend i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--sage)}
+.legend i.b{box-shadow:none;background:var(--sand2)}
+.legend i.s{box-shadow:none;background:var(--terra)}
+.months{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s6);margin-top:var(--s6)}
+.mo h3{font-family:var(--fd);font-weight:600;font-size:var(--t4);color:var(--olive-d);padding-bottom:var(--s2);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+html[lang=en] .mo h3{font-weight:400}
+.mo h3 small{font-family:var(--fb);font-size:var(--t1);font-weight:400;color:var(--sage)}
+.g7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.wd{text-align:center;font-size:var(--t1);color:var(--ink-s);padding-block:var(--s2) var(--s1)}
+.day{aspect-ratio:1;min-height:40px;width:100%;max-width:56px;justify-self:center;border-radius:50%;display:grid;place-items:center;font-size:var(--t2);font-family:"Onest","Beiruti",sans-serif;transition:background-color .35s var(--ease),color .35s,box-shadow .35s}
+.day.free{box-shadow:inset 0 0 0 1px var(--sage-l)}
+.day.free:hover{box-shadow:inset 0 0 0 1px var(--olive);background:var(--cream)}
+.day.bk{background:var(--sand);color:rgba(43,42,32,.3);cursor:not-allowed}
+.day.past{color:rgba(43,42,32,.18);cursor:default}
+.day.sel{background:var(--terra);color:var(--paper);box-shadow:none}
+.bar{position:sticky;bottom:calc(var(--s10) + var(--s1));z-index:20;margin-top:var(--s6);background:var(--olive-d);color:var(--paper);border-radius:var(--r2);padding:var(--s1) var(--s1) var(--s1) var(--s1);padding-inline-start:var(--s4);display:flex;align-items:center;justify-content:space-between;gap:var(--s2);box-shadow:0 20px 40px -24px rgba(31,36,21,.7)}
+.bar .cap{color:var(--sage-l);display:block}
+.bar-d{font-family:var(--fd);font-size:var(--t3);font-weight:600;line-height:1.4}
+html[lang=en] .bar-d{font-weight:400}
+.bar .btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+.cal-note{margin-top:var(--s2)}
+@media (max-width:900px){.months{grid-template-columns:minmax(0,1fr);gap:var(--s4)}.bar{position:static;border-radius:var(--r1);flex-direction:column;align-items:stretch;padding:var(--s2)}.bar .btn{width:100%}}
+
+/* gallery mosaic */
+.mos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:var(--s2);margin-top:var(--s6)}
+.tile{position:relative;overflow:hidden;border-radius:var(--r1);background:var(--sand)}
+.tile.a{grid-column:span 2;grid-row:span 2;border-radius:999px 999px var(--r1) var(--r1)}
+.tile.b{grid-row:span 2;border-radius:999px 999px var(--r1) var(--r1);background:var(--olive)}
+.tile.c{background:var(--sage-l)}
+.tile.d{background:var(--terra-l)}
+.tile.e{grid-column:span 2;background:var(--olive-d)}
+.tile svg{width:100%;height:100%;transition:transform 1.4s var(--ease)}
+.tile:hover svg{transform:scale(1.04)}
+.tile figcaption{position:absolute;inset-inline-start:var(--s2);bottom:var(--s2);font-size:var(--t1);padding:4px var(--s2);border-radius:var(--r2);background:rgba(250,246,238,.92);color:var(--olive-d)}
+@media (max-width:860px){.mos{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.tile.a{grid-column:1/-1}.tile.e{grid-column:1/-1}}
+
+/* guests: review + reply */
+.guests{background:var(--sand)}
+.gh{display:grid;grid-template-columns:1fr auto;gap:var(--s4);align-items:end}
+.rate{display:flex;align-items:center;gap:var(--s2)}
+.rate b{font-family:var(--fd);font-size:clamp(3rem,7vw,4.5rem);font-weight:700;line-height:1;color:var(--olive-d)}
+html[lang=en] .rate b{font-weight:400}
+.rate .stars{color:var(--terra)}.rate .stars svg{width:16px;height:16px}
+.rate span:not(.stars){display:block;font-size:var(--t1);color:var(--ink-s)}
+.threads{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin-top:var(--s6);align-items:start}
+.th{background:var(--paper);border-radius:var(--r1);padding:var(--s3);box-shadow:0 1px 0 var(--sand2)}
+.th .tp{font-size:var(--t1);color:var(--terra);font-weight:500}
+.th blockquote{font-family:var(--fd);font-size:var(--t4);font-weight:500;line-height:1.45;color:var(--olive-d);margin-top:var(--s1)}
+html[lang=en] .th blockquote{font-weight:400;line-height:1.35;font-size:var(--t3)}
+.reply{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid var(--line-s);display:grid;grid-template-columns:32px 1fr;gap:var(--s2);align-items:start}
+.reply .av{width:32px;height:32px;border-radius:50%;background:var(--olive);color:var(--paper);display:grid;place-items:center}
+.reply .av svg{width:16px;height:20px}
+.reply small{display:block;font-size:12px;color:var(--sage);font-weight:500}
+.reply p{font-size:var(--t1);color:var(--ink-m);line-height:1.7}
+.g-note{margin-top:var(--s3)}
+@media (max-width:960px){.threads{grid-template-columns:1fr}.gh{grid-template-columns:1fr}}
+
+/* contact */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:var(--s6);border-radius:var(--r1);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.ct-l{list-style:none;padding:var(--s4);background:var(--paper)}
+.ct-l li{padding-block:var(--s2);border-bottom:1px solid var(--line-s)}
+.ct-l li:last-child{border:0}
+.ct-l span{display:block;font-size:var(--t1);color:var(--terra)}
+html[lang=en] .ct-l span{letter-spacing:.14em;text-transform:uppercase}
+.ct-l b,.ct-l a{font-family:var(--fd);font-weight:600;font-size:var(--t4);color:var(--olive-d);line-height:1.4}
+html[lang=en] .ct-l b,html[lang=en] .ct-l a{font-weight:400}
+.ct-l a:hover{color:var(--terra)}
+.ct-l .ltr{font-family:"Onest",sans-serif;font-weight:500;font-size:var(--t3)}
+.ct-b{background:var(--olive);color:var(--paper);padding:var(--s6) var(--s4);display:flex;flex-direction:column;gap:var(--s2);justify-content:center;position:relative;overflow:hidden}
+.ct-b p{font-family:var(--fd);font-size:var(--t4);line-height:1.45;max-width:22ch;font-weight:500}
+html[lang=en] .ct-b p{font-weight:400}
+.ct-b .btn{width:100%}
+.ct-b .ghost{position:absolute;inset-inline-end:calc(-1 * var(--s6));bottom:calc(-1 * var(--s6));width:220px;height:220px;color:var(--paper);opacity:.08;pointer-events:none}
+@media (max-width:860px){.ct{grid-template-columns:1fr}.ct-l{padding:var(--s3)}.ct-b{padding:var(--s4) var(--s3)}}
+
+footer{padding-block:var(--s8) calc(var(--s12) + var(--s2));text-align:center;background:var(--olive-dd);color:var(--paper)}
+footer .logo{margin:0 auto var(--s2);color:var(--terra-l)}
+footer .fn{font-family:var(--fd);font-size:var(--t4);font-weight:600}
+html[lang=en] footer .fn{font-weight:400}
+footer p{font-size:var(--t1);color:var(--sage-l);margin-top:var(--s1)}
+
+.wa{position:fixed;inset-inline-end:var(--s3);bottom:var(--s3);z-index:40;width:56px;height:56px;border-radius:50%;background:#2b7a4b;color:#fff;display:grid;place-items:center;box-shadow:0 12px 24px -12px rgba(0,0,0,.5);transition:background-color .4s}
+html[dir=rtl] .wa{inset-inline-end:auto;inset-inline-start:var(--s3)}
+.wa:hover{background:#1f6039}
+.wa svg{width:26px;height:26px}
+.demo{position:fixed;inset-inline-end:var(--s2);bottom:var(--s2);z-index:40;font-size:12px;line-height:1.4;background:var(--olive-d);color:var(--paper);padding:var(--s1) var(--s2);border-radius:var(--r2);max-width:calc(100% - 112px)}
+html[dir=ltr] .demo{inset-inline-end:auto;inset-inline-start:var(--s2)}
+html[dir=ltr] .wa{inset-inline-end:var(--s3)}
+
+.js .rv{opacity:0;transform:translate3d(0,24px,0);transition:opacity .9s var(--ease) var(--d,0s),transform 1.1s var(--ease) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none}
+  .js .gate-w svg{transform:none}
+  .palm,.lantern,.steam path{animation:none}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c9a4"/><stop offset=".55" stop-color="#f1dcc0"/><stop offset="1" stop-color="#f3ede1"/></linearGradient>
+    <radialGradient id="sunG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d68c66"/><stop offset=".6" stop-color="#d68c66" stop-opacity=".5"/><stop offset="1" stop-color="#d68c66" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e9a76" stop-opacity=".9"/><stop offset="1" stop-color="#46502f"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6d9a8" stop-opacity=".9"/><stop offset="1" stop-color="#f6d9a8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.1 1.2 6-5.4-3-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></symbol>
+  <symbol id="ic-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+  <symbol id="logoS" viewBox="0 0 36 44"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M3 43V18a15 15 0 0 1 30 0v25"/><path d="M3 43h30"/><path d="M18 43V26"/><path d="M18 26q-6-2-9 2M18 26q6-2 9 2M18 26q-4-5-9-4M18 26q4-5 9-4M18 26q0-5-2-7M18 26q0-5 2-7"/></g><path d="M12 9l3-3 3 3 3-3 3 3" fill="none" stroke="currentColor" stroke-width="1.1"/></symbol>
+  <symbol id="tri" viewBox="0 0 24 16"><path d="M0 16L6 8l6 8 6-8 6 8" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M6 0l3 4-3 4-3-4z" fill="currentColor"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="26" cy="38" r="14"/><circle cx="38" cy="38" r="14"/><path d="M26 24l-4-8h8zM38 24l-4-8h8z"/></g></symbol>
+  <symbol id="i-palm" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M32 60q2-20-2-36"/><path d="M30 24q-12-6-22 2M30 24q12-8 24 0M30 24q-8-12-20-12M30 24q8-12 20-10M30 24q-2-10 2-16"/><path d="M10 60h44"/></g></symbol>
+  <symbol id="i-dallah" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M24 56h20l-2-10q6-8 4-18l-6-4h-12l-6 4q-2 10 4 18z"/><path d="M30 24l-2-6h12l-2 6M34 18v-6M32 12h4"/><path d="M22 32l-14-10 4 10 10 8"/><path d="M46 30q8 2 6 12-2 6-8 6"/></g></symbol>
+  <symbol id="i-reply" viewBox="0 0 16 20"><path d="M2 19V8a6 6 0 0 1 12 0v11" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 12h6" stroke="currentColor" stroke-width="1.4"/></symbol>
+</svg>
+
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" aria-label="قاعة الأصيلة" data-ta="brandA">
+      <svg class="logo" aria-hidden="true"><use href="#logoS"/></svg>
+      <span class="brand-t"><span data-t="brand">الأصيلة</span><small data-t="brandS">قاعة احتفالات · القيروان</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu" data-ta="navA">
+      <a href="#place" data-t="n1">المكان</a>
+      <a href="#dinner" data-t="n2">العشاء</a>
+      <a href="#packages" data-t="n3">الباقات</a>
+      <a href="#dates" data-t="n4">المواعيد</a>
+      <a href="#gallery" data-t="n5">المعرض</a>
+      <a href="#guests" data-t="n6">الضيوف</a>
+    </nav>
+    <div class="hd-act">
+      <div class="lang" role="group" aria-label="Language"><span class="pill" id="pill"></span><button type="button" data-lang="ar" lang="ar">عربي</button><button type="button" data-lang="en" lang="en">EN</button></div>
+      <a class="btn mag" href="#dates"><span class="mi" data-t="hdCta">احجزوا موعدكم</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap hero-g">
+    <div>
+      <p class="hero-k rv" data-t="hk">حي القيروان · شمال الرياض</p>
+      <h1 class="rv"><small data-t="h1s">قاعة</small><span data-t="h1">الأصيلة</span></h1>
+      <p class="hero-tag rv" data-t="tag">رحابةُ منتجع، وكرمُ بيتٍ نجديّ أصيل.</p>
+      <p class="hero-p rv" data-t="hp">مساحة واسعة يتنفس فيها الضيوف، وعشاء فاخر يُذكر بعد الحفل بأيام. قاعة لليالي الزواج والملكة والمناسبات العائلية الكبيرة في شمال الرياض.</p>
+      <div class="ctas rv">
+        <a class="btn mag" href="#dates"><span class="mi" data-t="cta1">اختاروا تاريخ الحفل</span></a>
+        <a class="btn ol mag wa-link" href="#" target="_blank" rel="noopener"><span class="mi"><svg aria-hidden="true"><use href="#ic-wa"/></svg><span data-t="cta2">واتساب القاعة</span></span></a>
+      </div>
+      <div class="facts rv">
+        <div><b data-t="fa1">رحبة كالمنتجع</b><span data-t="fa1s">كما يصفها الضيوف</span></div>
+        <div><b data-t="fa2">عشاء فاخر</b><span data-t="fa2s">أكثر ما يُمدح</span></div>
+        <div><b data-t="fa3">ردٌّ على كل مراجعة</b><span data-t="fa3s">من إدارة القاعة</span></div>
+      </div>
+    </div>
+    <div class="gate" id="gate">
+      <div class="gate-w">
+        <svg viewBox="0 0 400 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="540" fill="url(#dusk)"/>
+          <g class="sun" id="sun"><circle cx="200" cy="250" r="120" fill="url(#sunG)" opacity=".7"/><circle cx="200" cy="250" r="46" fill="#ae5638" opacity=".85"/></g>
+          <g fill="none" stroke="#ae5638" stroke-opacity=".25"><path d="M70 120q20-8 40 0M290 90q16-6 32 0M250 140q12-5 24 0"/></g>
+          <!-- far wall with najdi crenellations -->
+          <path d="M0 330V296h400v34z" fill="#c99d7b"/>
+          <path d="M0 296l10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12z" fill="#c99d7b"/>
+          <g fill="#ae5638" opacity=".45"><rect x="40" y="304" width="6" height="14"/><rect x="120" y="304" width="6" height="14"/><rect x="274" y="304" width="6" height="14"/><rect x="354" y="304" width="6" height="14"/></g>
+          <!-- palms -->
+          <g fill="#46502f">
+            <g class="palm"><path d="M70 330q-4-60 6-130l4 0q-8 70-4 130z"/><path d="M78 200q-30-10-58 8 26-4 56-2zM78 200q28-16 60-6-30 0-58 10zM78 200q-18-24-46-26 24 8 44 28zM78 200q16-26 42-30-22 10-40 32zM78 200q-4-22 4-40-2 20 0 40z"/></g>
+            <g class="palm p2"><path d="M330 330q4-74-8-150l4 0q10 76 8 150z"/><path d="M324 180q-30-12-60 4 28-2 58 0zM324 180q30-14 62-2-30-2-60 6zM324 180q-16-26-44-30 24 10 42 32zM324 180q18-24 44-26-22 8-42 30zM324 180q2-22 12-38-6 18-10 38z"/></g>
+            <g class="palm p3" opacity=".7"><path d="M260 330q2-40-4-84l3 0q6 44 5 84z"/><path d="M258 246q-20-8-40 4 18-2 38-1zM258 246q20-10 42-2-20-1-40 5zM258 246q-10-18-30-20 16 6 28 22zM258 246q12-18 30-20-16 6-28 22z"/></g>
+          </g>
+          <!-- terrace and reflecting pool -->
+          <path d="M0 330h400v210H0z" fill="#e9dfcb"/>
+          <path d="M120 540l50-200h60l50 200z" fill="url(#pool)"/>
+          <path d="M170 340h60" stroke="#faf6ee" stroke-opacity=".6"/>
+          <ellipse cx="200" cy="420" rx="16" ry="44" fill="#ae5638" opacity=".3"/>
+          <g stroke="#faf6ee" stroke-opacity=".35"><path d="M180 380h40M172 430h56M162 480h76"/></g>
+          <g stroke="#46502f" stroke-opacity=".25"><path d="M0 380h120M280 380h120M0 440h104M296 440h104"/></g>
+          <!-- lanterns -->
+          <g><circle class="lantern" cx="60" cy="430" r="26" fill="url(#glow)"/><path d="M54 418h12l-2 20h-8z" fill="#46502f"/><path d="M60 412v6M60 438v40" stroke="#46502f"/></g>
+          <g><circle class="lantern" cx="340" cy="430" r="26" fill="url(#glow)" style="animation-delay:-1.4s"/><path d="M334 418h12l-2 20h-8z" fill="#46502f"/><path d="M340 412v6M340 438v40" stroke="#46502f"/></g>
+        </svg>
+      </div>
+      <div class="stamp rv" style="--d:.9s"><b data-num="4.3" data-dec="1">٤٫٣</b><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg style="opacity:.35"><use href="#star"/></svg></span><span data-t="stampL">أكثر من ١٬٧٠٠ مراجعة على قوقل</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="cren" aria-hidden="true"></div>
+
+<!-- place -->
+<section class="sec place" id="place">
+  <div class="wrap">
+    <div class="pl-top">
+      <div>
+        <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k1">المكان</span></p>
+        <h2 class="h2 rv" data-t="h1x">مساحةٌ تُشبه <em>المنتجع</em></h2>
+      </div>
+      <p class="lead rv" data-t="p1">«واسعة كأنها منتجع» من أكثر ما يتكرر في مراجعات ضيوف الأصيلة. تجوّلوا في المخطط التوضيحي واختاروا ركناً لتعرفوا عنه أكثر.</p>
+    </div>
+    <div class="map">
+      <figure class="plan rv" id="plan">
+        <svg viewBox="0 0 720 480" aria-hidden="true">
+          <rect width="720" height="480" fill="#faf6ee"/>
+          <g fill="none" stroke="#8e9a76" stroke-opacity=".25"><path d="M0 60h720M0 420h720" stroke-dasharray="2 6"/></g>
+          <!-- garden & palms along entry -->
+          <rect x="40" y="90" width="150" height="300" rx="8" fill="#c6cdb2" fill-opacity=".45"/>
+          <g fill="#8e9a76" fill-opacity=".6"><circle cx="80" cy="130" r="14"/><circle cx="150" cy="130" r="14"/><circle cx="80" cy="200" r="14"/><circle cx="150" cy="200" r="14"/><circle cx="80" cy="270" r="14"/><circle cx="150" cy="270" r="14"/><circle cx="80" cy="340" r="14"/><circle cx="150" cy="340" r="14"/></g>
+          <path d="M115 390V100" stroke="#ae5638" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 6"/>
+          <!-- main women's hall -->
+          <rect x="230" y="90" width="300" height="200" rx="8" fill="#e9dfcb" stroke="#46502f" stroke-opacity=".45"/>
+          <path d="M350 100h60v26a30 30 0 0 1-60 0z" fill="none" stroke="#ae5638" stroke-opacity=".6"/>
+          <g fill="#46502f" fill-opacity=".14"><circle cx="280" cy="180" r="14"/><circle cx="330" cy="200" r="14"/><circle cx="430" cy="200" r="14"/><circle cx="480" cy="180" r="14"/><circle cx="290" cy="245" r="14"/><circle cx="380" cy="250" r="14"/><circle cx="470" cy="245" r="14"/></g>
+          <path d="M380 160v120" stroke="#ae5638" stroke-opacity=".3" stroke-dasharray="3 5"/>
+          <!-- men's majlis -->
+          <rect x="230" y="310" width="190" height="80" rx="8" fill="#e9dfcb" stroke="#46502f" stroke-opacity=".45"/>
+          <path d="M246 324h158v12H246zM246 364h158v12H246z" fill="#46502f" fill-opacity=".12"/>
+          <!-- dining -->
+          <rect x="440" y="310" width="90" height="80" rx="8" fill="#e9dfcb" stroke="#46502f" stroke-opacity=".45"/>
+          <path d="M456 340h58M456 360h58" stroke="#46502f" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"/>
+          <!-- bride suite -->
+          <rect x="560" y="90" width="120" height="110" rx="8" fill="#e9dfcb" stroke="#46502f" stroke-opacity=".45"/>
+          <path d="M604 180v-40a16 16 0 0 1 32 0v40" fill="none" stroke="#ae5638" stroke-opacity=".6"/>
+          <!-- courtyard -->
+          <rect x="560" y="220" width="120" height="170" rx="60" fill="#c6cdb2" fill-opacity=".45"/>
+          <circle cx="620" cy="305" r="22" fill="none" stroke="#46502f" stroke-opacity=".35"/><circle cx="620" cy="305" r="8" fill="#8e9a76" fill-opacity=".5"/>
+          <g font-family="Onest,sans-serif" font-size="11" fill="#8e9a76" letter-spacing="1.5"><text x="40" y="420">N ↑</text></g>
+        </svg>
+        <button class="pin" type="button" style="left:16%;top:22%" data-sp="0" aria-pressed="true">1</button>
+        <button class="pin" type="button" style="left:52.8%;top:42%" data-sp="1" aria-pressed="false">2</button>
+        <button class="pin" type="button" style="left:45.1%;top:73%" data-sp="2" aria-pressed="false">3</button>
+        <button class="pin" type="button" style="left:67.4%;top:73%" data-sp="3" aria-pressed="false">4</button>
+        <button class="pin" type="button" style="left:86.1%;top:30%" data-sp="4" aria-pressed="false">5</button>
+        <figcaption class="cap" data-t="planCap">مخطط توضيحي · ليس رسماً هندسياً للقاعة</figcaption>
+      </figure>
+      <aside class="spot rv" id="spot" style="--d:.1s" aria-live="polite">
+        <div class="sw"><span class="no" id="spNo">01</span><h3 id="spH"></h3><p id="spP"></p></div>
+        <span class="tg sw" id="spT"></span>
+        <div class="sp-nav" id="spNav"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- dinner -->
+<section class="sec dinner" id="dinner">
+  <div class="wrap dn">
+    <div>
+      <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k2">العشاء</span></p>
+      <h2 class="h2 rv" data-t="h2">سفرةٌ <em>تليق بضيوفكم</em></h2>
+      <p class="lead rv" data-t="p2">يذكر الضيوف العشاء الفاخر في الأصيلة بقدر ما يذكرون المكان نفسه. في النسخة النهائية تُعرض هنا قوائم القاعة الفعلية وخياراتها.</p>
+      <div class="dn-art rv" style="--d:.1s">
+        <svg viewBox="0 0 440 260" aria-hidden="true">
+          <ellipse cx="220" cy="214" rx="200" ry="30" fill="#faf6ee" opacity=".06"/>
+          <g class="steam" fill="none" stroke="#d68c66" stroke-opacity=".6" stroke-linecap="round"><path d="M200 110q-10-20 0-40t0-40"/><path d="M230 110q10-20 0-40t0-40"/><path d="M215 100q-8-16 0-32"/></g>
+          <ellipse cx="220" cy="190" rx="150" ry="34" fill="none" stroke="#c6cdb2" stroke-width="1.3"/>
+          <path d="M100 176q120-80 240 0" fill="#ae5638" opacity=".75"/>
+          <path d="M110 176q110-56 220 0" fill="none" stroke="#f3ede1" stroke-opacity=".4" stroke-dasharray="2 5"/>
+          <path d="M70 190v6a150 34 0 0 0 300 0v-6" fill="none" stroke="#c6cdb2" stroke-opacity=".6"/>
+          <g fill="none" stroke="#c6cdb2" stroke-width="1.3" stroke-linejoin="round" transform="translate(376 120)"><path d="M-12 76h28l-3-14q9-11 6-25l-8-6h-18l-8 6q-3 14 6 25z"/><path d="M-4 31l-3-8h16l-3 8M2 23v-8"/><path d="M-15 42l-20-14 6 14 14 11"/></g>
+          <g fill="none" stroke="#c6cdb2" stroke-width="1.2"><path d="M30 200l6-24h20l6 24z"/><path d="M50 210l4-14h14l4 14z" transform="translate(-4 -2)"/></g>
+          <g fill="#d68c66" opacity=".8"><ellipse cx="44" cy="170" rx="4" ry="6"/><ellipse cx="54" cy="168" rx="4" ry="6"/></g>
+        </svg>
+      </div>
+    </div>
+    <div class="menu-card rv" style="--d:.15s">
+      <h3 data-t="mH">قائمة عشاء مقترحة</h3>
+      <span class="sub" data-t="mS">مثال لطريقة العرض · تُعتمد الأصناف من القاعة</span>
+      <div class="course" style="margin-top:var(--s3)"><span data-t="c1k">الاستقبال</span><div><b data-t="c1">قهوة عربية وتمر وبخور</b><p data-t="c1p">عند المدخل ومع جلوس الضيوف</p></div></div>
+      <div class="course"><span data-t="c2k">المقبلات</span><div><b data-t="c2">سلطات ومعجنات وشوربة</b><p data-t="c2p">تشكيلة باردة وساخنة</p></div></div>
+      <div class="course"><span data-t="c3k">الرئيسي</span><div><b data-t="c3">ذبائح على الأرز ومشاوي</b><p data-t="c3p">تقديم على السفرة أو بوفيه</p></div></div>
+      <div class="course"><span data-t="c4k">الحلى</span><div><b data-t="c4">حلويات شرقية وفواكه موسمية</b><p data-t="c4p">مع الشاي والقهوة ختاماً</p></div></div>
+      <p class="cap" data-t="mNote">الأصناف أعلاه للتوضيح فقط</p>
+      <a class="btn sg mag wa-link" data-wa="waDin" href="#" target="_blank" rel="noopener" style="width:100%;margin-top:var(--s3)"><span class="mi" data-t="mB">اسألوا عن قوائم العشاء</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- packages -->
+<section class="sec" id="packages">
+  <div class="wrap">
+    <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k3">الباقات</span></p>
+    <h2 class="h2 rv" data-t="h3">ثلاث ليالٍ، <em>وكرمٌ واحد</em></h2>
+    <p class="lead rv" data-t="p3">باقات مقترحة توضّح طريقة العرض في الموقع النهائي؛ المحتوى والأسعار تُحدَّد مع إدارة القاعة.</p>
+    <div class="rows" data-stagger>
+      <article class="row rv">
+        <svg class="ic" aria-hidden="true"><use href="#i-ring"/></svg>
+        <h3><span data-t="r1h">ليلة الملكة</span><small data-t="r1s">لعقد القران والعائلة</small></h3>
+        <ul><li data-t="r1a">قاعة مرتّبة</li><li data-t="r1b">قهوة وتمر وحلى</li><li data-t="r1c">ركن تصوير</li></ul>
+        <div class="end"><small data-t="ex">باقة مقترحة · السعر عند الطلب</small><a class="btn ol mag pk-link" data-pk="r1h" href="#" target="_blank" rel="noopener"><span class="mi" data-t="ask">اطلبوا عرضاً</span></a></div>
+      </article>
+      <article class="row hl rv">
+        <svg class="ic" aria-hidden="true"><use href="#i-palm"/></svg>
+        <h3 data-flag="الأكثر طلباً" data-tf="flag"><span data-t="r2h">ليلة الأصيلة</span><small data-t="r2s">ليلة الزواج كاملة</small></h3>
+        <ul><li data-t="r2a">قاعة النساء ومجلس الرجال</li><li data-t="r2b">كوشة بحسب ذوقكم</li><li data-t="r2c">عشاء فاخر</li><li data-t="r2d">ممرّ الزفّة</li></ul>
+        <div class="end"><small data-t="ex">باقة مقترحة · السعر عند الطلب</small><a class="btn mag pk-link" data-pk="r2h" href="#" target="_blank" rel="noopener"><span class="mi" data-t="ask">اطلبوا عرضاً</span></a></div>
+      </article>
+      <article class="row rv">
+        <svg class="ic" aria-hidden="true"><use href="#i-dallah"/></svg>
+        <h3><span data-t="r3h">مجلس العائلة</span><small data-t="r3s">للتجمعات والمناسبات الكبيرة</small></h3>
+        <ul><li data-t="r3a">مساحات مفتوحة للضيوف</li><li data-t="r3b">ضيافة طوال الأمسية</li><li data-t="r3c">عشاء بوفيه</li></ul>
+        <div class="end"><small data-t="ex">باقة مقترحة · السعر عند الطلب</small><a class="btn ol mag pk-link" data-pk="r3h" href="#" target="_blank" rel="noopener"><span class="mi" data-t="ask">اطلبوا عرضاً</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- dates -->
+<section class="sec dates" id="dates">
+  <div class="wrap">
+    <div class="cal-top">
+      <div>
+        <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k4">المواعيد</span></p>
+        <h2 class="h2 rv" data-t="h4">ليالٍ متاحة <em>في الشهرين القادمين</em></h2>
+      </div>
+      <div class="legend rv"><span><i></i><span data-t="lgF">متاح</span></span><span><i class="b"></i><span data-t="lgB">محجوز</span></span><span><i class="s"></i><span data-t="lgS">اختياركم</span></span></div>
+    </div>
+    <div class="months" id="months"></div>
+    <div class="bar rv" id="bar">
+      <div><span class="cap" data-t="pickL">التاريخ المختار</span><span class="bar-d" id="pickD" aria-live="polite"></span></div>
+      <a class="btn lt mag" id="pickBtn" href="#" target="_blank" rel="noopener" aria-disabled="true"><span class="mi"><svg aria-hidden="true"><use href="#ic-wa"/></svg><span data-t="pickB">أرسلوه للقاعة عبر واتساب</span></span></a>
+    </div>
+    <p class="cap cal-note" data-t="calNote">التوافر المعروض تجريبي؛ في الموقع النهائي يُحدَّث من لوحة تحكم القاعة.</p>
+  </div>
+</section>
+
+<div class="cren" aria-hidden="true" style="background-color:var(--paper)"></div>
+
+<!-- gallery -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k5">المعرض</span></p>
+    <h2 class="h2 rv" data-t="h5">لمحاتٌ <em>من الأصيلة</em></h2>
+    <p class="lead rv" data-t="p5">رسومات مؤقتة في أماكن صور القاعة الحقيقية، تُستبدل بتصوير احترافي في النسخة النهائية.</p>
+    <div class="mos" data-stagger>
+      <figure class="tile a rv"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="400" fill="#e9dfcb"/><circle cx="200" cy="170" r="90" fill="url(#sunG)" opacity=".6"/>
+        <g fill="none" stroke="#46502f" stroke-width="1.3"><path d="M90 400V200a110 110 0 0 1 220 0v200"/><path d="M114 400V206a86 86 0 0 1 172 0v194" stroke-opacity=".4"/><path d="M140 400v-70h120v70"/><path d="M150 330q50-40 100 0"/><path d="M60 400h280"/></g>
+        <g fill="#ae5638"><circle cx="200" cy="300" r="5"/><path d="M196 300l4-16 4 16z" opacity=".6"/></g>
+        <g fill="#8e9a76" opacity=".7"><circle cx="130" cy="230" r="3"/><circle cx="270" cy="230" r="3"/><circle cx="150" cy="190" r="3"/><circle cx="250" cy="190" r="3"/><circle cx="200" cy="170" r="3"/></g>
+      </svg><figcaption data-t="t1">الكوشة</figcaption></figure>
+      <figure class="tile b rv"><svg viewBox="0 0 200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="200" height="400" fill="#46502f"/>
+        <g fill="#2a301c"><path d="M100 400q-4-120 4-260h4q-6 140-2 260z"/><path d="M106 140q-40-16-80 6 36-6 78-2zM106 140q40-20 82-6-40-2-80 10zM106 140q-24-34-60-38 32 12 56 40zM106 140q22-34 56-40-28 14-54 42zM106 140q0-30 12-52-6 26-8 52z"/></g>
+        <circle cx="100" cy="120" r="90" fill="url(#glow)" opacity=".25"/>
+        <g fill="#f6d9a8" opacity=".7"><circle cx="40" cy="60" r="1.4"/><circle cx="160" cy="40" r="1.2"/><circle cx="120" cy="80" r="1"/><circle cx="30" cy="160" r="1"/></g>
+      </svg><figcaption data-t="t2">النخيل ليلاً</figcaption></figure>
+      <figure class="tile c rv"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="200" height="200" fill="#c6cdb2"/>
+        <g style="color:#2a301c"><use href="#i-dallah" x="50" y="40" width="100" height="100"/></g>
+        <g fill="none" stroke="#2a301c" stroke-width="1.2"><path d="M40 170l4-14h16l4 14zM140 170l4-14h16l4 14z"/><path d="M20 172h160" stroke-opacity=".4"/></g>
+      </svg><figcaption data-t="t3">القهوة</figcaption></figure>
+      <figure class="tile d rv"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="200" height="200" fill="#d68c66"/>
+        <g fill="none" stroke="#faf6ee" stroke-width="1.2"><path d="M70 200v-60l30-40 30 40v60"/><path d="M84 200v-54l16-22 16 22v54" stroke-opacity=".5"/><path d="M0 120l10-12 10 12 10-12 10 12 10-12 10 12M130 120l10-12 10 12 10-12 10 12 10-12 10 12"/><path d="M0 120h70M130 120h70"/></g>
+        <circle cx="100" cy="150" r="20" fill="url(#glow)" opacity=".6"/>
+      </svg><figcaption data-t="t4">البوابة</figcaption></figure>
+      <figure class="tile e rv"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="200" fill="#2a301c"/>
+        <g fill="none" stroke="#c6cdb2" stroke-opacity=".7" stroke-width="1.2"><ellipse cx="200" cy="130" rx="170" ry="30"/><path d="M30 130v8a170 30 0 0 0 340 0v-8" stroke-opacity=".4"/></g>
+        <g fill="#ae5638" opacity=".85"><ellipse cx="120" cy="124" rx="34" ry="9"/><ellipse cx="200" cy="120" rx="40" ry="10"/><ellipse cx="280" cy="124" rx="34" ry="9"/></g>
+        <g fill="none" stroke="#d68c66" stroke-opacity=".5" stroke-linecap="round" class="steam"><path d="M196 100q-6-12 0-24t0-24"/><path d="M118 104q-5-10 0-20"/><path d="M282 104q5-10 0-20"/></g>
+        <g fill="#f6d9a8"><circle cx="60" cy="110" r="10" fill="url(#glow)"/><circle cx="340" cy="110" r="10" fill="url(#glow)"/></g>
+      </svg><figcaption data-t="t5">سفرة العشاء</figcaption></figure>
+      <figure class="tile rv" style="background:var(--sand2)"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="200" height="200" fill="#ddd0b5"/>
+        <g fill="none" stroke="#46502f" stroke-width="1.2"><path d="M100 20v40"/><path d="M80 60h40l-6 50H86z"/><path d="M86 110h28M92 120h16"/><path d="M86 74h28M84 90h32" stroke-opacity=".4"/></g>
+        <ellipse cx="100" cy="86" rx="10" ry="16" fill="#f6d9a8" opacity=".9"/><circle cx="100" cy="86" r="50" fill="url(#glow)" opacity=".5"/>
+      </svg><figcaption data-t="t6">الفوانيس</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- guests -->
+<section class="sec guests" id="guests">
+  <div class="wrap">
+    <div class="gh">
+      <div>
+        <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k6">الضيوف</span></p>
+        <h2 class="h2 rv" data-t="h6">يكتبون، <em>والأصيلة تردّ</em></h2>
+        <p class="lead rv" data-t="p6">من اللافت في صفحة الأصيلة على قوقل أن الإدارة تردّ على مراجعات الضيوف واحدةً واحدة. هذه نماذج من الموضوعات التي تتكرر.</p>
+      </div>
+      <div class="rate rv"><b data-num="4.3" data-dec="1">٤٫٣</b><div><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg style="opacity:.35"><use href="#star"/></svg></span><span data-t="rateL">أكثر من ١٬٧٠٠ مراجعة</span></div></div>
+    </div>
+    <div class="threads" data-stagger>
+      <article class="th rv"><span class="tp" data-t="th1k">المساحة</span><blockquote data-t="th1">المكان واسع ومريح، تحس كأنك في منتجع لا في قاعة.</blockquote>
+        <div class="reply"><span class="av"><svg aria-hidden="true"><use href="#i-reply"/></svg></span><div><small data-t="rpL">ردّ الإدارة</small><p data-t="rp1">نورتونا، ويسعدنا أن المكان كان على قدر مناسبتكم.</p></div></div></article>
+      <article class="th rv"><span class="tp" data-t="th2k">العشاء</span><blockquote data-t="th2">العشاء فاخر وكثير، والضيوف أثنوا عليه حتى بعد الحفل.</blockquote>
+        <div class="reply"><span class="av"><svg aria-hidden="true"><use href="#i-reply"/></svg></span><div><small data-t="rpL">ردّ الإدارة</small><p data-t="rp2">شكراً لكلامكم الطيب، وضيافتكم شرفٌ لنا.</p></div></div></article>
+      <article class="th rv"><span class="tp" data-t="th3k">التعامل</span><blockquote data-t="th3">تعامل راقٍ من الحجز إلى نهاية الليلة.</blockquote>
+        <div class="reply"><span class="av"><svg aria-hidden="true"><use href="#i-reply"/></svg></span><div><small data-t="rpL">ردّ الإدارة</small><p data-t="rp3">ألف مبروك، وننتظركم في أفراحكم القادمة.</p></div></div></article>
+    </div>
+    <p class="cap g-note rv" data-t="gNote">نصوص مُعاد صياغتها من موضوعات متكررة في مراجعات قوقل وردود الإدارة، دون أسماء أو اقتباس حرفي.</p>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <p class="eyebrow rv"><svg aria-hidden="true"><use href="#tri"/></svg><span data-t="k7">التواصل</span></p>
+    <h2 class="h2 rv" data-t="h7">البيت مفتوح، <em>والقهوة جاهزة</em></h2>
+    <div class="ct rv">
+      <ul class="ct-l">
+        <li><span data-t="cW">واتساب</span><a class="wa-link" href="#" target="_blank" rel="noopener"><span class="ltr">+966 50 135 7699</span></a></li>
+        <li><span data-t="cD">العنوان</span><b data-t="cDv">حي القيروان، شمال الرياض</b></li>
+        <li><span data-t="cI">إنستقرام</span><a href="https://www.instagram.com/alasila_banquet/" target="_blank" rel="noopener"><span class="ltr">@alasila_banquet</span></a></li>
+        <li><span data-t="cH">زيارة القاعة</span><b data-t="cHv">بموعد مسبق عبر واتساب</b></li>
+      </ul>
+      <div class="ct-b">
+        <svg class="ghost" aria-hidden="true"><use href="#logoS"/></svg>
+        <p data-t="ctP">تعالوا شاهدوا المكان بأنفسكم قبل أن تقرروا.</p>
+        <a class="btn mag wa-link" href="#" target="_blank" rel="noopener"><span class="mi"><svg aria-hidden="true"><use href="#ic-wa"/></svg><span data-t="cB1">رتّبوا زيارة عبر واتساب</span></span></a>
+        <a class="btn lt mag" id="mapLink" href="#" target="_blank" rel="noopener"><span class="mi" data-t="cB2">الموقع على خرائط Google</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg class="logo" aria-hidden="true"><use href="#logoS"/></svg>
+  <div class="fn" data-t="fn">قاعة الأصيلة</div>
+  <p><span data-t="yr">© ٢٠٢٦</span> · <span data-t="fBy">نموذج تجريبي أعدّه استوديو فانوس</span></p>
+</footer>
+
+<a class="wa wa-link" href="#" target="_blank" rel="noopener" aria-label="راسلونا على واتساب" data-ta="waA"><svg aria-hidden="true"><use href="#ic-wa"/></svg></a>
+<div class="demo" data-t="demo">نموذج تجريبي من استوديو فانوس</div>
+
+<script>
+var WA='966501357699',SLUG='asila',MAPQ='قاعة الأصيلة القيروان الرياض';
+var T={ar:{
+ title:'قاعة الأصيلة | حي القيروان، شمال الرياض',
+ wd:['ح','ن','ث','ر','خ','ج','س'],bkd:'محجوز',pickNone:'اختاروا ليلة من التقويم',openN:' ليلة متاحة',
+ sp:[['المدخل والممشى','ممشى بين النخيل يستقبل الضيوف من البوابة حتى أبواب القاعة، بإضاءة هادئة تناسب صور الوصول.','للاستقبال والتصوير'],
+     ['قاعة النساء','القاعة الرئيسية بمساحتها الرحبة؛ الكوشة في صدرها، والطاولات موزعة بحيث يبقى للحركة متّسع.','السعة تُعتمد من الإدارة'],
+     ['مجلس الرجال','جلسات للاستقبال والقهوة العربية، بترتيب يناسب كبار الضيوف والعائلات.','للاستقبال'],
+     ['صالة العشاء','حيث تُمدّ السفرة التي يتحدث عنها الضيوف؛ تقديم على السفرة أو بوفيه بحسب الباقة.','العشاء'],
+     ['جناح العروس والفناء','مساحة خاصة للتجهيز تطل على فناء هادئ، لالتقاط الصور قبل الدخول.','خاص']],
+ waGen:'السلام عليكم، أرغب في الاستفسار عن حجز قاعة الأصيلة',waDate:'السلام عليكم، أرغب في حجز قاعة الأصيلة بتاريخ: ',waPk:'السلام عليكم، أرغب في عرض سعر لباقة: ',waDin:'السلام عليكم، أرغب في معرفة قوائم العشاء في قاعة الأصيلة'
+},en:{
+ title:'Al-Asila Hall | Al-Qairawan District, North Riyadh',
+ brandA:'Al-Asila Hall',brand:'Al-Asila',brandS:'Celebration hall · Al-Qairawan',navA:'Menu',
+ n1:'The Place',n2:'Dinner',n3:'Packages',n4:'Dates',n5:'Gallery',n6:'Guests',hdCta:'Book your date',
+ hk:'Al-Qairawan · North Riyadh',h1s:'The hall of',h1:'Al-Asila',
+ tag:'The space of a resort, with the generosity of a true Najdi home.',
+ hp:'Room for guests to breathe, and a lavish dinner people still mention days later. A hall for weddings, milka nights and large family occasions in north Riyadh.',
+ cta1:'Choose your date',cta2:'WhatsApp the hall',
+ fa1:'Resort-like space',fa1s:'as guests describe it',fa2:'Lavish dinner',fa2s:'the most-praised detail',fa3:'A reply to every review',fa3s:'from the hall’s management',
+ stampL:'1,700+ Google reviews',
+ k1:'The place',h1x:'A space that feels <em>like a resort</em>',
+ p1:'“Spacious, like a resort” is one of the most repeated lines in Al-Asila’s reviews. Explore the illustrative plan and pick a corner to learn more.',
+ planCap:'Illustrative plan · not an architectural drawing',
+ k2:'Dinner',h2:'A table <em>worthy of your guests</em>',p2:'Guests mention Al-Asila’s lavish dinner as often as the venue itself. In the final version, the hall’s actual menus and options appear here.',
+ mH:'A suggested dinner menu',mS:'Sample layout · dishes confirmed by the hall',
+ c1k:'Welcome',c1:'Arabic coffee, dates &amp; incense',c1p:'At the entrance and as guests are seated',
+ c2k:'Starters',c2:'Salads, pastries &amp; soup',c2p:'A cold and hot selection',
+ c3k:'Main',c3:'Whole lamb on rice &amp; grills',c3p:'Served at the table or as a buffet',
+ c4k:'Dessert',c4:'Arabic sweets &amp; seasonal fruit',c4p:'With tea and coffee to close',
+ mNote:'Dishes above are for illustration only',mB:'Ask about dinner menus',
+ k3:'Packages',h3:'Three nights, <em>one generosity</em>',p3:'Suggested packages showing how offers will appear on the final site; contents and prices are set with the hall management.',
+ r1h:'Milka Night',r1s:'For the marriage contract &amp; family',r1a:'Hall arranged',r1b:'Coffee, dates &amp; sweets',r1c:'Photo corner',
+ r2h:'Al-Asila Night',r2s:'The complete wedding night',r2a:'Women’s hall &amp; men’s majlis',r2b:'Kosha to your taste',r2c:'Lavish dinner',r2d:'Zaffa aisle',
+ r3h:'Family Majlis',r3s:'For large gatherings &amp; occasions',r3a:'Open space for guests',r3b:'Hospitality all evening',r3c:'Buffet dinner',
+ ex:'Suggested package · price on request',ask:'Request a quote',flag:'Most requested',
+ k4:'Dates',h4:'Open nights <em>over the next two months</em>',lgF:'Open',lgB:'Booked',lgS:'Your choice',
+ pickL:'Selected date',pickB:'Send it to the hall on WhatsApp',calNote:'Availability shown is a demo; on the final site it updates from the hall’s dashboard.',
+ k5:'Gallery',h5:'Glimpses <em>of Al-Asila</em>',p5:'Temporary drawings in place of real photos of the hall, to be replaced with professional photography in the final version.',
+ t1:'The kosha',t2:'Palms at night',t3:'Coffee',t4:'The gate',t5:'The dinner table',t6:'Lanterns',
+ k6:'Guests',h6:'They write, <em>Al-Asila replies</em>',p6:'What stands out on Al-Asila’s Google page is that the management replies to guests’ reviews one by one. These are examples of the themes that recur.',
+ rateL:'1,700+ reviews',
+ th1k:'Space',th1:'Spacious and comfortable — it feels like a resort, not a hall.',rp1:'You honoured us; we’re glad the venue lived up to your occasion.',
+ th2k:'Dinner',th2:'A lavish, generous dinner that guests praised long after the party.',rp2:'Thank you for your kind words; hosting you is our honour.',
+ th3k:'Service',th3:'Refined treatment from booking to the end of the night.',rp3:'Congratulations — we look forward to your next celebrations.',
+ rpL:'Management reply',gNote:'Paraphrased from recurring themes in Google reviews and management replies — no names, no verbatim quotes.',
+ k7:'Contact',h7:'The door is open, <em>and the coffee is ready</em>',cW:'WhatsApp',cD:'Address',cDv:'Al-Qairawan, North Riyadh',cI:'Instagram',cH:'Hall visits',cHv:'By appointment via WhatsApp',
+ ctP:'Come and see the place for yourselves before you decide.',cB1:'Arrange a visit on WhatsApp',cB2:'Open in Google Maps',
+ fn:'Al-Asila Hall',yr:'© 2026',fBy:'Demo prepared by Fanoos Studios',demo:'Demo by Fanoos Studios',waA:'Message us on WhatsApp',
+ wd:['S','M','T','W','T','F','S'],bkd:'booked',pickNone:'Choose a night from the calendar',openN:' open nights',
+ sp:[['Entrance &amp; walkway','A palm-lined walk that welcomes guests from the gate to the hall doors, softly lit for arrival photos.','Welcome &amp; photos'],
+     ['Women’s Hall','The main hall in all its generous space: the kosha at its head, and tables placed so there’s room to move.','Capacity confirmed by management'],
+     ['Men’s Majlis','Seating for the welcome and Arabic coffee, arranged for senior guests and families.','Reception'],
+     ['Dining Hall','Where the table guests talk about is laid; served at the table or as a buffet, depending on the package.','Dinner'],
+     ['Bride’s suite &amp; courtyard','A private space to get ready, opening onto a quiet courtyard for photos before the entrance.','Private']],
+ waGen:'Hello, I would like to ask about booking Al-Asila hall',waDate:'Hello, I would like to book Al-Asila hall on: ',waPk:'Hello, I would like a quote for the package: ',waDin:'Hello, I would like to know about the dinner menus at Al-Asila hall'
+}};
+
+(function(){
+  var doc=document.documentElement,$=function(i){return document.getElementById(i)};
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var lang='ar',hooks=[];
+  /* Arabic copy lives in the markup; harvest it so the toggle can restore it */
+  document.querySelectorAll('[data-t]').forEach(function(e){T.ar[e.dataset.t]=e.innerHTML});
+  document.querySelectorAll('[data-ta]').forEach(function(e){T.ar[e.dataset.ta]=e.getAttribute('aria-label')});
+  document.querySelectorAll('[data-tf]').forEach(function(e){T.ar[e.dataset.tf]=e.dataset.flag});
+  function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
+  function txt(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent}
+  function fmt(n,dec,l){return Number(n).toLocaleString(l==='ar'?'ar-SA':'en-US',{minimumFractionDigits:dec||0,maximumFractionDigits:dec||0})}
+
+  function apply(l){
+    var d=T[l];lang=l;doc.lang=l;doc.dir=l==='ar'?'rtl':'ltr';document.title=d.title;
+    document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.dataset.t];if(typeof v==='string')e.innerHTML=v});
+    document.querySelectorAll('[data-ta]').forEach(function(e){var v=d[e.dataset.ta];if(v)e.setAttribute('aria-label',txt(v))});
+    document.querySelectorAll('[data-tf]').forEach(function(e){e.dataset.flag=txt(d[e.dataset.tf])});
+    document.querySelectorAll('[data-num]').forEach(function(e){e.textContent=fmt(e.dataset.num,+e.dataset.dec||0,l)});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    document.querySelectorAll('.wa-link').forEach(function(a){a.href=wa(d[a.dataset.wa||'waGen'])});
+    document.querySelectorAll('.pk-link').forEach(function(a){a.href=wa(d.waPk+txt(d[a.dataset.pk]))});
+    $('mapLink').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(MAPQ);
+    movePill();hooks.forEach(function(f){f(l)});
+    try{localStorage.setItem(SLUG+'-lang',l)}catch(e){}
+  }
+  function movePill(){var on=document.querySelector('.lang button.on'),p=$('pill');if(!on)return;p.style.left=on.offsetLeft+'px';p.style.width=on.offsetWidth+'px'}
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){if(b.dataset.lang!==lang)apply(b.dataset.lang)})});
+  addEventListener('resize',movePill);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(movePill);
+
+  /* reveal */
+  document.querySelectorAll('[data-stagger]').forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.setProperty('--d',(i*.08)+'s')})});
+  function show(e){e.classList.add('in')}
+  var rvs=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    rvs.forEach(function(e){if(!e.closest('.hero'))io.observe(e)});
+  }else rvs.forEach(show);
+  var hr=document.querySelectorAll('.hero .rv:not(.stamp)');
+  hr.forEach(function(e,i){e.style.setProperty('--d',(.2+i*.1)+'s')});
+  requestAnimationFrame(function(){requestAnimationFrame(function(){show($('gate'));hr.forEach(show);show(document.querySelector('.stamp'))})});
+
+  /* counters */
+  function countUp(e){
+    var end=+e.dataset.num,dec=+e.dataset.dec||0;
+    if(reduce){e.textContent=fmt(end,dec,lang);return}
+    var t0=performance.now();(function tick(t){var p=Math.min(1,(t-t0)/1600),v=end*(1-Math.pow(1-p,4));e.textContent=fmt(dec?v:Math.round(v),dec,lang);if(p<1)requestAnimationFrame(tick)})(t0);
+  }
+  if('IntersectionObserver' in window){var nio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){nio.unobserve(e.target);countUp(e.target)}})},{threshold:.6});document.querySelectorAll('[data-num]').forEach(function(e){nio.observe(e)})}
+
+  /* scroll: header + the sun sets as you scroll */
+  var hd=$('hd'),sun=$('sun'),lastY=scrollY,tk=false;
+  function onScroll(){
+    var y=scrollY,h=innerHeight;
+    hd.classList.toggle('solid',y>24);
+    if(y>h*.8&&y>lastY+4)hd.classList.add('hide');else if(y<lastY-4)hd.classList.remove('hide');
+    lastY=y;
+    if(!reduce&&y<h*1.2)sun.style.transform='translateY('+Math.min(70,y*.12).toFixed(1)+'px)';
+    tk=false;
+  }
+  addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onScroll)}},{passive:true});
+
+  /* site plan */
+  (function(){
+    var pins=document.querySelectorAll('.pin'),spot=$('spot'),nav=$('spNav'),cur=0,t=0;
+    nav.innerHTML=Array.prototype.map.call(pins,function(_,i){return '<button type="button" aria-label="'+(i+1)+'"></button>'}).join('');
+    var dots=nav.children;
+    function fill(){var s=T[lang].sp[cur];$('spNo').textContent=(lang==='ar'?'٠':'0')+fmt(cur+1,0,lang);$('spH').innerHTML=s[0];$('spP').innerHTML=s[1];$('spT').innerHTML=s[2]}
+    function sel(i,anim){
+      cur=i;pins.forEach(function(p,j){p.setAttribute('aria-pressed',j===i)});
+      Array.prototype.forEach.call(dots,function(d,j){d.classList.toggle('on',j===i);d.setAttribute('aria-pressed',j===i)});
+      if(anim&&!reduce){spot.classList.add('swap');clearTimeout(t);t=setTimeout(function(){fill();spot.classList.remove('swap')},280)}else fill();
+    }
+    pins.forEach(function(p,i){p.addEventListener('click',function(){sel(i,true)});p.setAttribute('aria-label',txt(T.ar.sp[i][0]))});
+    Array.prototype.forEach.call(dots,function(d,i){d.addEventListener('click',function(){sel(i,true)})});
+    hooks.push(function(){sel(cur,false);pins.forEach(function(p,i){p.setAttribute('aria-label',txt(T[lang].sp[i][0]))})});
+  })();
+
+  /* calendar: two months side by side */
+  (function(){
+    var today=new Date();today.setHours(0,0,0,0);
+    var months=[new Date(today.getFullYear(),today.getMonth(),1),new Date(today.getFullYear(),today.getMonth()+1,1)];
+    var sel=null,box=$('months');
+    function booked(d){var k=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()+97,h=(Math.imul(k,2246822519)>>>13^Math.imul(k,374761393))>>>0;h%=100;var wd=d.getDay();return h<((wd===4||wd===5)?55:wd===3?32:14)}
+    function loc(){return lang==='ar'?'ar-SA-u-ca-gregory-nu-arab':'en-GB'}
+    function dstr(d){return new Intl.DateTimeFormat(loc(),{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d)}
+    function render(){
+      var d=T[lang],out='';
+      months.forEach(function(m,mi){
+        var y=m.getFullYear(),mo=m.getMonth(),n=new Date(y,mo+1,0).getDate(),off=m.getDay(),h='',open=0;
+        for(var i=0;i<off;i++)h+='<span></span>';
+        for(var day=1;day<=n;day++){
+          var dt=new Date(y,mo,day),past=dt<today,bk=!past&&booked(dt),isSel=sel&&+sel===+dt;if(!past&&!bk)open++;
+          h+='<button type="button" class="day'+(past?' past':bk?' bk':' free')+(isSel?' sel':'')+'"'+(past||bk?' disabled':'')+' data-m="'+mi+'" data-d="'+day+'" aria-label="'+dstr(dt)+(bk?' — '+d.bkd:'')+'"'+(isSel?' aria-pressed="true"':'')+'>'+fmt(day,0,lang)+'</button>';
+        }
+        out+='<div class="mo rv in"><h3><span>'+new Intl.DateTimeFormat(loc(),{month:'long',year:'numeric'}).format(m)+'</span><small>'+fmt(open,0,lang)+d.openN+'</small></h3><div class="g7" aria-hidden="true">'+d.wd.map(function(w){return '<span class="wd">'+w+'</span>'}).join('')+'</div><div class="g7">'+h+'</div></div>';
+      });
+      box.innerHTML=out;
+      var b=$('pickBtn'),pd=$('pickD');
+      if(sel){pd.textContent=dstr(sel);b.href=wa(d.waDate+dstr(sel));b.setAttribute('aria-disabled','false')}
+      else{pd.textContent=d.pickNone;b.href='#';b.setAttribute('aria-disabled','true')}
+    }
+    box.addEventListener('click',function(e){var b=e.target.closest('.day.free');if(!b)return;var m=months[+b.dataset.m];sel=new Date(m.getFullYear(),m.getMonth(),+b.dataset.d);render();var f=box.querySelector('.sel');if(f)f.focus()});
+    hooks.push(render);
+  })();
+
+  /* magnetic buttons */
+  if(fine&&!reduce){
+    var mags=[],mx=-9999,my=-9999,run=false;
+    document.querySelectorAll('.mag').forEach(function(el){mags.push({el:el,inn:el.querySelector('.mi'),x:0,y:0})});
+    function tick(){
+      var moving=false;
+      mags.forEach(function(m){
+        var r=m.el.getBoundingClientRect(),cx=r.left+r.width/2-m.x,cy=r.top+r.height/2-m.y,dx=mx-cx,dy=my-cy;
+        var ex=Math.max(0,Math.abs(dx)-r.width/2),ey=Math.max(0,Math.abs(dy)-r.height/2),dist=Math.sqrt(ex*ex+ey*ey),tx=0,ty=0;
+        if(dist<80){var k=1-dist/80;tx=Math.max(-14,Math.min(14,dx*.3))*k;ty=Math.max(-12,Math.min(12,dy*.3))*k}
+        m.x+=(tx-m.x)*.16;m.y+=(ty-m.y)*.16;
+        if(Math.abs(tx-m.x)>.05||Math.abs(ty-m.y)>.05)moving=true;
+        m.el.style.transform='translate3d('+m.x.toFixed(2)+'px,'+m.y.toFixed(2)+'px,0)';
+        if(m.inn)m.inn.style.transform='translate3d('+(m.x*.55).toFixed(2)+'px,'+(m.y*.55).toFixed(2)+'px,0)';
+      });
+      if(moving)requestAnimationFrame(tick);else run=false;
+    }
+    function kick(){if(!run){run=true;requestAnimationFrame(tick)}}
+    addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;kick()},{passive:true});
+    document.addEventListener('mouseleave',function(){mx=my=-9999;kick()});
+    addEventListener('scroll',kick,{passive:true});
+  }
+
+  var q=null,s=null;
+  try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+  try{s=localStorage.getItem(SLUG+'-lang')}catch(e){}
+  apply(q==='en'||q==='ar'?q:(s==='en'?'en':'ar'));
+  onScroll();
+})();
+</script>
+</body>
+</html>
