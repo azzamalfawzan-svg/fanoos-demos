@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>ديفان للاحتفالات والمناسبات | الحزم، الرياض</title>
+<meta name="description" content="ديفان للاحتفالات والمناسبات في الحزم وظهرة نمار غرب الرياض. تصميم عصري فخم ومساحات واسعة. اختاروا تاريخكم وأرسلوا طلبكم على الواتساب.">
+<meta name="theme-color" content="#EAE5DD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500&family=Almarai:wght@300;400;700&family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+ --stone:#EAE5DD;--stone2:#DED7CC;--paper:#F5F2EC;--olive:#23251D;--olive2:#3A3C30;--muted:#5F6057;
+ --blush:#E7C8BF;--blush-l:#F1DDD6;--blush-d:#A26F63;--blush-dd:#85564B;--rule:rgba(35,37,29,.14);
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;--s8:128px;
+ --ease:cubic-bezier(.16,1,.3,1);--wrap:1120px
+}
+html[lang=ar]{--fd:"Alexandria",sans-serif;--fb:"Almarai",system-ui,sans-serif;--lh:1.9}
+html[lang=en]{--fd:"Instrument Serif",Georgia,serif;--fb:"Geist","Inter",system-ui,sans-serif;--lh:1.65}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stone);color:var(--olive);font-family:var(--fb);font-size:16px;line-height:var(--lh);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=en] body{font-weight:300}
+svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:1px solid var(--olive);outline-offset:4px}
+.wrap{width:min(var(--wrap),100% - var(--s3)*2);margin-inline:auto;position:relative}
+
+/* type */
+.num{display:flex;align-items:baseline;gap:var(--s2);font-size:13px;color:var(--muted);margin-bottom:var(--s3)}
+.num b{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:20px;color:var(--blush-dd)}
+html[lang=en] .num{letter-spacing:.16em;text-transform:uppercase;font-size:11px}
+.h2{font-family:var(--fd);font-weight:300;font-size:clamp(32px,6vw,56px);line-height:1.3;letter-spacing:-.01em;margin-bottom:var(--s3)}
+html[lang=en] .h2{font-weight:400;font-size:clamp(40px,6.4vw,72px);line-height:1.02;letter-spacing:-.015em}
+.h2 em{font-style:normal;color:var(--blush-d)}
+html[lang=en] .h2 em{font-style:italic}
+.lead{color:var(--muted);max-width:520px;font-size:17px}
+.sec{padding-block:var(--s7);position:relative;z-index:1}
+@media (min-width:900px){.sec{padding-block:var(--s8)}}
+
+/* buttons: square, quiet */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);min-height:56px;padding:0 var(--s4);font-family:var(--fb);font-size:15px;font-weight:700;transition:background-color .25s,color .25s,transform .35s var(--ease)}
+html[lang=en] .btn{font-weight:500;font-size:14px;letter-spacing:.02em}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:var(--olive);color:var(--paper)}
+.btn-dark:hover{background:var(--olive2)}
+.btn-txt{min-height:56px;padding:0;position:relative;font-weight:700}
+.btn-txt::after{content:"";position:absolute;inset-inline:0;bottom:var(--s2);height:1px;background:currentColor;transform-origin:right;transition:transform .4s var(--ease)}
+html[dir=ltr] .btn-txt::after{transform-origin:left}
+.btn-txt:hover::after{transform:scaleX(.4)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn[aria-disabled=true]{opacity:.35;pointer-events:none}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:40;padding-block:var(--s2);transition:background-color .3s,transform .4s var(--ease),box-shadow .3s}
+.hd.solid{background:var(--stone);box-shadow:0 1px 0 var(--rule)}
+.hd.hide{transform:translateY(-100%)}
+.hd .wrap{display:flex;align-items:center;gap:var(--s4)}
+.brand{margin-inline-end:auto;display:flex;align-items:baseline;gap:var(--s1)}
+.brand b{font-family:"Alexandria",sans-serif;font-weight:400;font-size:22px;line-height:1}
+.brand i{font-family:"Instrument Serif",serif;font-size:20px;color:var(--blush-d)}
+.nav{display:none;gap:var(--s4);font-size:14px}
+.nav a{color:var(--muted);transition:color .2s}
+.nav a:hover{color:var(--olive)}
+@media (min-width:1040px){.nav{display:flex}}
+.lang{display:flex;gap:var(--s2);font-family:"Geist","Almarai",sans-serif;font-size:13px}
+.lang button{min-height:40px;min-width:32px;color:var(--muted);position:relative;transition:color .2s}
+.lang button::after{content:"";position:absolute;inset-inline:0;bottom:var(--s1);height:1px;background:var(--olive);transform:scaleX(0);transition:transform .35s var(--ease)}
+.lang button.on{color:var(--olive)}
+.lang button.on::after{transform:scaleX(1)}
+.hd .btn{min-height:40px;padding-inline:var(--s3);font-size:14px}
+@media (max-width:600px){.hd .cta{display:none}}
+
+/* hero */
+.hero{padding-top:var(--s8);padding-bottom:var(--s6);position:relative;z-index:1}
+.hero .wrap{display:grid;gap:var(--s5)}
+@media (min-width:900px){.hero{min-height:100svh;display:flex;align-items:center;padding-bottom:var(--s7)}.hero .wrap{grid-template-columns:1.1fr .9fr;gap:var(--s7);align-items:end}}
+.place{font-size:14px;color:var(--muted);margin-bottom:var(--s3)}
+html[lang=en] .place{letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.h1{font-family:var(--fd);font-weight:200;font-size:clamp(88px,22vw,184px);line-height:.95;letter-spacing:-.03em}
+html[lang=en] .h1{font-weight:400;font-size:clamp(96px,20vw,200px);line-height:.85;letter-spacing:-.04em}
+.h1-sub{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(22px,3vw,32px);color:var(--blush-d);margin-top:var(--s2);letter-spacing:0}
+html[lang=en] .h1-sub{font-family:"Alexandria",sans-serif;font-style:normal;font-weight:300;font-size:22px}
+.tag{font-size:18px;color:var(--muted);max-width:440px;margin-block:var(--s4)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s4)}
+.facts{display:flex;gap:var(--s5);margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--rule)}
+.facts b{display:block;font-family:"Instrument Serif",serif;font-size:40px;font-weight:400;line-height:1}
+.facts span{font-size:13px;color:var(--muted)}
+.frame{position:relative;width:min(100%,440px);margin-inline:auto;aspect-ratio:4/5;border-radius:220px 220px 0 0;overflow:hidden;background:var(--paper)}
+.frame svg{width:100%;height:100%}
+@media (max-width:899px){.frame{order:-1;width:min(82%,340px)}.hero{padding-top:var(--s7)}}
+
+/* hero entrance */
+.js .hero .in{opacity:0;transform:translateY(16px)}
+.js .dr{opacity:0;transform:translateY(-24px)}
+.js .tbl{opacity:0;transform:translateY(16px)}
+.js .bl{opacity:0;transform:scale(.4)}
+.js .lit{opacity:0}
+.dr,.tbl,.bl{transform-box:fill-box}
+.bl{transform-origin:50% 50%}
+.go .hero .in{opacity:1;transform:none;transition:opacity .8s var(--ease) var(--d),transform 1s var(--ease) var(--d)}
+.go .dr{opacity:1;transform:none;transition:opacity 1s var(--ease) var(--d),transform 1.4s var(--ease) var(--d)}
+.go .tbl{opacity:1;transform:none;transition:opacity .8s var(--ease) .7s,transform 1s var(--ease) .7s}
+.go .bl{opacity:1;transform:none;transition:opacity .5s ease calc(1.1s + var(--i)*.09s),transform .9s cubic-bezier(.34,1.4,.64,1) calc(1.1s + var(--i)*.09s)}
+.go .lit{opacity:1;transition:opacity 1.6s ease .3s}
+
+/* the thread */
+.thread-svg{position:absolute;top:0;left:0;pointer-events:none;z-index:0;overflow:visible}
+.thread-svg path.t{fill:none;stroke:var(--blush-d);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.thread-svg .pt{fill:var(--blush);opacity:0;transform:scale(.3);transform-box:fill-box;transform-origin:50% 50%;transition:opacity .8s ease,transform 1s var(--ease)}
+.thread-svg .pt.on{opacity:.55;transform:none}
+.thread-svg .glow{fill:var(--blush-l);opacity:0;transition:opacity 1.2s ease}
+.thread-svg .glow.on{opacity:.7}
+main{position:relative}
+.motif{position:relative;z-index:1;width:min(100% - var(--s6),520px);margin-inline:auto;pointer-events:none}
+.motif[data-m=drape]{aspect-ratio:2/1}
+.motif[data-m=bowl]{aspect-ratio:1/.92}
+.motif[data-m=door]{aspect-ratio:1/1.1;width:min(100% - var(--s6),400px)}
+.cap{position:relative;z-index:1;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:18px;color:var(--muted);margin-top:var(--s3)}
+html[lang=ar] .cap{font-family:"Alexandria";font-style:normal;font-weight:300;font-size:14px}
+.inter{padding-block:var(--s5)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(24px)}
+.rv.on{opacity:1;transform:none;transition:opacity .9s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s)}
+
+/* about */
+.about .wrap{display:grid;gap:var(--s5)}
+@media (min-width:900px){.about .wrap{grid-template-columns:5fr 6fr;gap:var(--s7)}}
+.pull{font-family:var(--fd);font-weight:200;font-size:clamp(36px,4.6vw,56px);line-height:1.25}
+html[lang=en] .pull{font-weight:400;font-style:italic;line-height:1}
+.pull small{display:block;font-family:var(--fb);font-weight:400;font-size:13px;color:var(--muted);margin-top:var(--s2);font-style:normal}
+.about p+p{margin-top:var(--s3)}
+.about .lead{max-width:none}
+.coord{margin-top:var(--s5);padding:var(--s4);background:var(--paper);display:grid;gap:var(--s2)}
+.coord h3{font-family:var(--fd);font-weight:400;font-size:20px}
+html[lang=en] .coord h3{font-size:28px}
+.coord p{color:var(--muted);font-size:15px}
+
+/* spaces as an editorial index */
+.rows{margin-top:var(--s6);border-top:1px solid var(--olive)}
+.row{display:grid;grid-template-columns:48px 1fr;gap:var(--s1) var(--s3);padding-block:var(--s4);border-bottom:1px solid var(--rule);position:relative}
+.row::before{content:"";position:absolute;inset:0;background:var(--paper);opacity:0;transition:opacity .3s;z-index:-1}
+.row:hover::before{opacity:1}
+@media (min-width:800px){.row{grid-template-columns:64px 1.1fr 1.6fr 1fr;align-items:baseline;padding-inline:var(--s2)}}
+.row i{font-family:"Instrument Serif",serif;font-size:24px;color:var(--blush-dd)}
+.row h3{font-family:var(--fd);font-weight:400;font-size:22px;line-height:1.3}
+html[lang=en] .row h3{font-size:30px;line-height:1.1}
+.row p{color:var(--muted);font-size:15px;grid-column:2}
+.row span{grid-column:2;font-size:13px;color:var(--olive)}
+@media (min-width:800px){.row p,.row span{grid-column:auto}.row span{text-align:end}}
+
+/* packages */
+.pks{display:grid;gap:var(--s3);margin-top:var(--s6)}
+@media (min-width:900px){.pks{grid-template-columns:repeat(3,1fr)}}
+.pk{position:relative;background:var(--paper);padding:var(--s5) var(--s4) var(--s4);display:flex;flex-direction:column;border-top:2px solid var(--olive);transition:transform .4s var(--ease)}
+.pk::after{content:"";position:absolute;inset:0;box-shadow:0 32px 48px -32px rgba(35,37,29,.35);opacity:0;transition:opacity .35s;pointer-events:none}
+.pk:hover{transform:translateY(-8px)}
+.pk:hover::after{opacity:1}
+.pk.feat{background:var(--olive);color:var(--paper)}
+.pk .lbl{font-size:12px;color:var(--blush-dd);margin-bottom:var(--s3)}
+html[lang=en] .pk .lbl{letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.pk.feat .lbl{color:var(--blush)}
+.pk h3{font-family:var(--fd);font-weight:300;font-size:32px;line-height:1.2;margin-bottom:var(--s2)}
+html[lang=en] .pk h3{font-weight:400;font-size:40px;line-height:1}
+.pk p{font-size:15px;color:var(--muted)}
+.pk.feat p{color:rgba(245,242,236,.7)}
+.pk ul{list-style:none;margin:var(--s4) 0;padding:0;display:grid;gap:var(--s1);font-size:15px;flex:1}
+.pk li{padding-inline-start:var(--s3);position:relative}
+.pk li::before{content:"";position:absolute;inset-inline-start:0;top:.9em;width:8px;height:1px;background:var(--blush-d)}
+.pk.feat li::before{background:var(--blush)}
+.price{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;padding-top:var(--s2);border-top:1px solid var(--rule);margin-bottom:var(--s2)}
+html[lang=ar] .price{font-family:"Alexandria";font-style:normal;font-weight:300;font-size:18px}
+.pk.feat .price{border-color:rgba(245,242,236,.16)}
+.pk .btn-txt{align-self:flex-start}
+
+/* calendar */
+.date .wrap{display:grid;gap:var(--s5)}
+@media (min-width:1000px){.date .wrap{grid-template-columns:5fr 7fr;gap:var(--s7)}}
+.cal{background:var(--paper);padding:var(--s3)}
+@media (min-width:640px){.cal{padding:var(--s5)}}
+.cal-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:var(--s3);margin-bottom:var(--s2);border-bottom:1px solid var(--rule)}
+.cal-top h3{font-family:var(--fd);font-weight:300;font-size:24px;line-height:1}
+html[lang=en] .cal-top h3{font-size:32px}
+.cal-nav{display:flex;gap:var(--s1)}
+.cal-nav button{width:40px;height:40px;display:grid;place-items:center;transition:background-color .2s}
+.cal-nav button:hover:not(:disabled){background:var(--stone)}
+.cal-nav button:disabled{opacity:.25;cursor:default}
+.cal-nav svg{width:16px;height:16px}
+html[dir=rtl] .cal-nav svg{transform:scaleX(-1)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.wd{font-size:12px;color:var(--muted);padding-block:var(--s1)}
+.d{position:relative;height:48px;font-family:"Geist","Almarai",sans-serif;font-size:15px;display:grid;place-items:center;transition:color .2s}
+.d::before{content:"";position:absolute;inset:0;background:var(--olive);transform:scale(.5);opacity:0;transition:transform .3s var(--ease),opacity .2s}
+.d span{position:relative}
+.d:hover:not(:disabled)::before{opacity:.07;transform:scale(.9)}
+.d.sel{color:var(--paper)}
+.d.sel::before{opacity:1;transform:scale(.9)}
+.d.tdy span::after{content:"";position:absolute;left:50%;bottom:-8px;width:8px;height:1px;background:var(--blush-d);transform:translateX(-50%)}
+.d:disabled{color:rgba(35,37,29,.22);cursor:default}
+.fld{margin-top:var(--s4)}
+.fld fieldset{border:0;margin:0;padding:0}
+.fld legend{font-size:13px;color:var(--muted);margin-bottom:var(--s1);padding:0}
+.seg{display:flex;flex-wrap:wrap;gap:0 var(--s3);border-bottom:1px solid var(--rule)}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{position:relative;min-height:48px;display:inline-flex;align-items:center;font-size:15px;color:var(--muted);cursor:pointer;transition:color .2s}
+.seg label::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;background:var(--olive);transform:scaleX(0);transition:transform .35s var(--ease)}
+.seg label:hover{color:var(--olive)}
+.seg input:checked+label{color:var(--olive)}
+.seg input:checked+label::after{transform:scaleX(1)}
+.seg input:focus-visible+label{outline:1px solid var(--olive);outline-offset:4px}
+.sum{margin-top:var(--s4);display:grid;gap:var(--s1)}
+.sum .when{font-family:var(--fd);font-weight:300;font-size:24px;line-height:1.4}
+html[lang=en] .sum .when{font-size:30px;line-height:1.1}
+.sum .hij,.sum .det{font-size:14px;color:var(--muted)}
+.cal .btn{margin-top:var(--s3);width:100%}
+.priv{margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--rule);font-size:14px;color:var(--muted);display:flex;gap:var(--s2)}
+.priv svg{width:24px;height:24px;flex:none;color:var(--blush-d)}
+
+/* visit */
+.visit .wrap{display:grid;gap:var(--s5)}
+@media (min-width:900px){.visit .wrap{grid-template-columns:1fr 1fr;align-items:end}}
+.addr{display:grid;margin-block:var(--s4);border-top:1px solid var(--olive)}
+.addr div{display:grid;grid-template-columns:96px 1fr;gap:var(--s2);padding-block:var(--s2);border-bottom:1px solid var(--rule)}
+.addr span{font-size:13px;color:var(--muted)}
+
+/* faq */
+.faq .wrap{display:grid;gap:var(--s5)}
+@media (min-width:900px){.faq .wrap{grid-template-columns:5fr 7fr;gap:var(--s7)}}
+.faq-list{border-top:1px solid var(--olive)}
+.faq-list details{border-bottom:1px solid var(--rule)}
+.faq-list summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--s3);padding-block:var(--s3);cursor:pointer;font-family:var(--fd);font-weight:400;font-size:18px}
+html[lang=en] .faq-list summary{font-size:24px;line-height:1.2}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary i{flex:none;position:relative;width:16px;height:16px}
+.faq-list summary i::before,.faq-list summary i::after{content:"";position:absolute;top:50%;left:0;width:16px;height:1px;background:var(--olive);transition:transform .35s var(--ease)}
+.faq-list summary i::after{transform:rotate(90deg)}
+.faq-list details[open] summary i::after{transform:rotate(0)}
+.faq-list details p{padding-bottom:var(--s3);color:var(--muted);max-width:600px}
+.faq-list details[open] p{animation:fade .45s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(-8px)}}
+
+/* footer */
+.ft{background:var(--olive);color:rgba(245,242,236,.66);padding-block:var(--s7) var(--s4);font-size:14px;position:relative;z-index:1}
+.ft-top{display:grid;gap:var(--s5)}
+@media (min-width:800px){.ft-top{grid-template-columns:2fr 1fr}}
+.ft .nm{font-family:var(--fd);font-weight:200;font-size:clamp(40px,8vw,80px);color:var(--paper);line-height:1.1}
+html[lang=en] .ft .nm{font-weight:400}
+.ft h4{margin:0 0 var(--s2);font-weight:400;font-size:13px;color:var(--blush)}
+.ft a:hover{color:var(--paper)}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s2);margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid rgba(245,242,236,.14);font-size:13px}
+.ft-bot a{color:var(--blush)}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
+ .js .hero .in,.js .dr,.js .tbl,.js .bl,.js .lit,.js .rv{opacity:1;transform:none}
+ .pk:hover{transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hd" id="hd">
+ <div class="wrap">
+  <a class="brand" href="#top"><b>ديفان</b><i>Divan</i></a>
+  <nav class="nav" aria-label="القائمة" data-ta="navA">
+   <a href="#about" data-t="n1">عن ديفان</a><a href="#spaces" data-t="n2">المساحات</a><a href="#packages" data-t="n3">الباقات</a><a href="#date" data-t="n4">اطلب تاريخك</a><a href="#visit" data-t="n5">الموقع</a>
+  </nav>
+  <div class="lang" role="group" aria-label="اللغة"><button type="button" data-lang="ar" class="on" aria-pressed="true">عربي</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  <a class="btn btn-dark cta mag" href="#date" data-t="hdCta">اطلب تاريخك</a>
+ </div>
+</header>
+
+<main id="main">
+<svg class="thread-svg" id="thread" aria-hidden="true"><g id="tg"></g><path class="t" id="tp" d=""/></svg>
+
+<section class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <p class="place in" style="--d:.9s" data-t="hPlace">الحزم · ظهرة نمار — غرب الرياض</p>
+   <h1 class="h1 in" style="--d:1s"><span data-t="hName">ديفان</span><span class="h1-sub" data-t="hSub">Divan Celebrations &amp; Events</span></h1>
+   <p class="tag in" style="--d:1.15s" data-t="hTag">قاعات واسعة بتصميم عصري هادئ؛ أقمشة بيضاء، ورد ناعم، وإضاءة تليق بليلتكم.</p>
+   <div class="acts in" style="--d:1.3s">
+    <a class="btn btn-dark mag" href="#date" data-t="hCta1">اطلب تاريخك</a>
+    <a class="btn btn-txt wa-link" href="#" target="_blank" rel="noopener" data-wa="hello"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg><span data-t="hCta2">تواصل على واتساب</span></a>
+   </div>
+   <div class="facts in" style="--d:1.45s">
+    <div><b>4.4</b><span data-t="f1">تقييم Google</span></div>
+    <div><b>1,110</b><span data-t="f2">مراجعة</span></div>
+   </div>
+  </div>
+
+  <div class="frame" aria-hidden="true">
+   <svg viewBox="0 0 440 550" preserveAspectRatio="xMidYMid slice">
+    <defs>
+     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6DFD4"/><stop offset="1" stop-color="#D3C9BA"/></linearGradient>
+     <radialGradient id="soft" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#FFFDF8" stop-opacity="0"/></radialGradient>
+     <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EFEAE2"/><stop offset=".5" stop-color="#FBF9F5"/><stop offset="1" stop-color="#E9E3D9"/></linearGradient>
+     <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#E8E1D6"/><stop offset=".55" stop-color="#FDFBF8"/><stop offset=".8" stop-color="#E3DBCF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    </defs>
+    <rect width="440" height="550" fill="url(#wall)"/>
+    <ellipse class="lit" cx="220" cy="300" rx="200" ry="220" fill="url(#soft)"/>
+    <path d="M0 470h440" stroke="#23251D" stroke-opacity=".12"/>
+    <path d="M110 0h220v470H110Z" fill="#EFE9E0"/><rect y="470" width="440" height="80" fill="#CFC5B5"/>
+    <!-- chandelier -->
+    <g class="dr" style="--d:.2s" fill="none" stroke="#23251D" stroke-opacity=".35" stroke-width=".8">
+     <path d="M220 0v86"/><ellipse cx="220" cy="96" rx="44" ry="8"/><ellipse cx="220" cy="110" rx="28" ry="5"/>
+     <path d="M182 100v14M196 103v20M210 104v24M230 104v24M244 103v20M258 100v14"/>
+    </g>
+    <!-- side drapes, tied back -->
+    <g class="dr" style="--d:.1s">
+     <path d="M0 0h120c-6 80-34 170-50 250-6 30 16 50 10 80-10 50-40 100-80 140H0Z" fill="url(#fold)"/>
+     <path d="M24 0c-4 120-6 240 0 470M52 0c-2 100-12 200-18 300M84 0c-8 90-26 170-36 250" stroke="#23251D" stroke-opacity=".16" fill="none"/>
+     <path d="M52 316c14-6 28-6 36 2" stroke="#A26F63" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="dr" style="--d:.18s">
+     <path d="M440 0H320c6 80 34 170 50 250 6 30-16 50-10 80 10 50 40 100 80 140h0Z" fill="url(#fold)"/>
+     <path d="M416 0c4 120 6 240 0 470M388 0c2 100 12 200 18 300M356 0c8 90 26 170 36 250" stroke="#23251D" stroke-opacity=".16" fill="none"/>
+     <path d="M388 316c-14-6-28-6-36 2" stroke="#A26F63" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- valance swags -->
+    <g class="dr" style="--d:0s">
+     <path d="M0 0h440v18c-30 50-110 50-147 0-37 50-109 50-146 0C110 68 30 68 0 18Z" fill="#FBF9F5"/>
+     <path d="M0 18c30 50 110 50 147 0 37 50 109 50 146 0 37 50 117 50 147 0M10 30c30 30 100 30 128 0M156 30c30 30 100 30 128 0M302 30c30 30 100 30 128 0" stroke="#23251D" stroke-opacity=".1" fill="none"/>
+    </g>
+    <!-- table, cloth and the floral bowl -->
+    <g transform="translate(220 470) scale(1.32) translate(-220 -470)">
+    <g class="tbl">
+     <ellipse cx="220" cy="470" rx="120" ry="10" fill="#23251D" opacity=".06"/>
+     <path d="M120 372h200c6 30 12 70 20 98H100c8-28 14-68 20-98Z" fill="url(#cloth)"/>
+     <ellipse cx="220" cy="372" rx="100" ry="12" fill="#FBF9F5"/>
+     <path d="M140 386c-4 30-10 60-16 84M180 388c-2 30-4 60-6 82M260 388c2 30 4 60 6 82M300 386c4 30 10 60 16 84" stroke="#23251D" stroke-opacity=".06" fill="none"/>
+     <path d="M176 330h88c-4 22-20 36-44 36s-40-14-44-36Z" fill="#FFFFFF" stroke="#23251D" stroke-opacity=".14"/>
+     <path d="M208 366h24l-4 8h-16Z" fill="#F1ECE4"/>
+     <g fill="#9A9C88"><path d="M178 330c-16 2-26 10-28 20 12-2 22-10 28-20Z"/><path d="M262 330c16 2 26 10 28 20-12-2-22-10-28-20Z"/><path d="M196 318c-14-8-28-6-34 0 10 6 24 6 34 0Z"/></g>
+    </g>
+    <g>
+     <circle class="bl" style="--i:0" cx="220" cy="300" r="24" fill="#FFFFFF"/>
+     <circle class="bl" style="--i:1" cx="190" cy="314" r="18" fill="#F7F2EA"/>
+     <circle class="bl" style="--i:2" cx="250" cy="314" r="18" fill="#FBF8F3"/>
+     <circle class="bl" style="--i:3" cx="204" cy="286" r="14" fill="#F1DDD6"/>
+     <circle class="bl" style="--i:4" cx="240" cy="284" r="13" fill="#FFFFFF"/>
+     <circle class="bl" style="--i:5" cx="168" cy="326" r="12" fill="#FFFFFF"/>
+     <circle class="bl" style="--i:6" cx="272" cy="326" r="12" fill="#F1DDD6"/>
+     <circle class="bl" style="--i:7" cx="222" cy="272" r="10" fill="#E7C8BF"/>
+     <g class="bl" style="--i:8" fill="none" stroke="#23251D" stroke-opacity=".18" stroke-width=".8">
+      <path d="M220 300m-10 0a10 10 0 1 1 10 10 6 6 0 1 1 4-8"/>
+      <path d="M190 314m-7 0a7 7 0 1 1 7 7 4 4 0 1 1 3-6"/>
+      <path d="M250 314m-7 0a7 7 0 1 1 7 7 4 4 0 1 1 3-6"/>
+      <path d="M240 284m-5 0a5 5 0 1 1 5 5 3 3 0 1 1 2-4"/>
+     </g>
+    </g>
+    </g>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<div class="inter">
+ <div class="motif" data-m="drape"></div>
+ <p class="cap" data-t="cap1">٠١ — القماش</p>
+</div>
+
+<section class="sec about" id="about">
+ <div class="wrap">
+  <div>
+   <p class="num rv"><b>01</b><span data-t="aNum">عن ديفان</span></p>
+   <p class="pull rv" data-t="aPull">«تصميم عصري فخم»<small>هكذا يصفه ضيوفنا في مراجعاتهم</small></p>
+  </div>
+  <div>
+   <h2 class="h2 rv" data-t="aTitle">فخامة هادئة، <em>بلا مبالغة</em></h2>
+   <p class="lead rv" data-t="aLead">مساحات رحبة بالأبيض والكريمي، أقمشة منسدلة تحيط بالقاعة، وأحواض ورد بيضاء تتوسط الطاولات. كل شيء هنا مدروس ليبقى خفيفاً على العين وفخماً في الصور.</p>
+   <div class="coord rv">
+    <h3 data-t="cTitle">منسقة تهتم بأصغر التفاصيل</h3>
+    <p data-t="cText">العرائس يذكرن ذوق منسقة ديفان وحرصها قبل أي شيء آخر: من اختيار الورد ولون القماش إلى ترتيب الطاولات، تتابع معكم حتى تكون الليلة كما تخيلتموها.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="inter">
+ <div class="motif" data-m="bowl"></div>
+ <p class="cap" data-t="cap2">٠٢ — الورد</p>
+</div>
+
+<section class="sec" id="spaces">
+ <div class="wrap">
+  <p class="num rv"><b>02</b><span data-t="sNum">المساحات</span></p>
+  <h2 class="h2 rv" data-t="sTitle">مساحات واسعة، <em>بتفاصيل ناعمة</em></h2>
+  <p class="lead rv" data-t="sLead">كل مساحة تُجهَّز على مناسبتكم. السعات تقريبية وتختلف حسب ترتيب الجلسات.</p>
+  <div class="rows" data-stagger>
+   <div class="row rv"><i>01</i><h3 data-t="r1">القاعة الرئيسية</h3><p data-t="r1t">قاعة واسعة بسقف عالٍ، وكوشة بتنسيق قماش وورد أبيض.</p><span data-t="r1c">مئات الضيوف تقريباً</span></div>
+   <div class="row rv"><i>02</i><h3 data-t="r2">قسم الرجال</h3><p data-t="r2t">مجلس مستقل باستقبال وضيافة قهوة وتمر.</p><span data-t="r2c">سعة تقريبية حسب الترتيب</span></div>
+   <div class="row rv"><i>03</i><h3 data-t="r3">ممر الاستقبال</h3><p data-t="r3t">مدخل بإضاءة ناعمة وتنسيق ورد يستقبل ضيوفكم.</p><span data-t="r3c">لحظة الدخول الأولى</span></div>
+   <div class="row rv"><i>04</i><h3 data-t="r4">غرفة العروس</h3><p data-t="r4t">مساحة خاصة وهادئة للتجهيز قبل الزفة.</p><span data-t="r4c">خاصة بالعروس</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="packages">
+ <div class="wrap">
+  <p class="num rv"><b>03</b><span data-t="pNum">الباقات</span></p>
+  <h2 class="h2 rv" data-t="pTitle">ثلاث بدايات، <em>وليلة واحدة لكم</em></h2>
+  <p class="lead rv" data-t="pLead">باقات مقترحة كنقطة انطلاق، والمنسقة تفصّلها معكم على ذوقكم.</p>
+  <div class="pks" data-stagger>
+   <article class="pk rv">
+    <span class="lbl" data-t="pkL">باقة مقترحة</span>
+    <h3 data-t="pk1">باقة ناعمة</h3>
+    <p data-t="pk1t">للملكة والخطوبة: جلسة أنيقة لعدد ضيوف أقل.</p>
+    <ul><li data-t="pk1a">تنسيق قماش وورد أبيض</li><li data-t="pk1b">ضيافة قهوة وتمر وحلا</li><li data-t="pk1c">إضاءة دافئة</li></ul>
+    <p class="price" data-t="price">السعر عند الطلب</p>
+    <a class="btn btn-txt pk-link" href="#" target="_blank" rel="noopener" data-pk="pk1" data-t="pkBtn">اسألوا عنها</a>
+   </article>
+   <article class="pk feat rv">
+    <span class="lbl" data-t="pkL2">باقة مقترحة · ليلة الزفاف</span>
+    <h3 data-t="pk2">باقة ديفان</h3>
+    <p data-t="pk2t">القاعة كاملة لليلتكم، بتنسيق تشرف عليه المنسقة من البداية.</p>
+    <ul><li data-t="pk2a">القاعة الرئيسية وقسم الرجال</li><li data-t="pk2b">كوشة وممر استقبال بالورد</li><li data-t="pk2c">ضيافة وعشاء حسب اختياركم</li><li data-t="pk2d">غرفة العروس</li></ul>
+    <p class="price" data-t="price">السعر عند الطلب</p>
+    <a class="btn btn-txt pk-link mag" href="#" target="_blank" rel="noopener" data-pk="pk2" data-t="pkBtn">اسألوا عنها</a>
+   </article>
+   <article class="pk rv">
+    <span class="lbl" data-t="pkL">باقة مقترحة</span>
+    <h3 data-t="pk3">باقة المناسبات</h3>
+    <p data-t="pk3t">للتخرج والاستقبالات والمناسبات العائلية الكبيرة.</p>
+    <ul><li data-t="pk3a">ترتيب جلوس مرن</li><li data-t="pk3b">تنسيق طاولات وورد</li><li data-t="pk3c">ضيافة حسب المناسبة</li></ul>
+    <p class="price" data-t="price">السعر عند الطلب</p>
+    <a class="btn btn-txt pk-link" href="#" target="_blank" rel="noopener" data-pk="pk3" data-t="pkBtn">اسألوا عنها</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<div class="inter">
+ <div class="motif" data-m="door"></div>
+ <p class="cap" data-t="cap3">٠٣ — المدخل</p>
+</div>
+
+<section class="sec date" id="date">
+ <div class="wrap">
+  <div>
+   <p class="num rv"><b>04</b><span data-t="dNum">اطلب تاريخك</span></p>
+   <h2 class="h2 rv" data-t="dTitle">اختاروا <em>ليلتكم</em></h2>
+   <p class="lead rv" data-t="dLead">حددوا اليوم ونوع المناسبة وعدد الضيوف التقريبي، ونجهز لكم رسالة واتساب ترسلونها مباشرة لإدارة ديفان.</p>
+  </div>
+  <div class="cal rv">
+   <div class="cal-top">
+    <h3 id="mon" aria-live="polite"></h3>
+    <div class="cal-nav">
+     <button type="button" id="prev" aria-label="الشهر السابق" data-ta="prevA"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m6 3 5 5-5 5"/></svg></button>
+     <button type="button" id="next" aria-label="الشهر التالي" data-ta="nextA"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m10 3-5 5 5 5"/></svg></button>
+    </div>
+   </div>
+   <div class="grid" id="grid"></div>
+   <div class="fld"><fieldset><legend data-t="evL">نوع المناسبة</legend><div class="seg" id="ev"></div></fieldset></div>
+   <div class="fld"><fieldset><legend data-t="gsL">عدد الضيوف التقريبي</legend><div class="seg" id="gs"></div></fieldset></div>
+   <div class="sum" aria-live="polite"><span class="when" id="when"></span><span class="hij" id="hij"></span><span class="det" id="det"></span></div>
+   <a class="btn btn-dark mag" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true"><span data-t="send">أرسل الطلب على واتساب</span></a>
+   <p class="priv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="10" width="14" height="10"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span data-t="priv">جدول الحجوزات خاص بإدارة ديفان ولا يظهر هنا. اختياركم طلب مبدئي، والإدارة تؤكد لكم التوفر على الواتساب.</span></p>
+  </div>
+ </div>
+</section>
+
+<section class="sec visit" id="visit">
+ <div class="wrap">
+  <div>
+   <p class="num rv"><b>05</b><span data-t="vNum">الموقع</span></p>
+   <h2 class="h2 rv" data-t="vTitle">غرب الرياض، <em>قريب منكم</em></h2>
+  </div>
+  <div class="rv">
+   <div class="addr">
+    <div><span data-t="v1">الحي</span><b data-t="v1t">الحزم / ظهرة نمار</b></div>
+    <div><span data-t="v2">المدينة</span><b data-t="v2t">الرياض</b></div>
+    <div><span data-t="v3">الزيارة</span><b data-t="v3t">بموعد مسبق عبر الواتساب</b></div>
+   </div>
+   <div class="acts">
+    <a class="btn btn-dark mag" id="mapLink" href="#" target="_blank" rel="noopener" data-t="map">افتح في خرائط Google</a>
+    <a class="btn btn-txt wa-link" href="#" target="_blank" rel="noopener" data-wa="visit" data-t="vWa">احجز موعد زيارة</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec faq" id="faq">
+ <div class="wrap">
+  <div><p class="num rv"><b>06</b><span data-t="fNum">أسئلة</span></p><h2 class="h2 rv" data-t="fTitle">قبل <em>ما تسألون</em></h2></div>
+  <div class="faq-list rv">
+   <details><summary><span data-t="q1">هل نقدر نزور القاعة قبل الحجز؟</span><i aria-hidden="true"></i></summary><p data-t="a1">أكيد. تواصلوا معنا على الواتساب ونرتب لكم موعد زيارة يناسبكم.</p></details>
+   <details><summary><span data-t="q2">هل نقدر نختار ألوان التنسيق والورد؟</span><i aria-hidden="true"></i></summary><p data-t="a2">المنسقة تجلس معكم وتقترح ما يناسب ذوقكم. تواصلوا معنا لمعرفة الخيارات المتاحة.</p></details>
+   <details><summary><span data-t="q3">كم تتسع القاعة؟</span><i aria-hidden="true"></i></summary><p data-t="a3">السعة تختلف حسب ترتيب الجلسات. تواصلوا معنا لمعرفة الترتيب المناسب لعدد ضيوفكم.</p></details>
+   <details><summary><span data-t="q4">كيف نعرف الأسعار؟</span><i aria-hidden="true"></i></summary><p data-t="a4">الأسعار تعتمد على التاريخ والباقة والإضافات. تواصلوا معنا لمعرفة التفاصيل.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="ft">
+ <div class="wrap">
+  <div class="ft-top">
+   <div><p class="nm" data-t="fName">ديفان للاحتفالات والمناسبات</p><p data-t="fAddr">الحزم / ظهرة نمار، الرياض</p></div>
+   <div><h4 data-t="fC">تواصل</h4><a class="wa-link ltr" href="#" target="_blank" rel="noopener" data-wa="hello">+966 50 649 1698</a></div>
+  </div>
+  <div class="ft-bot">
+   <span data-t="concept">نموذج مبدئي</span>
+   <span data-t="credit">تصميم: <a href="#">استوديو فانوس — Fanoos Studios</a></span>
+  </div>
+ </div>
+</footer>
+
+<script>
+var WA='966506491698',SLUG='divan',HALL='ديفان للاحتفالات والمناسبات',MAPQ='ديفان للاحتفالات والمناسبات الرياض';
+var EV={ar:['زفاف','ملكة','خطوبة','تخرج أو استقبال','أخرى'],en:['Wedding','Malka','Engagement','Graduation or reception','Other']};
+var GS={ar:['أقل من ١٠٠','١٠٠ – ٣٠٠','٣٠٠ – ٥٠٠','أكثر من ٥٠٠'],en:['Under 100','100–300','300–500','500+']};
+var T={ar:{title:document.title,loc:'ar-SA-u-ca-gregory',wd:['ح','ن','ث','ر','خ','ج','س'],pick:'اختاروا يوماً من التقويم',ev:'المناسبة',gs:'الضيوف'},
+en:{title:'Divan Celebrations & Events | Al Hazm, Riyadh',loc:'en-GB',wd:['S','M','T','W','T','F','S'],pick:'Pick a day on the calendar',ev:'Occasion',gs:'Guests',
+navA:'Menu',n1:'About',n2:'Spaces',n3:'Packages',n4:'Request a date',n5:'Location',hdCta:'Request a date',
+hPlace:'Al Hazm · Dhahrat Namar — West Riyadh',hName:'Divan',hSub:'ديفان للاحتفالات والمناسبات',hTag:'Spacious halls in a calm, modern design: white fabric, soft florals and light worthy of your night.',
+hCta1:'Request your date',hCta2:'Message us on WhatsApp',f1:'Google rating',f2:'reviews',
+cap1:'01 — The drape',cap2:'02 — The flowers',cap3:'03 — The entrance',
+aNum:'About Divan',aPull:'"Modern, luxurious design"<small>How our guests describe it in their reviews</small>',aTitle:'Quiet luxury, <em>never overdone</em>',
+aLead:'Generous spaces in white and cream, draped fabric around the hall, and bowls of white flowers at the heart of every table. Everything is considered to feel light to the eye and look rich in photographs.',
+cTitle:'A coordinator who minds every detail',cText:'Brides mention our coordinator’s taste and care before anything else. From the flowers and fabric colour to the table layout, she follows through with you until the night looks the way you imagined it.',
+sNum:'Spaces',sTitle:'Generous spaces, <em>soft details</em>',sLead:'Each space is prepared around your occasion. Capacities are approximate and depend on the seating layout.',
+r1:'The Main Hall',r1t:'A spacious, high-ceilinged hall with a kosha dressed in fabric and white flowers.',r1c:'Several hundred guests, approx.',
+r2:"Men's Section",r2t:'A separate majlis with reception and coffee and dates.',r2c:'Approx. capacity, depends on layout',
+r3:'Reception Walk',r3t:'A softly lit entrance with florals to welcome your guests.',r3c:'The first impression',
+r4:'Bridal Room',r4t:'A private, quiet room for getting ready before the zaffa.',r4c:'For the bride',
+pNum:'Packages',pTitle:'Three beginnings, <em>one night that’s yours</em>',pLead:'Suggested packages as a starting point; the coordinator tailors them to your taste.',
+pkL:'Suggested package',pkL2:'Suggested package · Wedding night',price:'Price on request',pkBtn:'Ask about it',
+pk1:'Soft',pk1t:'For a malka or engagement: an elegant setting for a smaller guest list.',pk1a:'Fabric and white floral styling',pk1b:'Coffee, dates and sweets',pk1c:'Warm lighting',
+pk2:'Divan',pk2t:'The whole hall for your night, styled under the coordinator’s eye from day one.',pk2a:'Main hall and men’s section',pk2b:'Kosha and a floral reception walk',pk2c:'Hospitality and dinner of your choice',pk2d:'Bridal room',
+pk3:'Occasions',pk3t:'For graduations, receptions and large family gatherings.',pk3a:'Flexible seating',pk3b:'Table and floral styling',pk3c:'Hospitality to suit the occasion',
+dNum:'Request a date',dTitle:'Choose <em>your night</em>',dLead:'Pick the day, the occasion and an approximate guest count, and we will prepare a WhatsApp message you can send straight to the Divan team.',
+prevA:'Previous month',nextA:'Next month',evL:'Occasion',gsL:'Approximate guests',send:'Send request on WhatsApp',
+priv:'The booking schedule stays private to Divan’s management and is never shown here. Your pick is an initial request; the team will confirm availability on WhatsApp.',
+vNum:'Location',vTitle:'West Riyadh, <em>close to you</em>',v1:'District',v1t:'Al Hazm / Dhahrat Namar',v2:'City',v2t:'Riyadh',v3:'Visits',v3t:'By appointment on WhatsApp',map:'Open in Google Maps',vWa:'Book a visit',
+fNum:'Questions',fTitle:'Before <em>you ask</em>',q1:'Can we visit the hall before booking?',a1:'Of course. Message us on WhatsApp and we will arrange a visit at a time that suits you.',
+q2:'Can we choose the styling colours and flowers?',a2:'The coordinator sits with you and suggests what suits your taste. Contact us to learn the available options.',
+q3:'How many guests does the hall hold?',a3:'Capacity depends on the seating layout. Contact us to find the right arrangement for your guest count.',
+q4:'How do we find out the prices?',a4:'Prices depend on the date, the package and any extras. Contact us for the details.',
+fName:'Divan Celebrations &amp; Events',fAddr:'Al Hazm / Dhahrat Namar, Riyadh',fC:'Contact',concept:'Concept preview',credit:'Designed by <a href="#">Fanoos Studios</a>'}};
+/* WhatsApp messages always go out in Arabic for the hall team */
+var MSG={hello:'السلام عليكم، حاب أستفسر عن '+HALL+'.',visit:'السلام عليكم، حاب أرتب موعد زيارة لـ'+HALL+'.',pk:'السلام عليكم، حاب أستفسر عن الباقة المقترحة: '};
+
+(function(){
+ var doc=document.documentElement,$=function(i){return document.getElementById(i)};
+ var mqR=matchMedia('(prefers-reduced-motion: reduce)'),reduce=mqR.matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+ var lang='ar',ev=0,gs=1,sel=null;
+ document.querySelectorAll('[data-t]').forEach(function(e){T.ar[e.dataset.t]=e.innerHTML});
+ document.querySelectorAll('[data-ta]').forEach(function(e){T.ar[e.dataset.ta]=e.getAttribute('aria-label')});
+ var pkAr={pk1:T.ar.pk1,pk2:T.ar.pk2,pk3:T.ar.pk3};
+ function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
+
+ function apply(l){
+  var d=T[l];lang=l;doc.lang=l;doc.dir=l==='ar'?'rtl':'ltr';document.title=d.title;
+  document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.dataset.t];if(typeof v==='string')e.innerHTML=v});
+  document.querySelectorAll('[data-ta]').forEach(function(e){var v=d[e.dataset.ta];if(v)e.setAttribute('aria-label',v)});
+  document.querySelectorAll('.lang button').forEach(function(b){var on=b.dataset.lang===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  document.querySelectorAll('.wa-link').forEach(function(a){a.href=wa(MSG[a.dataset.wa])});
+  document.querySelectorAll('.pk-link').forEach(function(a){a.href=wa(MSG.pk+pkAr[a.dataset.pk])});
+  $('mapLink').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(MAPQ);
+  segs();render();
+  try{localStorage.setItem(SLUG+'-lang',l)}catch(e){}
+  if(window.__rebuild)requestAnimationFrame(window.__rebuild);
+ }
+ document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){if(b.dataset.lang!==lang)apply(b.dataset.lang)})});
+
+ /* hero entrance */
+ function go(){doc.classList.add('go')}
+ if(reduce)go();else addEventListener('load',function(){requestAnimationFrame(function(){requestAnimationFrame(go)})});
+ setTimeout(go,2200);
+
+ /* reveal */
+ document.querySelectorAll('[data-stagger]').forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.setProperty('--d',(i*.07)+'s')})});
+ var rvs=document.querySelectorAll('.rv');
+ if('IntersectionObserver' in window&&!reduce){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+  rvs.forEach(function(e){io.observe(e)});
+ }else rvs.forEach(function(e){e.classList.add('on')});
+
+ /* header */
+ var hd=$('hd'),lastY=scrollY,tk=false;
+ function onScroll(){var y=scrollY;hd.classList.toggle('solid',y>16);if(y>innerHeight*.8&&y>lastY+4)hd.classList.add('hide');else if(y<lastY-4)hd.classList.remove('hide');lastY=y;tk=false}
+ addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onScroll)}},{passive:true});
+
+ /* magnetic primary buttons */
+ if(fine&&!reduce)document.querySelectorAll('.mag').forEach(function(b){
+  b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.16).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.26).toFixed(1)+'px)'});
+  b.addEventListener('mouseleave',function(){b.style.transform=''});
+ });
+
+ /* ---------- the thread: one continuous line through the page ---------- */
+ (function(){
+  var main=$('main'),svg=$('thread'),tp=$('tp'),tg=$('tg'),ns='http://www.w3.org/2000/svg';
+  var meas=document.createElementNS(ns,'path');meas.setAttribute('fill','none');meas.style.visibility='hidden';svg.appendChild(meas);
+  var total=0,gate=[],lens=[],drawn=0,target=0,raf=0,marks=[];
+  /* a rose: wind in from the edge to the heart, then out again between the first turns */
+  function rose(cx,cy,r,turns,a0){var p=[],n=Math.round(turns*30),i,t,a,TAU=Math.PI*2;
+   for(i=0;i<=n;i++){t=1-i/n;a=a0+(i/n)*turns*TAU;p.push(['L',cx+Math.cos(a)*r*t,cy+Math.sin(a)*r*t])}
+   for(i=1;i<=n;i++){t=i/n;a=a0+turns*TAU+Math.PI+t*turns*TAU;p.push(['L',cx+Math.cos(a)*r*t*.82,cy+Math.sin(a)*r*t*.82])}
+   return p}
+  /* motifs in normalised units: u=0 is the gutter side, v runs top to bottom */
+  var M={
+   drape:function(){return [['M',0,.06],['C',.08,.44,.25,.44,.333,.06],['C',.41,.44,.59,.44,.667,.06],['C',.75,.44,.92,.44,1,.06],
+     ['C',.9,.2,.86,.3,.9,.42],['C',.94,.56,.98,.74,.93,1],['C',.78,.94,.64,1.03,.48,.97],['C',.32,.92,.16,1.03,.02,.98]]},
+   bowl:function(){var p=[['M',.06,0],['C',.3,0,.46,.02,.5,.1]];var B=[[.5,.2,.1,1.6,'b0'],[.7,.31,.085,1.4,'b2'],[.6,.45,.07,1.3,'b4'],[.4,.45,.07,1.3,'b3'],[.3,.31,.085,1.4,'b1']];
+     function lastPt(){for(var j=p.length-1;j>=0;j--)if(p[j][0]!=='MARK'){var q=p[j];return q[0]==='C'?[q[5],q[6]]:[q[1],q[2]]}}
+     B.forEach(function(b){var lp=lastPt(),a0=Math.atan2(lp[1]-b[1],lp[0]-b[0]),ex=b[0]+Math.cos(a0)*b[2],ey=b[1]+Math.sin(a0)*b[2];
+      if(Math.hypot(lp[0]-ex,lp[1]-ey)>.01)p.push(['C',lp[0],lp[1]+.04,ex,ey-.04,ex,ey]);
+      rose(b[0],b[1],b[2],b[3],a0).forEach(function(q){p.push(q)});p.push(['MARK',b[0],b[1],b[2],b[4]])});
+     var lp2=lastPt(),last=['L',lp2[0],lp2[1]];
+     p.push(['C',last[1]-.04,last[2]+.08,.16,.5,.18,.6]);
+     p.push(['C',.18,.53,.82,.53,.82,.6],['C',.82,.67,.18,.67,.18,.6],['C',.2,.8,.36,.87,.44,.87],['L',.42,.95],['L',.58,.95],['L',.56,.87],['C',.64,.87,.8,.8,.82,.6]);
+     return p},
+   door:function(){return [['M',.5,.02],['C',.3,.02,.14,.16,.14,.36],['L',.14,.92],['L',.08,.92],['L',.08,.97],['L',.92,.97],['L',.92,.92],['L',.86,.92],['L',.86,.36],['C',.86,.16,.7,.02,.5,.02],
+     ['L',.5,.1],['C',.36,.1,.24,.2,.24,.36],['L',.24,.92],['L',.76,.92],['L',.76,.36],['C',.76,.2,.64,.1,.5,.1],['L',.5,.2],['L',.535,.25],['L',.5,.3],['L',.465,.25],['L',.5,.2],['L',.5,.92],['MARK',.5,.6,.3,'glow']]}
+  };
+  function build(){
+   var mr=main.getBoundingClientRect(),W=main.clientWidth,H=main.offsetHeight,rtl=doc.dir==='rtl';
+   svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox','0 0 '+W+' '+H);
+   var wrap=document.querySelector('.hero .wrap').getBoundingClientRect(),margin=rtl?(mr.right-wrap.right):(wrap.left-mr.left);
+   var g=Math.max(12,Math.min(margin/2,96)),gx=rtl?W-g:g;
+   var hero=$('top'),y0=hero.offsetTop+Math.min(140,innerHeight*.18);
+   var d='M'+gx+' '+y0,segs=[d],cur=[gx,y0];marks=[];tg.innerHTML='';
+   function f(n){return n.toFixed(1)}
+   document.querySelectorAll('.motif').forEach(function(box){
+    var r=box.getBoundingClientRect(),L=r.left-mr.left,Tp=r.top-mr.top,w=r.width,h=r.height;
+    function X(u){return rtl?L+w-u*w:L+u*w}function Y(v){return Tp+v*h}
+    var cmds=M[box.dataset.m](),s=cmds[0],sx=X(s[1]),sy=Y(s[2]);
+    var dy=Math.min(96,(sy-cur[1])/3);
+    segs.push('L'+f(gx)+' '+f(sy-dy*2)+'C'+f(gx)+' '+f(sy-dy)+' '+f(sx)+' '+f(sy-dy)+' '+f(sx)+' '+f(sy));
+    var lx=sx,ly=sy;
+    cmds.slice(1).forEach(function(c){
+     if(c[0]==='MARK'){marks.push({seg:segs.length,x:X(c[1]),y:Y(c[2]),r:c[3]*w,k:c[4]});return}
+     if(c[0]==='L'){lx=X(c[1]);ly=Y(c[2]);segs.push('L'+f(lx)+' '+f(ly))}
+     else if(c[0]==='C'){lx=X(c[5]);ly=Y(c[6]);segs.push('C'+f(X(c[1]))+' '+f(Y(c[2]))+' '+f(X(c[3]))+' '+f(Y(c[4]))+' '+f(lx)+' '+f(ly))}
+    });
+    var by=Tp+h+64;
+    segs.push('C'+f(lx)+' '+f(by)+' '+f(gx)+' '+f(by-48)+' '+f(gx)+' '+f(by+16));
+    cur=[gx,by+16];
+   });
+   var end=H-48;segs.push('L'+f(gx)+' '+f(end-16)+'c0 8 8 12 8 4s-8-8-8 0v16');
+   tp.setAttribute('d',segs.join(''));
+   total=tp.getTotalLength();
+   tp.style.strokeDasharray=total+' '+total;
+   /* lengths where each bloom/glow is reached */
+   marks.forEach(function(m){meas.setAttribute('d',segs.slice(0,m.seg).join(''));m.len=meas.getTotalLength();
+    var el=document.createElementNS(ns,m.k==='glow'?'ellipse':'circle');
+    if(m.k==='glow'){el.setAttribute('cx',m.x);el.setAttribute('cy',m.y);el.setAttribute('rx',m.r*.7);el.setAttribute('ry',m.r);el.setAttribute('class','glow')}
+    else{el.setAttribute('cx',m.x);el.setAttribute('cy',m.y);el.setAttribute('r',m.r*1.1);el.setAttribute('class','pt')}
+    tg.appendChild(el);m.el=el});
+   /* sample the path: the line only advances past a point once the reader has scrolled past its height */
+   gate=[];lens=[];var mx=-1e9,step=6;
+   for(var l=0;l<=total;l+=step){var pt=tp.getPointAtLength(l);mx=Math.max(mx,pt.y);gate.push(mx);lens.push(l)}
+   gate.push(Infinity);lens.push(total);
+   if(reduce){drawn=total}
+   update(true);
+  }
+  function want(){
+   var mt=main.getBoundingClientRect().top+scrollY,y=scrollY+innerHeight*.68-mt;
+   var lo=0,hi=gate.length-1;while(lo<hi){var mid=(lo+hi)>>1;if(gate[mid]>y)hi=mid;else lo=mid+1}
+   return lens[lo];
+  }
+  function paint(){
+   tp.style.strokeDashoffset=(total-drawn).toFixed(1);
+   for(var i=0;i<marks.length;i++){var m=marks[i];if(m.el)m.el.classList.toggle('on',drawn>=m.len)}
+  }
+  function loop(){var diff=target-drawn;drawn+=diff*.12;if(Math.abs(diff)<.5)drawn=target;paint();raf=Math.abs(target-drawn)>.5?requestAnimationFrame(loop):0}
+  function update(){
+   if(reduce){drawn=target=total;paint();return}
+   target=want();if(!raf)raf=requestAnimationFrame(loop);
+  }
+  addEventListener('scroll',function(){update()},{passive:true});
+  var t;function rebuild(){clearTimeout(t);t=setTimeout(build,80)}
+  window.__rebuild=build;
+  addEventListener('resize',rebuild);
+  if('ResizeObserver' in window)new ResizeObserver(rebuild).observe(main);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+  mqR.addEventListener&&mqR.addEventListener('change',function(e){reduce=e.matches;update()});
+  build();
+ })();
+
+ /* date request: a private picker, never shows bookings */
+ var today=new Date();today.setHours(0,0,0,0);
+ var view=new Date(today.getFullYear(),today.getMonth(),1),maxM=12;
+ function mDiff(){return (view.getFullYear()-today.getFullYear())*12+view.getMonth()-today.getMonth()}
+ function longDate(d,l){return d.toLocaleDateString(T[l].loc,{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+ function hijri(d){try{return d.toLocaleDateString('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'})}catch(e){return ''}}
+ function segs(){
+  [['ev',EV,function(){return ev},function(i){ev=i}],['gs',GS,function(){return gs},function(i){gs=i}]].forEach(function(c){
+   var box=$(c[0]);box.innerHTML='';
+   c[1][lang].forEach(function(t,i){
+    var id=c[0]+i,inp=document.createElement('input'),lb=document.createElement('label');
+    inp.type='radio';inp.name=c[0];inp.id=id;inp.checked=i===c[2]();
+    inp.addEventListener('change',function(){c[3](i);summary()});
+    lb.htmlFor=id;lb.textContent=t;box.appendChild(inp);box.appendChild(lb);
+   });
+  });
+ }
+ function render(){
+  var d=T[lang],g=$('grid'),y=view.getFullYear(),m=view.getMonth(),first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();
+  $('mon').textContent=view.toLocaleDateString(d.loc,{month:'long',year:'numeric'});
+  g.innerHTML='';
+  d.wd.forEach(function(w){var s=document.createElement('span');s.className='wd';s.setAttribute('aria-hidden','true');s.textContent=w;g.appendChild(s)});
+  for(var i=0;i<first;i++)g.appendChild(document.createElement('span'));
+  for(var k=1;k<=days;k++){
+   var dt=new Date(y,m,k),b=document.createElement('button'),sp=document.createElement('span');
+   b.type='button';b.className='d';sp.textContent=dt.toLocaleDateString(d.loc,{day:'numeric'});b.appendChild(sp);
+   if(+dt===+today)b.classList.add('tdy');
+   if(dt<=today)b.disabled=true;
+   else{b.setAttribute('aria-label',longDate(dt,lang));b.setAttribute('aria-pressed',sel&&+sel===+dt?'true':'false');if(sel&&+sel===+dt)b.classList.add('sel');
+    (function(dt,b){b.addEventListener('click',function(){sel=dt;g.querySelectorAll('.d.sel').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-pressed','false')});b.classList.add('sel');b.setAttribute('aria-pressed','true');summary()})})(dt,b)}
+   g.appendChild(b);
+  }
+  $('prev').disabled=mDiff()<=0;$('next').disabled=mDiff()>=maxM;
+  summary();
+ }
+ function summary(){
+  var d=T[lang],s=$('send');
+  $('det').textContent=d.ev+': '+EV[lang][ev]+' · '+d.gs+': '+GS[lang][gs];
+  if(sel){
+   $('when').textContent=longDate(sel,lang);
+   $('hij').textContent=lang==='ar'?'الموافق '+hijri(sel):'';
+   var msg='السلام عليكم، حاب أطلب تاريخ في '+HALL+':\n'+
+    '• التاريخ: '+longDate(sel,'ar')+(hijri(sel)?' (الموافق '+hijri(sel)+')':'')+'\n'+
+    '• نوع المناسبة: '+EV.ar[ev]+'\n'+
+    '• عدد الضيوف التقريبي: '+GS.ar[gs]+'\n'+
+    'ممكن تأكدون لي التوفر والتفاصيل؟';
+   s.href=wa(msg);s.setAttribute('aria-disabled','false');
+  }else{$('when').textContent=d.pick;$('hij').textContent='';s.href='#';s.setAttribute('aria-disabled','true')}
+ }
+ $('prev').addEventListener('click',function(){if(mDiff()>0){view.setMonth(view.getMonth()-1);render()}});
+ $('next').addEventListener('click',function(){if(mDiff()<maxM){view.setMonth(view.getMonth()+1);render()}});
+
+ var saved=null;try{saved=localStorage.getItem(SLUG+'-lang')}catch(e){}
+ apply(saved==='en'?'en':'ar');
+})();
+</script>
+</body>
+</html>
